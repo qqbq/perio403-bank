@@ -1292,6 +1292,138 @@
    "rotation": null
   },
   {
+   "id": "P1-05",
+   "lec": "L1",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "SCTA",
+   "stem": "The new name for biological width is?",
+   "options": [],
+   "model": [
+    "Supracrestal tissue attachment"
+   ],
+   "why": "The lecture states: biologic width – new name – supracrestal tissue attachment. It is the junctional epithelium (0.97 mm) plus the connective tissue attachment (1.07 mm), about 2.04 mm.",
+   "variations": [
+    "If asked its signs of violation → chronic inflammation, BOP, hyperplasia, recession, pockets, bone loss.",
+    "If asked the components → junctional epithelium and connective tissue attachment."
+   ],
+   "ref": "Periodontal–Restorative Integration, slide 21",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q5",
+   "note": "Only the answer was recalled; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-06",
+   "lec": "L1",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Contours",
+   "stem": "Define emergence profile and its benefit.",
+   "options": [],
+   "model": [
+    "Definition: the part of the axial contour from the base of the gingival sulcus, past the free gingival margin, to the height of contour",
+    "Benefit: a straight emergence profile allows proper cleaning and brushing (care and maintenance)"
+   ],
+   "why": "The lecture defines emergence profile as the portion of the axial contour extending from the base of the sulcus past the free gingival margin into the oral environment until the height of contour. Placing the height of contour correctly creates a straight profile, which allows proper cleaning and maintenance.",
+   "variations": [
+    "If the profile is convex/bulging → over-contour with plaque retention and gingivitis.",
+    "If the restoration is flat with no contour → under-contour with direct food impact."
+   ],
+   "ref": "Periodontal–Restorative Integration, slides 29–30",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q6",
+   "note": null,
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-07",
+   "lec": "L1",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Contours",
+   "stem": "Emergence profile should be:",
+   "options": [
+    "Straight",
+    "Convex"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "A convex (bulging) profile is over-contouring, which retains plaque and causes gingivitis."
+   },
+   "why": "The lecture states the height of contour should be placed to create a straight emergence profile from the base of the sulcus to the height of contour. This allows proper cleaning and brushing.",
+   "variations": [
+    "If asked the most common contour error → over-contouring in the gingival third.",
+    "If asked which is less harmful → under-contouring."
+   ],
+   "ref": "Periodontal–Restorative Integration, slides 28–30",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q7",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-08",
+   "lec": "L1",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Gingival zenith",
+   "stem": "Zenith of lateral incisor is located in:",
+   "options": [
+    "Midline mesiodistally",
+    "Distal mesiodistally"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Distal placement applies to central incisors and canines, not lateral incisors."
+   },
+   "why": "The gingival zenith usually lies distal to the centre of the tooth, with the exception of lateral incisors, where it is more central or in the midline. Incorrect zenith placement makes teeth look tilted.",
+   "variations": [
+    "If asked about central incisors or canines → distal to the long axis.",
+    "If asked the lateral incisor gingival height → about 1 mm short of the central and canine."
+   ],
+   "ref": "Periodontal–Restorative Integration, slide 71",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q8",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-09",
+   "lec": "L1",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Embrasures",
+   "stem": "...... The length from alveolar crest to the contact area is:",
+   "options": [
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "At 6 mm the papilla fills only about 56% of cases (44% open embrasures).",
+    "2": "At 7 mm the papilla fills only about 27% of cases (63% open embrasures)."
+   },
+   "why": "The lecture table shows that when the base of the interdental contact is 5 mm from the alveolar crest, papillary fill is 98% with 0% open embrasures. The start of this stem was not recalled; it most likely asked for complete papilla fill.",
+   "variations": [
+    "If the distance is 6 mm → about 56% fill.",
+    "If the distance is 7 mm → about 27% fill, black triangles likely."
+   ],
+   "ref": "Periodontal–Restorative Integration, slide 78",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q9",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
    "id": "L2-001",
    "lec": "L2",
    "fmt": "MCQ",
@@ -2972,6 +3104,148 @@
    "rotation": null
   },
   {
+   "id": "P1-02",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Pregnancy",
+   "stem": "Which bacteria will you find in a 7-month pregnant woman?",
+   "options": [],
+   "model": [
+    "Prevotella intermedia"
+   ],
+   "why": "In pregnancy there is a microbial shift with an increase in Prevotella intermedia, which uses oestradiol and progesterone as growth factors. Lecture 8 also lists P. intermedia among bacteria associated with pregnancy-associated gingival overgrowth.",
+   "variations": [
+    "If asked why it increases → it uses oestradiol and progesterone as growth factors.",
+    "If asked about hormone levels → oestrogen and progesterone rise 10–30-fold by late pregnancy."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slide 11; Gingival Overgrowth, slide 24",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q2",
+   "note": "Only the answer was recalled; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-10",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Diabetes",
+   "stem": "How does diabetes affect the periodontium?",
+   "options": [],
+   "model": [
+    "AGE–RAGE axis: ↑ TNF-α, IL-1β, IL-6 and oxidative stress",
+    "Neutrophil defect: ↓ chemotaxis and phagocytosis; pathogens persist",
+    "Vascular damage: thick basement membranes, poor healing",
+    "Matrix and bone: ↑ MMPs, ↓ fibroblast and osteoblast function, ↑ RANKL",
+    "Result: exaggerated inflammation, faster attachment and bone loss, impaired repair"
+   ],
+   "why": "Chronic hyperglycaemia damages the periodontium through four mechanisms shown in the lecture, ending in exaggerated inflammation, faster attachment and bone loss and impaired repair. The risk of periodontitis is 2–3 times higher, rising with poor control.",
+   "variations": [
+    "If asked a clinical sign → severe inflammation or multiple abscesses with little plaque.",
+    "If asked the reverse effect → periodontitis worsens glycaemic control."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slides 4–7",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q10",
+   "note": null,
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-11",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Diabetes",
+   "stem": "In diabetic patient:",
+   "options": [],
+   "model": [
+    "Impaired chemotaxis"
+   ],
+   "why": "The lecture lists a neutrophil defect in diabetes: reduced chemotaxis and phagocytosis, so pathogens such as P. gingivalis persist.",
+   "variations": [
+    "If asked about vessels → thickened basement membranes, reduced oxygen and nutrient diffusion.",
+    "If asked about bone → reduced osteoblast function, increased RANKL."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slide 5",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q11",
+   "note": "Only the answer was recalled; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-15",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Diabetes",
+   "stem": "Periodontal disease in diabetic will?",
+   "options": [],
+   "model": [
+    "Worsen glycemic control"
+   ],
+   "why": "The lecture describes a two-way relationship: periodontitis raises inflammatory mediators and worsens glycaemic control, while periodontal treatment lowers HbA1c by about 0.3–0.4% at 3 months.",
+   "variations": [
+    "If asked the effect of treatment → modest HbA1c reduction (about 0.3–0.4%).",
+    "If asked the risk of periodontitis in diabetes → 2–3 times higher."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slides 4 and 30",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q15",
+   "note": "Only the answer was recalled; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-16",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Pregnancy outcomes",
+   "stem": "A direct pathway for preterm labor:",
+   "options": [],
+   "model": [
+    "Microorganisms disseminate to the feto-placental unit (bacteraemia)"
+   ],
+   "why": "The direct route is bacteraemia: oral bacteria enter the blood, and oral bacterial DNA has been found in placental tissue. F. nucleatum may reach the placenta through the blood.",
+   "variations": [
+    "If asked the indirect pathway → raised PGE2, TNF-α and IL-1β trigger cervical ripening and contractions.",
+    "If asked trial evidence → treatment in pregnancy is safe but has not consistently reduced preterm birth."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slides 29 and 33–34",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q16",
+   "note": "Only the answer was recalled; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-U1",
+   "lec": "L3",
+   "fmt": "MCQ",
+   "stem": "If periodontal infection spread, what cause atherosclerosis?",
+   "options": [
+    "Accumulation of gram negative bacteria",
+    "Platelet aggregation"
+   ],
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q14",
+   "unresolved": true,
+   "unresolvedNote": "Both options appear in the lecture's pathway (slide 32: gram-negative bacteraemia/LPS → endothelial damage, platelet adhesion/aggregation → thrombus → atheroma; slide 31: pathogens promote platelet aggregation). No answer key was given, so a single answer cannot be defended. Platelet aggregation is closer to the slide wording.",
+   "ref": "Systemic Disease and the Periodontium, slides 31–32",
+   "block": "Perio 403",
+   "rotation": null,
+   "dupOf": null
+  },
+  {
    "id": "L4-001",
    "lec": "L4",
    "fmt": "MCQ",
@@ -4607,6 +4881,32 @@
    ],
    "ref": "Acute Gingival Conditions, slide 40–42",
    "source": "New",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-17",
+   "lec": "L5",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Differential",
+   "stem": "Write 2 differential diagnoses for Necrotizing periodontitis.",
+   "options": [],
+   "model": [
+    "Acute herpetic gingivostomatitis",
+    "Desquamative gingivitis",
+    "Also listed: aphthous ulcers, herpes zoster, varicella, pemphigus vulgaris"
+   ],
+   "why": "The lecture's differential diagnosis section for necrotising gingival conditions compares them with acute herpetic gingivostomatitis and desquamative gingivitis, and lists aphthous ulcers, varicella, herpes zoster and pemphigus vulgaris.",
+   "variations": [
+    "If the patient is a child with vesicles on gingiva and mucosa → herpetic gingivostomatitis.",
+    "If gradual burning with positive Nikolsky sign → desquamative gingivitis."
+   ],
+   "ref": "Acute Gingival Conditions, slides 33–42",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q17",
+   "note": null,
    "dupOf": null,
    "block": "Perio 403",
    "rotation": null
@@ -7195,6 +7495,60 @@
    ],
    "ref": "Gingival Overgrowth, slide 44",
    "source": "New",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-01",
+   "lec": "L8",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Pregnancy",
+   "stem": "Write 2 clinical features of pyogenic granuloma.",
+   "options": [],
+   "model": [
+    "Localised interproximal, mushroom-like mass",
+    "Sessile or pedunculated",
+    "Usually painless and does not invade bone",
+    "Usually develops after the 3rd month of pregnancy; bright red, bleeds easily"
+   ],
+   "why": "The lecture describes the pregnancy tumour (pregnancy/pyogenic granuloma) as a localised, non-neoplastic inflammatory mass arising interproximally as a mushroom-like sessile or pedunculated lesion. It is usually painless, does not invade bone, and may ulcerate painfully if traumatised.",
+   "variations": [
+    "If asked for treatment → excision and removal of local irritants; recurrence about 15%.",
+    "If asked for histology → angiogranuloma: many new engorged capillaries in fibrous stroma."
+   ],
+   "ref": "Gingival Overgrowth, slides 23 and 26; Systemic Disease and the Periodontium, slide 13",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q1",
+   "note": null,
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P1-04",
+   "lec": "L8",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Nutrition",
+   "stem": "A man was traveling in the sea, complaining of bleeding from the gum. Examination shows bluish-red friable gingiva that bleeds with slight provocation. What is possibly the cause?",
+   "options": [
+    "Vitamin B deficiency",
+    "Vitamin C deficiency"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Vitamin B deficiency is not described in the lecture as causing bluish-red, friable, easily bleeding gingival enlargement."
+   },
+   "why": "Chronic vitamin C deficiency (scurvy) gives marginal enlargement that is bluish-red, soft, friable and shiny, with spontaneous or easily provoked bleeding. Vitamin C deficiency causes collagen degeneration, haemorrhage and oedema and exaggerates the response to plaque.",
+   "variations": [
+    "If the gingiva fails to improve after vitamin C → consider another diagnosis such as leukaemia.",
+    "If asked the mechanism → vitamin C is a cofactor for prolyl and lysyl hydroxylase in collagen synthesis."
+   ],
+   "ref": "Gingival Overgrowth, slides 30–31; Systemic Disease and the Periodontium, slides 21–23",
+   "source": "Past paper",
+   "pastSource": "Perio final recall, Q4",
    "dupOf": null,
    "block": "Perio 403",
    "rotation": null

@@ -69,3 +69,12 @@ Correct-letter spread across MCQs: A 37, B 36, C 37, D 37, E 37
 - **Lecture 6:** Classification; Aetiology; Acute vs chronic; Differential; Periodontal versus pulpal (periapical) abscess; Acute treatment; Antibiotics; Post-operative care; Chronic treatment; Gingival abscess; Pericoronal abscess
 - **Lecture 7:** Definitions; Biofilm; Microbiology; Principles; Topical; Systemic indications; Systemic limitations; Compliance; Systemic antimicrobials used in periodontics; Regimens; Indications; Local delivery; Evidence; Conclusions
 - **Lecture 8:** Terminology; Diagnosis; Grading; Inflammatory; DIGO; DIGO histology; DIGO pathogenesis; DIGO treatment; Pregnancy; Puberty; Nutrition; Leukaemia; Systemic disease; Causes of gingival overgrowth; Fibromatosis; Take-home
+
+## Past-paper questions added (Perio final recall)
+
+- Lecture 1 · Periodontal–Restorative Integration: 5
+- Lecture 3 · Systemic Disease and the Periodontium: 5
+- Lecture 5 · Acute Gingival Conditions: 1
+- Lecture 8 · Gingival Overgrowth: 2
+
+Total scored past-paper questions: 13 (4 MCQ, 9 SAQ/recall cards). 1 question is in the Unresolved list. 3 recall questions were not added because they could not be matched to these lectures (diffuse vs marginal enlargement; blood viscosity; the IL-2/IL-6/PGE2 question with no stem).
