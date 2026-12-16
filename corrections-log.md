@@ -21,3 +21,23 @@ No questions were marked unresolved.
 - Unresolved: atherosclerosis question (gram-negative bacteria vs platelet aggregation). Both appear in L3 slide 32 and there is no key.
 - Not added (cannot be matched to these lectures): diffuse vs marginal enlargement; components that raise blood viscosity; IL-2/IL-6/PGE2 question with the stem missing.
 - Typos fixed: "traveling ... complain" → "complaining", "Examination show" → "shows", "benifit" → "benefit".
+
+## Past-paper batch 2 (PERIO 403 Final, Dent 220)
+
+Added 25 scored questions: 9 MCQs, 12 recall cards (only the answer printed) and 4 SAQs, plus 1 unresolved question.
+
+- **Answer keys:** none changed. Every printed answer that could be checked matches the lectures.
+  - Q9: the paper's "antibiotic of choice" (clindamycin 300 mg tds, 1 week) is one of three regimens in Lecture 5, slide 28. The lecture lists metronidazole + penicillin first and does not name one "of choice". This is noted in the explanation.
+  - Q15: Lecture 7, Table 52.2 labels metronidazole + amoxicillin for "NUG and refractory periodontitis" and names clindamycin for aggressive periodontitis. Metronidazole is still the only option the lecture combines with amoxicillin. This is noted.
+  - Q16: Lecture 7 says PerioChip releases over 7 days, so "7–10 days" is the option that contains it.
+  - Q5: Lecture 8 says "reduced collagen breakdown", not "turnover". This is noted.
+- **No answer printed:** Q1, Q2, Q5, Q6, Q14, Q15, Q16, Q17 and Q19 were answered from the lectures.
+- **Unresolved:** Q11. The stem is garbled, the other options are missing, and the printed answer "minimal subgingival margin placement" is not supported by the lecture (Lecture 1, slides 18–19 and 54).
+- **Not added, not in these lectures:**
+  - Q20: congenital absence of cementum as an endo–perio pathway.
+  - Q24: lateral periodontal cyst / tori as a differential diagnosis of periodontal abscess.
+  - Q26: blood viscosity / plasma fibrinogen.
+  - Q27: P. gingivalis as 50–100% of periodontal bacteria.
+  - SAQ6: two stress mechanisms on the periodontium.
+- **Skipped as repeats of batch 1:** Q12 zenith, Q13 5 mm, SAQ1 differential diagnosis of necrotising periodontitis, SAQ5 emergence profile.
+- **Typos fixed:** Gingevectomy, abcsess, cholerohexadine, amergance, planning→planing, "gingival and pray you don't tell" read as "gingival and periodontal" in the Unresolved item.

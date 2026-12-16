@@ -78,3 +78,7 @@ Correct-letter spread across MCQs: A 37, B 36, C 37, D 37, E 37
 - Lecture 8 · Gingival Overgrowth: 2
 
 Total scored past-paper questions: 13 (4 MCQ, 9 SAQ/recall cards). 1 question is in the Unresolved list. 3 recall questions were not added because they could not be matched to these lectures (diffuse vs marginal enlargement; blood viscosity; the IL-2/IL-6/PGE2 question with no stem).
+
+## Past-paper batch 2 added (PERIO 403 Final)
+
+25 scored questions: Lecture 8 ×6, Lecture 5 ×6, Lecture 7 ×4, Lecture 2 ×4, Lecture 1 ×2, Lecture 3 ×2, Lecture 6 ×1. 1 unresolved (Lecture 1). Totals now: 215 new + 38 scored past-paper + 2 unresolved.

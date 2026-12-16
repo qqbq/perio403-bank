@@ -1424,6 +1424,79 @@
    "rotation": null
   },
   {
+   "id": "P2-Q14",
+   "lec": "L1",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Contacts",
+   "stem": "Which of the following is associated with injury to the periodontium?",
+   "options": [
+    "Thin proximal contact",
+    "Placed too occlusally"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "A contact placed too occlusally flattens the marginal ridge at the expense of the occlusal embrasure; it is not described as injuring the papilla."
+   },
+   "why": "A contact that is too thin buccolingually, or open, causes food impaction with more chance of traumatic injury to the interdental papilla than other proximal defects.",
+   "variations": [
+    "If the contact is too broad → hard to clean.",
+    "If the contact is too buccal → flattened buccal proximal wall."
+   ],
+   "ref": "Periodontal–Restorative Integration, slide 39",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q14",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-SAQ7",
+   "lec": "L1",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Margin placement",
+   "stem": "Why do we do subgingival preparation?",
+   "options": [],
+   "model": [
+    "Esthetic concerns with supragingival margins",
+    "Need for increased retention form",
+    "Refinement of existing margins or tooth contour",
+    "Root caries or cervical abrasion",
+    "Contact extended to the gingival crest",
+    "Root sensitivity"
+   ],
+   "why": "The lecture lists these reasons for placing a restoration margin subgingivally, while noting that subgingival margins carry the greatest biologic risk.",
+   "variations": [
+    "If none of these apply → keep the margin supragingival.",
+    "If the margin would invade the supracrestal attachment → crown lengthening first."
+   ],
+   "ref": "Periodontal–Restorative Integration, slide 18–20",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, SAQ7",
+   "note": null,
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q11",
+   "lec": "L1",
+   "fmt": "MCQ",
+   "stem": "Deterioration of gingival and periodontal tissues is most likely caused by?",
+   "options": [
+    "Minimal subgingival margin placement (only option printed)"
+   ],
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q11",
+   "unresolved": true,
+   "block": "Perio 403",
+   "rotation": null,
+   "dupOf": null,
+   "ref": "Periodontal–Restorative Integration, slide 18–19, 54",
+   "unresolvedNote": "The stem is garbled in the paper and the other options are missing. The printed answer is not supported as written: the lecture says subgingival margins carry the greatest biologic risk, and that prolonged, improper or oversized retraction cords cause periodontal deterioration. It never says a 'minimal' subgingival margin causes deterioration."
+  },
+  {
    "id": "L2-001",
    "lec": "L2",
    "fmt": "MCQ",
@@ -2195,6 +2268,102 @@
    ],
    "ref": "Endodontic–Periodontal Lesions, slide 21",
    "source": "New",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q18",
+   "lec": "L2",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Pathways",
+   "stem": "Retrograde periodontitis:",
+   "options": [],
+   "model": [
+    "Pulp inflammation develops to the periodontium (apical → cervical breakdown)"
+   ],
+   "why": "Retrograde periodontitis is periodontal breakdown from an apical to a cervical direction after pulp necrosis, seen as a periapical radiolucency. It is the opposite of orthograde periodontitis, which starts from the sulcus.",
+   "variations": [
+    "If breakdown starts at the sulcus → orthograde periodontitis.",
+    "If asked the main route → apical foramina."
+   ],
+   "ref": "Endodontic–Periodontal Lesions, slide 6",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q18",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q22",
+   "lec": "L2",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Classification",
+   "stem": "Wide deep pocket in a single tooth:",
+   "options": [],
+   "model": [
+    "Grade 2"
+   ],
+   "why": "In the 2018 classification of endo–periodontal lesions without root damage, grade 1 is a narrow deep pocket on one surface, grade 2 a wide deep pocket on one surface, and grade 3 deep pockets on more than one surface.",
+   "variations": [
+    "If narrow → grade 1.",
+    "If more than one surface → grade 3."
+   ],
+   "ref": "Endodontic–Periodontal Lesions, slide 17",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q22",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q23",
+   "lec": "L2",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Classification",
+   "stem": "Endo-perio lesion caused by trauma/iatrogenic factor?",
+   "options": [],
+   "model": [
+    "External root resorption"
+   ],
+   "why": "Endo–periodontal lesions with root damage are root fracture or cracking, root canal or pulp chamber perforation, and external root resorption. These are linked to trauma or iatrogenic factors and usually have a poor or hopeless prognosis.",
+   "variations": [
+    "If caused during post preparation → perforation.",
+    "If a J-shaped radiolucency → root fracture."
+   ],
+   "ref": "Endodontic–Periodontal Lesions, slide 17–18, 22",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q23",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-SAQ3",
+   "lec": "L2",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Classification",
+   "stem": "What is grade 3 in endo-perio lesions?",
+   "options": [],
+   "model": [
+    "Deep periodontal pockets on more than one tooth surface (lesion without root damage)"
+   ],
+   "why": "In the 2018 classification, endo–periodontal lesions without root damage are graded by the pocket pattern: grade 3 means deep pockets on more than one tooth surface.",
+   "variations": [
+    "If one narrow pocket → grade 1.",
+    "If one wide pocket → grade 2."
+   ],
+   "ref": "Endodontic–Periodontal Lesions, slide 17",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, SAQ3",
+   "note": null,
    "dupOf": null,
    "block": "Perio 403",
    "rotation": null
@@ -3244,6 +3413,54 @@
    "block": "Perio 403",
    "rotation": null,
    "dupOf": null
+  },
+  {
+   "id": "P2-Q25",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Diabetes",
+   "stem": "Patient with well-controlled diabetes:",
+   "options": [],
+   "model": [
+    "Normal response of inflammatory cells"
+   ],
+   "why": "Well-controlled diabetics respond much like non-diabetics. In poor control, neutrophil chemotaxis and phagocytosis are reduced and inflammation is exaggerated.",
+   "variations": [
+    "If poorly controlled → impaired chemotaxis, faster bone loss.",
+    "If HbA1c > 9–10% → refer before SRP."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slides 4–5",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q25",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q28",
+   "lec": "L3",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Pregnancy",
+   "stem": "Cause of enlarged gingiva in pregnant women?",
+   "options": [],
+   "model": [
+    "Plaque accumulation"
+   ],
+   "why": "Pregnancy-related gingival changes occur only when dental biofilm is present; the raised hormones amplify the inflammatory response to the same plaque.",
+   "variations": [
+    "If the patient has no plaque → no pregnancy enlargement.",
+    "If a localised mass forms → pregnancy tumour."
+   ],
+   "ref": "Systemic Disease and the Periodontium, slide 10; Gingival Overgrowth, slide 24",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q28",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
   },
   {
    "id": "L4-001",
@@ -4912,6 +5129,153 @@
    "rotation": null
   },
   {
+   "id": "P2-Q6",
+   "lec": "L5",
+   "fmt": "MCQ",
+   "kind": "vignette",
+   "topic": "Necrotising diseases",
+   "stem": "Case 2: 45-year-old female came to the clinic regarding foul breath, gum pain and referred pain to the neck. She is a smoker and is taking corticosteroids regularly. Clinically, there were interdental craters in the gingiva. What is the diagnosis?",
+   "options": [
+    "Necrotizing periodontitis",
+    "Chronic inflammatory periodontitis"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Chronic periodontitis does not give painful interdental craters with foul breath."
+   },
+   "why": "Interdental craters, pain and foul breath in a smoker on corticosteroids (lowered host resistance) point to a necrotising periodontal disease. Necrotising periodontitis is the term when the supporting tissues are involved.",
+   "variations": [
+    "If only the gingiva were involved with no attachment loss → necrotising gingivitis.",
+    "If it spread to the mucosa beyond the gingiva → necrotising stomatitis."
+   ],
+   "ref": "Acute Gingival Conditions, slide 9, 14–19",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q6",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q7",
+   "lec": "L5",
+   "fmt": "SAQ",
+   "kind": "vignette",
+   "topic": "Clinical features",
+   "stem": "Case 2: 45-year-old female came to the clinic regarding foul breath, gum pain and referred pain to the neck. She is a smoker and is taking corticosteroids regularly. Clinically, there were interdental craters in the gingiva. What other possible signs can be seen clinically?",
+   "options": [],
+   "model": [
+    "Punched-out lesions with a pseudomembranous cover"
+   ],
+   "why": "Necrotising lesions are punched-out, crater-like ulcers covered by a grey pseudomembrane (fibrin, necrotic tissue, leukocytes, bacteria), bordered by linear erythema. Other signs: spontaneous bleeding, foul odour, bad taste, lymphadenopathy.",
+   "variations": [
+    "If the slough is removed → a red, bleeding surface is left.",
+    "If severe → fever and malaise."
+   ],
+   "ref": "Acute Gingival Conditions, slide 19–21",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q7",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q8",
+   "lec": "L5",
+   "fmt": "SAQ",
+   "kind": "nextstep",
+   "topic": "Treatment",
+   "stem": "Case 2: 45-year-old female came to the clinic regarding foul breath, gum pain and referred pain to the neck. She is a smoker and is taking corticosteroids regularly. Clinically, there were interdental craters in the gingiva. First line of treatment is?",
+   "options": [],
+   "model": [
+    "Swab the pseudomembranous cover gently and superficial scaling"
+   ],
+   "why": "At the first visit: topical anaesthetic, gently swab off the pseudomembrane with a cotton pellet, and gentle supragingival scaling. Deep subgingival scaling is avoided at this stage.",
+   "variations": [
+    "After about 5 days, when symptoms settle → complete supra- and subgingival scaling.",
+    "If residual craters → gingivectomy/gingivoplasty in phase III."
+   ],
+   "ref": "Acute Gingival Conditions, slide 27–28",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q8",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q9",
+   "lec": "L5",
+   "fmt": "SAQ",
+   "kind": "nextstep",
+   "topic": "Treatment",
+   "stem": "Case 2: 45-year-old female came to the clinic regarding foul breath, gum pain and referred pain to the neck. She is a smoker and is taking corticosteroids regularly. Clinically, there were interdental craters in the gingiva. Antibiotic of choice is?",
+   "options": [],
+   "model": [
+    "Clindamycin 300 mg three times per day for one week"
+   ],
+   "why": "The lecture lists three systemic options when there is fever or lymphadenopathy: metronidazole 250 mg tds with penicillin 500 mg tds for a week, clindamycin 300 mg tds for a week, or doxycycline 100 mg twice daily for a week. The paper's answer is one of these; note that the lecture lists metronidazole + penicillin first and does not name one 'of choice'.",
+   "variations": [
+    "If no fever or lymphadenopathy → local measures only, no systemic antibiotic.",
+    "If penicillin allergic → clindamycin is the listed alternative."
+   ],
+   "ref": "Acute Gingival Conditions, slide 28",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q9",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q10",
+   "lec": "L5",
+   "fmt": "SAQ",
+   "kind": "nextstep",
+   "topic": "Treatment",
+   "stem": "Case 2: 45-year-old female came to the clinic regarding foul breath, gum pain and referred pain to the neck. She is a smoker and is taking corticosteroids regularly. Clinically, there were interdental craters in the gingiva. Recommended adjunctive therapy is?",
+   "options": [],
+   "model": [
+    "H2O2 1:1 with chlorhexidine mouthwash"
+   ],
+   "why": "The lecture recommends hydrogen peroxide 1:1 with chlorhexidine 0.1–0.2% as a mouthwash in the acute phase, because brushing the ulcerated tissue causes more trauma.",
+   "variations": [
+    "If asked why brushing is limited → brushing ulcerated tissue causes further trauma.",
+    "If systemic signs → add a systemic antibiotic."
+   ],
+   "ref": "Acute Gingival Conditions, slide 28–29",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q10",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q21",
+   "lec": "L5",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Chlorhexidine",
+   "stem": "Concentration of chlorhexidine:",
+   "options": [],
+   "model": [
+    "0.12% to 0.2%"
+   ],
+   "why": "The lectures use chlorhexidine at 0.1–0.2% (with hydrogen peroxide for necrotising gingivitis) and 0.12% gluconate rinse after abscess drainage.",
+   "variations": [
+    "If used in a chip → 2.5 mg chlorhexidine gluconate (PerioChip).",
+    "If used as a rinse for periodontitis → little value, as it doesn't reach the pocket."
+   ],
+   "ref": "Acute Gingival Conditions, slide 28; Treatment of Periodontal Abscess, slide 34",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q21",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
    "id": "L6-001",
    "lec": "L6",
    "fmt": "MCQ",
@@ -5655,6 +6019,37 @@
    ],
    "ref": "Treatment of Periodontal Abscess, slide 30",
    "source": "New",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q19",
+   "lec": "L6",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Aetiology",
+   "stem": "Risk factor for periodontal abscess in a non-periodontitis patient?",
+   "options": [
+    "Accessory canals",
+    "Vertical root fracture",
+    "Apical foramen",
+    "Deep pocket"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Accessory canals are an endo–perio communication route, not a listed abscess cause.",
+    "2": "The apical foramen relates to periapical (pulpal) abscess.",
+    "3": "A deep pocket is a periodontitis-related cause, so it doesn't fit a non-periodontitis patient."
+   },
+   "why": "Abscesses not related to periodontitis include tooth perforation or fracture and foreign body impaction.",
+   "variations": [
+    "If popcorn husk is lodged in the sulcus → foreign body impaction.",
+    "If the patient has untreated periodontitis → incomplete calculus removal is the usual cause."
+   ],
+   "ref": "Treatment of Periodontal Abscess, slide 8",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q19",
    "dupOf": null,
    "block": "Perio 403",
    "rotation": null
@@ -6559,6 +6954,115 @@
    ],
    "ref": "Chemotherapeutic Agents, slide 47–48",
    "source": "New",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q15",
+   "lec": "L7",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Systemic antibiotics",
+   "stem": "Aggressive periodontitis is treated with amoxicillin and?",
+   "options": [
+    "Metronidazole",
+    "Tetracycline"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The lecture lists tetracyclines alone (doxycycline/minocycline), not combined with amoxicillin."
+   },
+   "why": "Metronidazole is the drug the lecture combines with amoxicillin (250 mg each, three times daily for 8 days), and the concluding remarks list amoxicillin + metronidazole among agents supported by the literature; antibiotics are recommended in aggressive periodontitis. Note: Table 52.2 labels metro + amox for 'NUG and refractory periodontitis' and names clindamycin for aggressive periodontitis.",
+   "variations": [
+    "If penicillin allergic → clindamycin (listed for aggressive periodontitis).",
+    "If asked timing → with or after SRP."
+   ],
+   "ref": "Chemotherapeutic Agents, slide 22, 25, 46",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q15",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q16",
+   "lec": "L7",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Local delivery",
+   "stem": "Time needed for 2.5 mg of chlorhexidine to stay?",
+   "options": [
+    "7–10 days",
+    "1–5 days"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "PerioChip releases only about 40% in the first 24 hours; the rest continues over 7 days."
+   },
+   "why": "PerioChip contains 2.5 mg chlorhexidine gluconate and releases about 40% in 24 hours and the remainder over 7 days. The lecture says 7 days; '7–10 days' is the option that contains it.",
+   "variations": [
+    "If asked a drawback → must be refrigerated.",
+    "If asked which agent lasts 14 days → Arestin (minocycline)."
+   ],
+   "ref": "Chemotherapeutic Agents, slide 34–36",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q16",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q17",
+   "lec": "L7",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "topic": "Local delivery",
+   "stem": "Which of the following locally placed microspheres is used as an adjunct with scaling and root planing?",
+   "options": [
+    "Minocycline",
+    "Metronidazole"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Metronidazole is delivered locally as a gel (Elyzol), not as microspheres."
+   },
+   "why": "Arestin is minocycline 1 mg in bioresorbable microspheres, injected into the pocket as an adjunct to SRP; it releases drug over 14 days and needs no refrigeration.",
+   "variations": [
+    "If asked the doxycycline product → Atridox gel.",
+    "If asked the chlorhexidine product → PerioChip."
+   ],
+   "ref": "Chemotherapeutic Agents, slide 41–44",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q17",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-SAQ4",
+   "lec": "L7",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Local delivery",
+   "stem": "List 4 locally delivered antimicrobial agents used as adjuncts to SRP to control the growth of bacteria.",
+   "options": [],
+   "model": [
+    "Actisite – tetracycline fibre",
+    "PerioChip – chlorhexidine chip",
+    "Atridox – doxycycline gel",
+    "Arestin – minocycline microspheres",
+    "Elyzol – metronidazole gel"
+   ],
+   "why": "The lecture's sustained-release local agents are Actisite, PerioChip, Atridox and Arestin, with Elyzol also listed. They are adjuncts to SRP for pockets over 5 mm, especially with bleeding on probing.",
+   "variations": [
+    "If asked which is non-resorbable → Actisite.",
+    "If asked which needs refrigeration → PerioChip."
+   ],
+   "ref": "Chemotherapeutic Agents, slide 30–44",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, SAQ4",
+   "note": null,
    "dupOf": null,
    "block": "Perio 403",
    "rotation": null
@@ -7549,6 +8053,162 @@
    "ref": "Gingival Overgrowth, slides 30–31; Systemic Disease and the Periodontium, slides 21–23",
    "source": "Past paper",
    "pastSource": "Perio final recall, Q4",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q1",
+   "lec": "L8",
+   "fmt": "MCQ",
+   "kind": "vignette",
+   "topic": "DIGO",
+   "stem": "Case 1: 35-year-old male came to the clinic regarding generalized swelling, foul breath. He is epileptic and is taking his medications. Clinically, there was buccal and lingual gingival enlargement on the margins and the interdental papilla. No bone loss was seen radiographically. The most likely cause of enlargement?",
+   "options": [
+    "Phenytoin",
+    "Cyclosporin"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Cyclosporine is an immunosuppressant for transplant patients; its overgrowth is more inflamed and usually limited to buccal surfaces."
+   },
+   "why": "The patient is epileptic, and phenytoin is the anticonvulsant most associated with gingival overgrowth (about 50%). It mainly affects the papillae and marginal gingiva, especially anteriorly.",
+   "variations": [
+    "Same picture in a kidney-transplant patient → cyclosporine.",
+    "Same picture in a hypertensive patient → a calcium channel blocker such as nifedipine."
+   ],
+   "ref": "Gingival Overgrowth, slide 13–16, 18",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q1",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q2",
+   "lec": "L8",
+   "fmt": "MCQ",
+   "kind": "vignette",
+   "topic": "Grading",
+   "stem": "Case 1: 35-year-old male came to the clinic regarding generalized swelling, foul breath. He is epileptic and is taking his medications. Clinically, there was buccal and lingual gingival enlargement on the margins and the interdental papilla. No bone loss was seen radiographically. Grade of gingival enlargement?",
+   "options": [
+    "Grade 1",
+    "Grade 2",
+    "Grade 3"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Grade I is enlargement confined to the interdental papilla only.",
+    "2": "Grade III covers three-quarters or more of the crown."
+   },
+   "why": "Grade II is enlargement that involves the papilla and the marginal gingiva, which matches this case.",
+   "variations": [
+    "If only the papillae were enlarged → Grade I.",
+    "If the enlargement covered ¾ of the crowns → Grade III."
+   ],
+   "ref": "Gingival Overgrowth, slide 6",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q2",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q3",
+   "lec": "L8",
+   "fmt": "SAQ",
+   "kind": "nextstep",
+   "topic": "DIGO treatment",
+   "stem": "Case 1: 35-year-old male came to the clinic regarding generalized swelling, foul breath. He is epileptic and is taking his medications. Clinically, there was buccal and lingual gingival enlargement on the margins and the interdental papilla. No bone loss was seen radiographically. First line of treatment?",
+   "options": [],
+   "model": [
+    "Supra and subgingival scaling"
+   ],
+   "why": "Plaque control, removal of local factors and scaling/root planing reduce the inflammation, which may make up to 40% of the enlargement. The lecture adds that drug substitution, arranged with the physician, is the most effective step.",
+   "variations": [
+    "If the physician can change the drug → regression may occur in 1–8 weeks.",
+    "If enlargement persists after re-evaluation → gingivectomy/gingivoplasty."
+   ],
+   "ref": "Gingival Overgrowth, slide 22",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q3",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q4",
+   "lec": "L8",
+   "fmt": "SAQ",
+   "kind": "nextstep",
+   "topic": "DIGO treatment",
+   "stem": "Case 1: 35-year-old male came to the clinic regarding generalized swelling, foul breath. He is epileptic and is taking his medications. Clinically, there was buccal and lingual gingival enlargement on the margins and the interdental papilla. No bone loss was seen radiographically. Re-evaluation was made, and enlargement was still present. What is the appropriate procedure?",
+   "options": [],
+   "model": [
+    "Gingivectomy (and gingivoplasty)"
+   ],
+   "why": "Gingivectomy and gingivoplasty are indicated for persistent enlargement or esthetic concerns. Recurrence is common (about 40% at 18 months if the drug continues), so maintenance is essential.",
+   "variations": [
+    "If the drug is continued → expect recurrence; reinforce hygiene and maintenance.",
+    "If enlargement resolves after scaling → maintenance only."
+   ],
+   "ref": "Gingival Overgrowth, slide 22",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q4",
+   "note": "Only the answer was printed; the other options are missing, so it is shown as a recall card and you mark yourself.",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-Q5",
+   "lec": "L8",
+   "fmt": "MCQ",
+   "kind": "vignette",
+   "topic": "DIGO pathogenesis",
+   "stem": "Case 1: 35-year-old male came to the clinic regarding generalized swelling, foul breath. He is epileptic and is taking his medications. Clinically, there was buccal and lingual gingival enlargement on the margins and the interdental papilla. No bone loss was seen radiographically. Which characteristic is seen histologically?",
+   "options": [
+    "Increased collagen turnover",
+    "Decreased collagen turnover"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The lecture describes reduced collagen breakdown (decreased collagenase/MMP activity), not increased turnover."
+   },
+   "why": "In drug-induced overgrowth, decreased collagenase/MMP activity limits collagen degradation while matrix production increases, so collagen accumulates. Phenytoin lesions show thickened epithelium, long rete pegs and fibrosis with minimal inflammation. The lecture does not use the word 'turnover'; this answer follows from 'reduced collagen breakdown'.",
+   "variations": [
+    "If asked about CTGF → raised in all DIGO, especially phenytoin.",
+    "If asked about cyclosporine histology → more inflammation and vascularity."
+   ],
+   "ref": "Gingival Overgrowth, slide 19, 21",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, Q5",
+   "dupOf": null,
+   "block": "Perio 403",
+   "rotation": null
+  },
+  {
+   "id": "P2-SAQ2",
+   "lec": "L8",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "topic": "Systemic causes",
+   "stem": "List 4 causes of gingival overgrowth associated with systemic disease.",
+   "options": [],
+   "model": [
+    "Systemic diseases: leukaemia, granulomatosis with polyangiitis (Wegener), sarcoidosis",
+    "Systemic conditions: pregnancy, puberty, vitamin C deficiency"
+   ],
+   "why": "Lecture 8 lists overgrowth associated with systemic conditions (pregnancy, puberty, nutrition/vitamin C deficiency) and with systemic diseases (leukaemia, granulomatosis with polyangiitis, sarcoidosis). Only three are listed under 'systemic diseases', so a fourth comes from the systemic-conditions list.",
+   "variations": [
+    "If asked drug causes → phenytoin, nifedipine/CCBs, cyclosporine.",
+    "If asked a genetic cause → hereditary gingival fibromatosis."
+   ],
+   "ref": "Gingival Overgrowth, slide 23–38",
+   "source": "Past paper",
+   "pastSource": "PERIO 403 Final, SAQ2",
+   "note": null,
    "dupOf": null,
    "block": "Perio 403",
    "rotation": null
