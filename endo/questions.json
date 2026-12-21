@@ -724,6 +724,119 @@
    "rotation": null
   },
   {
+   "id": "PE-01",
+   "lec": "E1",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Pulpal and apical diagnosis",
+   "stem": "A patient present with continuous spontaneous pain associated with the maxillary right central incisor. The tooth has a large Class V composite restoration. Cold testing produces lingering pain. There is no sensitivity to percussion or palpation. Radiograph shows no significant finding peri-apically. The most likely diagnosis is",
+   "options": [
+    "Reversible pulpitis, symptomatic apical periodontitis.",
+    "Irreversible pulpitis, asymptomatic apical periodontitis.",
+    "Reversible pulpitis, asymptomatic apical periodontitis.",
+    "Irreversible pulpitis, normal periapical tissue."
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Spontaneous, lingering pain is irreversible; no percussion pain rules out symptomatic apical periodontitis.",
+    "1": "Asymptomatic apical periodontitis needs a periapical radiolucency; the radiograph is normal.",
+    "2": "Pain is spontaneous and lingering (irreversible), and there is no radiolucency."
+   },
+   "why": "Spontaneous pain with lingering response to cold = irreversible pulpitis. No tenderness to percussion or palpation, intact PDL and no radiolucency = normal apical tissues.",
+   "variations": [
+    "If percussion were painful → symptomatic apical periodontitis.",
+    "If pain were provoked and non-lingering → reversible pulpitis."
+   ],
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 14–16, 24–25",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 1 (2020), Q3",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-02",
+   "lec": "E1",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Pulpal and apical diagnosis",
+   "stem": "A patient has complaint of pain in right lower first molar couple of months ago but he is not feeling any pain now. Periapical radiograph shows radiolucency at the apical part. There was no pain on chewing and percussion. Cold test was negative. What is your diagnosis?",
+   "options": [
+    "Necrotic pulp, symptomatic apical periodontitis.",
+    "Necrotic pulp, asymptomatic apical periodontitis.",
+    "Necrotic pulp, normal apical tissues.",
+    "Irreversible pulpitis, symptomatic apical periodontitis."
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "No pain on chewing or percussion, so it is not symptomatic.",
+    "2": "There is an apical radiolucency, so apical tissues are not normal.",
+    "3": "Negative cold test indicates necrosis; and no percussion pain."
+   },
+   "why": "Negative cold test after earlier pain = pulp necrosis. A periapical radiolucency without clinical symptoms = asymptomatic apical periodontitis.",
+   "variations": [
+    "If a sinus tract were present → chronic apical abscess.",
+    "If percussion were painful → symptomatic apical periodontitis."
+   ],
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 17, 27",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 1 (2020), Q2",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-03",
+   "lec": "E1",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Apical diagnosis",
+   "stem": "A patient came to the clinic with pain in lower 1st Molar. Upon percussion, there was pain. Based on the periapical radiograph, what is your periapical diagnosis?",
+   "options": [
+    "Acute apical abscess",
+    "Chronic apical abscess",
+    "Symptomatic Apical periodontitis"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "No swelling or systemic signs are described.",
+    "1": "Needs a sinus tract; pain on percussion points to symptomatic AP."
+   },
+   "why": "Pain on percussion (and biting) from periapical inflammation, with or without radiographic change, is symptomatic apical periodontitis. Acute abscess needs swelling; chronic abscess needs a sinus tract.",
+   "variations": [
+    "If swelling and fever → acute apical abscess.",
+    "If sinus tract with little pain → chronic apical abscess."
+   ],
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 26, 28–29",
+   "source": "Past paper",
+   "pastSource": "Endo OSCE 217 / Final OSPE Endo 413, Q3",
+   "dupOf": null,
+   "figure": "img/percussion-molar.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PU-01",
+   "lec": "E1",
+   "fmt": "MCQ",
+   "stem": "A patient came to the clinic with complaint of pain in lower third molar. Upon examination, cold test revealed a response of more than 18 seconds, while percussion showed no response. Based on the following information and radiograph, what is your diagnosis?",
+   "options": [
+    "Irreversible Pulpitis with normal apical tissues",
+    "Irreversible Pulpitis with Chronic apical abscess",
+    "Reversible Pulpitis with asymptomatic apical periodontitis",
+    "Irreversible Pulpitis with asymptomatic apical periodontitis"
+   ],
+   "source": "Past paper",
+   "pastSource": "Endo OSCE 217 / Final OSPE Endo 413, Q6",
+   "unresolved": true,
+   "unresolvedNote": "Lingering cold response (>18 s) = irreversible pulpitis, and no sinus tract rules out chronic abscess. But the choice between 'normal apical tissues' and 'asymptomatic apical periodontitis' depends on whether the radiograph shows a periapical radiolucency, and the photographed radiograph is too unclear to decide. The students' marked answers in the file also differ (three different choices).",
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 15–16, 25, 27",
+   "dupOf": null,
+   "figure": "img/third-molar.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
    "id": "E2-001",
    "lec": "E2",
    "fmt": "MCQ",
@@ -1672,6 +1785,271 @@
    "source": "New",
    "dupOf": null,
    "topic": "Procedural accidents — recognition",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-04",
+   "lec": "E2",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "NaOCl accident",
+   "stem": "What is the cause?",
+   "options": [
+    "Mid root Perforation",
+    "Calcium Hydroxide extrusion",
+    "Sodium Hypochlorite extrusion",
+    "Sodium Chloride extrusion"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "A perforation alone does not cause this rapid diffuse hemorrhagic swelling.",
+    "1": "Not described with this picture.",
+    "3": "Saline is the safe irrigant for open apices."
+   },
+   "why": "The picture shows diffuse ecchymosis and swelling of the face — the sodium hypochlorite accident: extrusion of NaOCl into periradicular tissues, with sudden sharp pain then rapid diffuse swelling.",
+   "variations": [
+    "Prevention → loose, side-vented needle, light pressure, stop shorter than WL.",
+    "Management → palliative; no antibiotics initially."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 39; Procedural Accidents study guide (Ch. 18), p 35",
+   "source": "Past paper",
+   "pastSource": "Endo OSCE 217 / Final OSPE Endo 413, Q1",
+   "dupOf": null,
+   "figure": "img/naocl-cause.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-05",
+   "lec": "E2",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Lateral perforation",
+   "stem": "During cleaning and shaping of a severely curved mesio-buccal canal of tooth #19 using file size 30 with force against the inner wall of the curved root can cause:",
+   "options": [
+    "Furcal Perforation",
+    "Stripping Perforation",
+    "Subcrestal Perforation",
+    "Apical foramen Perforation"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Furcal perforation happens during access, in the chamber floor.",
+    "2": "Describes the level, not the mechanism.",
+    "3": "Results from instrumenting beyond the constriction."
+   },
+   "why": "Stripping perforation is a lateral perforation from over-instrumentation of a thin wall, most likely on the inner wall of a curved canal (distal wall of the mesial root of mandibular first molars). Some photographed answers marked 'Subcrestal'; the lecture supports stripping.",
+   "variations": [
+    "If excess Gates-Glidden flaring coronally → coronal stripping, poorest prognosis.",
+    "Prevention → conservative flaring, flexible files."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 31",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413, Q28",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-06",
+   "lec": "E2",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Canal blockage",
+   "stem": "Establishing patency during root canal treatment helps in:",
+   "options": [
+    "High density and more homogenous filling",
+    "Preventing extrusion of obturating material",
+    "Proper tapering of the canal apicocoronally",
+    "Preventing canal blockage and canal transportation"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Filling density depends on obturation technique.",
+    "1": "Extrusion is prevented by an apical stop and correct WL.",
+    "2": "Taper comes from the shaping sequence."
+   },
+   "why": "Recapitulation with a small file maintains patency and working length, preventing dentin debris from blocking the canal (which leads to ledges and transportation).",
+   "variations": [
+    "Lost patency + shortened file → suspect separation.",
+    "Lost WL + patency → ledge."
+   ],
+   "ref": "Procedural Accidents study guide (Ch. 18), p 8; Procedural Accidents (Dr. Shimaa Rifaat), slide 20",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413, Q9",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-07",
+   "lec": "E2",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Ledge",
+   "stem": "The use of EDTA:",
+   "options": [
+    "increase the risk of ledge formation",
+    "decrease the risk of ledge formation"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Lubrication is listed as prevention, not a cause."
+   },
+   "why": "Use of a lubricant (EDTA gel) eases file movement in small canals and is listed in ledge prevention; inadequate lubrication is a ledge cause.",
+   "variations": [
+    "Ledge causes → no straight-line access, inadequate lubrication, straight file in a curved canal.",
+    "Lubrication also prevents file separation."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 20, 24",
+   "source": "Past paper",
+   "pastSource": "Final Endo 413 recall (Dent 220), Q14b",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-08",
+   "lec": "E2",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Accidental injection",
+   "stem": "Injection of clear solution like sodium hypochlorite, chloroform or formalin loaded into an empty local anesthetic cartridge:",
+   "options": [],
+   "model": [
+    "Accidental injection"
+   ],
+   "why": "Accidental injection occurs when a clear solution such as NaOCl, chloroform or formalin is loaded into an empty LA cartridge. Patients feel immediate severe pain; consequences are worse with an inferior alveolar nerve block than infiltration.",
+   "variations": [
+    "Prevention → never reuse empty cartridges; label solutions.",
+    "Most devastating → NaOCl as an IANB."
+   ],
+   "ref": "Procedural Accidents study guide (Ch. 18), p 13, 35",
+   "source": "Past paper",
+   "pastSource": "Final Endo 413 recall (Dent 220), Q14",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-09",
+   "lec": "E2",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Ledge",
+   "stem": "Name the mishap?",
+   "options": [],
+   "model": [
+    "Ledge formation"
+   ],
+   "why": "The file has stopped short in a curved canal, creating an irregular step on the outer wall: a ledge — loss of WL and canal patency.",
+   "variations": [
+    "If boring continues → artificial canal, then perforation.",
+    "Management → precurved #10 file to bypass."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 19–21",
+   "source": "Past paper",
+   "pastSource": "OSPE revision deck",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "figure": "img/ledge.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-10",
+   "lec": "E2",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Apical perforation",
+   "stem": "Your master file is 35, your master cone is 55. Name the mishap.",
+   "options": [],
+   "model": [
+    "Apical perforation"
+   ],
+   "why": "A master cone much larger than the master apical file fits only when the apical constriction has been destroyed: the foramen has been overenlarged (apical perforation through the foramen).",
+   "variations": [
+    "Signs → bleeding, pain, sudden loss of the apical stop.",
+    "Treatment → new WL 1–2 mm short, MTA apical barrier."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 29–30",
+   "source": "Past paper",
+   "pastSource": "OSPE revision deck",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-11",
+   "lec": "E2",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Perforation",
+   "stem": "Name the mishap.",
+   "options": [],
+   "model": [
+    "Perforation"
+   ],
+   "why": "The radiograph shows filling material or a file leaving the root outline instead of following the canal — a root perforation.",
+   "variations": [
+    "Indicators → apex locator reading short, bleeding on paper points, radiograph.",
+    "Repair → MTA, as early as possible."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 28",
+   "source": "Past paper",
+   "pastSource": "OSPE revision deck",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "figure": "img/perforation.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-12",
+   "lec": "E2",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Cleaning and shaping errors",
+   "stem": "List 4 errors during cleaning and shaping, and 1 cause for each.",
+   "options": [],
+   "model": [
+    "Ledge formation — straight file in a curved canal / inadequate straight-line access",
+    "Instrument separation — limited flexibility, overuse, excessive force, improper use",
+    "Artificial canal (transportation) — continued boring after a ledge",
+    "Root perforation — instrumentation beyond the constriction or forcing through a ledge; stripping from overflaring the inner wall"
+   ],
+   "why": "The lecture's 'Accidents during cleaning and shaping': ledge formation, instrument separation, artificial canal creation, root perforation.",
+   "variations": [
+    "Prevention → straight-line access, precurve, lubricant, recapitulate.",
+    "Recognition of separation → shortened file, lost patency, radiograph."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 19–33",
+   "source": "Past paper",
+   "pastSource": "Final Endo 413 recall (Dent 220), SAQ 3",
+   "note": "Recalled as a short-answer topic; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PU-02",
+   "lec": "E2",
+   "fmt": "MCQ",
+   "stem": "Excessive force applied on file can cause many procedure mishaps like:",
+   "options": [
+    "Supracrestal perforation",
+    "Slipping the file in the canal",
+    "Shorting WL"
+   ],
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413 recall, Q3",
+   "unresolved": true,
+   "unresolvedNote": "The recalled options are incomplete and partly garbled. In the lecture, excessive force on files causes instrument separation and ledges (loss of working length); 'shorting WL' is the closest, but the original options and key are not known.",
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 20, 23",
+   "dupOf": null,
    "block": "Endodontics",
    "rotation": null
   },
@@ -2639,6 +3017,124 @@
    "rotation": null
   },
   {
+   "id": "PE-13",
+   "lec": "E3",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "MTA",
+   "stem": "What is the applied material?",
+   "options": [
+    "Mineral Trioxide Aggregate",
+    "Metal Trioxide Aggregate",
+    "Mineral Tetraoxide Aggregate",
+    "Material Tetraoxide Aggregate",
+    "Mineral Total Aggregate"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Incorrect name.",
+    "2": "Incorrect name.",
+    "3": "Incorrect name.",
+    "4": "Incorrect name."
+   },
+   "why": "MTA = Mineral Trioxide Aggregate, used to repair perforations (e.g. the pulp chamber floor) and as an apical barrier; it takes over 3 hours to set, so it is covered with a fast-setting cement.",
+   "variations": [
+    "Furcation repair steps → find site, clean, stop bleeding, MTA, cover, protect orifices.",
+    "Root-end filling → MTA in microsurgery."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 12, 34",
+   "source": "Past paper",
+   "pastSource": "Endo OSCE 217 / Final OSPE Endo 413, Q4",
+   "dupOf": null,
+   "figure": "img/mta.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-14",
+   "lec": "E3",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Ledge management",
+   "stem": "The patient came for the root canal treatment of tooth #31 that was previously initiated. Apex locator shows that the mesio-lingual canal is 20mm, the distal canal is 21mm, while the mesio-buccal canal was short from the apex with file length reaching up to 15mm. What would be your management?",
+   "options": [
+    "Irrigate the mesio-buccal canal and pre-curve a small file to navigate to full length.",
+    "Irrigate the mesio-buccal canal and apply force to reach the full length",
+    "Clean and shape the mesiobuccal canal at 15mm length.",
+    "Use a large rotary file to remove any obstruction and gain a glide path."
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Force creates an artificial canal or perforation.",
+    "2": "Accept a short WL only if the original canal cannot be found.",
+    "3": "Large files are stiff and worsen ledges."
+   },
+   "why": "A canal suddenly short of its length suggests a ledge or blockage. Management: irrigate/lubricate and bypass with a small precurved file (apical 2–3 mm bent) toward the original path; only if it cannot be located, shape to the new short WL.",
+   "variations": [
+    "If bypassed → reaming plus up-and-down motion to remove the ledge.",
+    "If impossible → obturate at the shorter WL and follow up."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 21",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413, Q27",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-15",
+   "lec": "E3",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "NaOCl accident",
+   "stem": "What treatment are you going to provide?",
+   "options": [],
+   "model": [
+    "No treatment is required (palliative care only)"
+   ],
+   "why": "The photo is a sodium hypochlorite accident; the textbook figure notes that no treatment was necessary and the swelling and hematoma disappeared within a few weeks. The lecture's management is palliative: analgesics and rest with reassurance, no antibiotics, antihistamines, ice packs then warm saline soaks.",
+   "variations": [
+    "Prognosis → subsides within weeks unless paresthesia or scarring.",
+    "If visible swelling → incision and drainage may be recommended."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 39",
+   "source": "Past paper",
+   "pastSource": "OSPE revision deck",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "figure": "img/naocl-face.jpg",
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-16",
+   "lec": "E3",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Separated instrument",
+   "stem": "Management of file separation.",
+   "options": [],
+   "model": [
+    "Attempt removal: bypass with a small file, then retrieve with ultrasonic tips or special pliers",
+    "If it cannot be bypassed or removed: prepare and obturate to the segment coronal to the instrument",
+    "Inform the patient (medico-legal); follow up",
+    "If symptoms persist or failure occurs: surgical treatment",
+    "Prognosis: best for a large instrument separated late near the WL"
+   ],
+   "why": "From the instrument separation treatment and prognosis slide.",
+   "variations": [
+    "Prevention → lubrication, inspect files, replace small files, discard fatigued NiTi.",
+    "Ultrasonic space on the inner wall to loosen the fragment."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 23–25",
+   "source": "Past paper",
+   "pastSource": "Final Endo 413 recall (Dent 220), SAQ 8",
+   "note": "Recalled as a short-answer topic; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
    "id": "E4-001",
    "lec": "E4",
    "fmt": "MCQ",
@@ -3345,6 +3841,98 @@
    ],
    "ref": "Non-surgical Retreatment, slide 29–60",
    "source": "New",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-17",
+   "lec": "E4",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Obturation removal",
+   "stem": "Which of the following is an effective method of removing gutta-percha from the canal?",
+   "options": [
+    "Use of mixture of chlorohexidine and Sodium hypochlorite solution.",
+    "Use of chemicals such as Chloroform.",
+    "Use of 6% Sodium hypochlorite solution.",
+    "Use of highly concentrated Chlorohexidine solution."
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Irrigant mixture, not a GP solvent.",
+    "2": "Irrigant, does not dissolve GP.",
+    "3": "Irrigant, does not dissolve GP."
+   },
+   "why": "GP removal: chemical solvents (chloroform, halothane, methylchloroform, xylene, eucalyptol), mechanical (hand and rotary files) and heat.",
+   "variations": [
+    "Paste removal → drilling or chemicals.",
+    "Mechanical → hand and rotary files."
+   ],
+   "ref": "Non-surgical Retreatment, slide 61",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 2 (2020), Q4",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-18",
+   "lec": "E4",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Treatment options",
+   "stem": "Which of the following is true regarding endodontic re-treatment?",
+   "options": [
+    "Surgical re-treatment is the first option for poorly obturated canal(s).",
+    "Non-surgical re-treatment should be attempted before surgical intervention.",
+    "Endodontic re-treatment is contraindicated in young patients.",
+    "Re-treatment is not the ideal treatment option for tooth with apical radiolucency."
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Non-surgical retreatment comes first when the canals are accessible.",
+    "2": "Age is not a contraindication.",
+    "3": "A lesion with a poor RCT is an indication."
+   },
+   "why": "Options for non-healing RCT are ordered: non-surgical retreatment first, then root-end surgery, then extraction or replantation. Surgery follows when retreatment fails or is not feasible.",
+   "variations": [
+    "If obstruction (long post) → surgery or referral.",
+    "Retreatment success → 40–100%, 81% Toronto."
+   ],
+   "ref": "Non-surgical Retreatment, slide 3, 23–24",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 2 (2020), Q5",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-19",
+   "lec": "E4",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Reasons for failure",
+   "stem": "Mention 3 reasons for failure of RCT.",
+   "options": [],
+   "model": [
+    "Inadequate access cavity (missed canals)",
+    "Coronal leakage",
+    "Procedural errors (perforation, ledge, separated file)",
+    "Insufficient irrigation",
+    "Inadequate cleaning and shaping",
+    "Inadequate obturation",
+    "Calcification"
+   ],
+   "why": "Any three from the reasons of RCT failure slide; the underlying cause is failure to eliminate microorganisms or their reintroduction.",
+   "variations": [
+    "Most common postoperative cause → lack of coronal seal.",
+    "Key to success → proper access."
+   ],
+   "ref": "Non-surgical Retreatment, slide 15–17",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413 SAQ 3",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
    "dupOf": null,
    "block": "Endodontics",
    "rotation": null
@@ -4110,6 +4698,90 @@
    "rotation": null
   },
   {
+   "id": "PE-20",
+   "lec": "E5",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Apicoectomy",
+   "stem": "One of the most common indications for peri-radicular surgery is:",
+   "options": [
+    "Missed (untreated) canal in the initial non-surgical root canal therapy.",
+    "Unsuccessful non-surgical root canal re-treatment.",
+    "Failure of initial non-surgical root canal therapy in medically compromised patients.",
+    "Failure of initial non-surgical root canal therapy due to visible vertical root fracture."
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "A missed canal is treated by non-surgical retreatment.",
+    "2": "Medical status is not the indication listed.",
+    "3": "Vertical root fracture → extraction or root removal."
+   },
+   "why": "Apicoectomy indications: complete C&S impossible orthograde, anatomic reasons, procedural mishaps, non-successful retreatment, horizontal apical fracture.",
+   "variations": [
+    "Aim → remove and seal noxious stimuli.",
+    "6 steps → flap, osteotomy, resection, retroprep, retrofill, suturing."
+   ],
+   "ref": "Endodontic Surgery, slide 14",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 2 (2020), Q7",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-21",
+   "lec": "E5",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Root-end resection",
+   "stem": "How much will you resect from the apex in apicoectomy?",
+   "options": [],
+   "model": [
+    "3 mm"
+   ],
+   "why": "Root-end resection removes the apical 3 mm, giving access to the palatal/lingual canal and facilitating retroprep and retrofill.",
+   "variations": [
+    "Root-end cavity → 3 mm Class I.",
+    "Bevel (microsurgery) → 0–10°."
+   ],
+   "ref": "Endodontic Surgery, slide 32",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413, Q2",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-22",
+   "lec": "E5",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Apicoectomy steps",
+   "stem": "What are the 6 main steps for apicoectomy?",
+   "options": [],
+   "model": [
+    "Flap design",
+    "Osteotomy",
+    "Lesion curettage",
+    "Root-end resection",
+    "Root-end cavity preparation (retroprep)",
+    "Root-end filling (retrofill)"
+   ],
+   "why": "From the 'How?' slide (the 'What?' slide lists flap, osteotomy, root resection, retroprep, retrofill, suturing).",
+   "variations": [
+    "Root-end filling material → MTA.",
+    "Resection → apical 3 mm."
+   ],
+   "ref": "Endodontic Surgery, slide 13, 15",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413 SAQ 6",
+   "note": "The answer was provided with the recall.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
    "id": "E6-001",
    "lec": "E6",
    "fmt": "MCQ",
@@ -4836,6 +5508,125 @@
    ],
    "ref": "Evaluation of Endodontic Outcomes, slide 24–25, 42–43",
    "source": "New",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-23",
+   "lec": "E6",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Causes of failure",
+   "stem": "The most common postoperative cause of failure is",
+   "options": [
+    "Lack of coronal seal.",
+    "Separated instruments.",
+    "Overextended obturation.",
+    "Transportation of the canal or apex."
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Operative cause.",
+    "2": "Operative cause.",
+    "3": "Operative cause."
+   },
+   "why": "Lack of coronal seal is the most common postoperative problem; the coronal restoration prevents saliva and bacteria reaching apically.",
+   "variations": [
+    "Preoperative → misdiagnosis, planning, case selection.",
+    "Operative → access, transportation, debridement, separation."
+   ],
+   "ref": "Evaluation of Endodontic Outcomes, slide 38",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 2 (2020), Q1 / Final Endo 217/413, Q8",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-24",
+   "lec": "E6",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Methods",
+   "stem": "Which of the following is the most practical means of assessing degree of healing after RCT in a tooth with periapical lesion?",
+   "options": [
+    "Clinical examination",
+    "Biopsy of the lesion",
+    "Radiographic evaluation",
+    "Histological examination"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Practical, but healing of a lesion is judged on radiographs.",
+    "1": "Invasive and impractical.",
+    "3": "Impractical."
+   },
+   "why": "Histologic examination is impractical; clinical and radiographic evaluations are the practical means, and the degree of healing of a periapical lesion is followed radiographically (lesion reduced, eliminated or new).",
+   "variations": [
+    "Lesion unchanged at 1 year → unsuccessful.",
+    "CBCT must be compared with a baseline."
+   ],
+   "ref": "Evaluation of Endodontic Outcomes, slide 17–23",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 2 (2020), Q2",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-25",
+   "lec": "E6",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Timing",
+   "stem": "The suggested recall period to evaluate root canal treatment is:",
+   "options": [
+    "When the patient feels any symptoms",
+    "Wait of six months before recall",
+    "Not mandatory to recall the patient",
+    "Wait of six weeks before recall"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Apical periodontitis is often asymptomatic.",
+    "2": "Recall is needed to judge outcome.",
+    "3": "Too early."
+   },
+   "why": "Evaluation runs from 6 months to 5 years, with a 6-month recall.",
+   "variations": [
+    "Decrease at 6 months → healing.",
+    "Unchanged at 1 year → unsuccessful."
+   ],
+   "ref": "Evaluation of Endodontic Outcomes, slide 12",
+   "source": "Past paper",
+   "pastSource": "Endo Quiz 2 (2020), Q3",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-26",
+   "lec": "E6",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Biological objectives",
+   "stem": "How to minimize bacterial count during RCT (list 3 only)?",
+   "options": [],
+   "model": [
+    "Careful instrumentation",
+    "Copious irrigation with NaOCl",
+    "Intracanal medicament (calcium hydroxide)"
+   ],
+   "why": "Biological objectives: complete debridement is virtually impossible, so bacterial counts are minimized by careful instrumentation, copious NaOCl and Ca(OH)2 medicament.",
+   "variations": [
+    "Bacteria present before obturation → poorer prognosis.",
+    "Rubber dam prevents reintroduction."
+   ],
+   "ref": "Evaluation of Endodontic Outcomes, slide 36",
+   "source": "Past paper",
+   "pastSource": "Final Endo 217/413 SAQ 1",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
    "dupOf": null,
    "block": "Endodontics",
    "rotation": null
