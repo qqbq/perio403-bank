@@ -816,6 +816,83 @@
    "rotation": null
   },
   {
+   "id": "PE-29",
+   "lec": "E1",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Apical periodontitis",
+   "stem": "Cause of non-microbial pulp necrosis:",
+   "options": [],
+   "model": [
+    "Trauma"
+   ],
+   "why": "Trauma can sever the blood supply and cause pulp necrosis without microorganisms; without bacterial contamination, no apical pathosis develops.",
+   "variations": [
+    "If bacteria later contaminate the necrotic pulp → apical periodontitis.",
+    "Major etiologic factor of pulpal disease → microbial irritants."
+   ],
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 21–22",
+   "source": "Past paper",
+   "pastSource": "Endo First-Term Final, Midterm Q2",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-30",
+   "lec": "E1",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Apical diagnosis",
+   "stem": "Root canal treatment done on #28. A week later the patient presents with swelling from #28. Diagnosis:",
+   "options": [
+    "Emergency RCT",
+    "Previously treated, acute abscess",
+    "Previously treated, chronic abscess"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "This is a treatment, not a diagnosis.",
+    "2": "Chronic abscess needs a sinus tract with minimal symptoms; swelling indicates acute."
+   },
+   "why": "The tooth is root-filled, so the pulpal diagnosis is previously treated. Swelling indicates an acute apical abscess (a sinus tract would mean chronic apical abscess). The answer key was not given in the recall; this answer follows the lecture.",
+   "variations": [
+    "If sinus tract and no swelling → previously treated, chronic apical abscess.",
+    "If percussion pain only → previously treated, symptomatic apical periodontitis."
+   ],
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 28–29; Non-surgical Retreatment, slide 2",
+   "source": "Past paper",
+   "pastSource": "Endo First-Term Final, Midterm Q5",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-31",
+   "lec": "E1",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Apical diagnosis",
+   "stem": "Root canal treated two years ago. The radiograph shows a periapical radiolucency and the patient has no clinical symptoms. Diagnosis:",
+   "options": [],
+   "model": [
+    "(Previously treated,) asymptomatic apical periodontitis"
+   ],
+   "why": "A periapical radiolucency without clinical symptoms is asymptomatic apical periodontitis; the tooth is previously treated. Two years with a persisting lesion is also an unsuccessful outcome.",
+   "variations": [
+    "If a sinus tract → chronic apical abscess.",
+    "Lesion unchanged ≥1 year → unsuccessful."
+   ],
+   "ref": "Pathogenesis of Pulp and Periapical Diseases, slide 27; Evaluation of Endodontic Outcomes, slide 12",
+   "source": "Past paper",
+   "pastSource": "Endo First-Term Final, Midterm Q6",
+   "note": "Only the answer was given in the collection; there are no options, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
    "id": "PU-01",
    "lec": "E1",
    "fmt": "MCQ",
@@ -2030,6 +2107,34 @@
    "source": "Past paper",
    "pastSource": "Final Endo 413 recall (Dent 220), SAQ 3",
    "note": "Recalled as a short-answer topic; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-27",
+   "lec": "E2",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Perforation signs",
+   "stem": "List 5 ways to detect a perforation.",
+   "options": [],
+   "model": [
+    "Sudden pain during instrumentation despite adequate anesthesia",
+    "Sudden hemorrhage (bleeding on the paper-point tip)",
+    "Burning pain or bad taste during irrigation",
+    "Radiographically malpositioned file",
+    "Apex locator reading far short of the working length"
+   ],
+   "why": "These are the early signs of perforation on the lecture slide; for apical perforation, sudden loss of the apical stop is added.",
+   "variations": [
+    "If detected → repair as early as possible, ideally with MTA.",
+    "Furcation → stop bleeding first."
+   ],
+   "ref": "Procedural Accidents (Dr. Shimaa Rifaat), slide 9, 29",
+   "source": "Past paper",
+   "pastSource": "Endo First-Term Final, SAQ 4",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
    "dupOf": null,
    "block": "Endodontics",
    "rotation": null
@@ -3931,7 +4036,7 @@
    ],
    "ref": "Non-surgical Retreatment, slide 15–17",
    "source": "Past paper",
-   "pastSource": "Final Endo 217/413 SAQ 3",
+   "pastSource": "Final Endo 217/413 SAQ 3 / Endo First-Term Final, SAQ 2",
    "note": "Recalled as a short-answer question; model answer written from the lecture.",
    "dupOf": null,
    "block": "Endodontics",
@@ -5627,6 +5732,33 @@
    "source": "Past paper",
    "pastSource": "Final Endo 217/413 SAQ 1",
    "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Endodontics",
+   "rotation": null
+  },
+  {
+   "id": "PE-28",
+   "lec": "E6",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "AAE terms",
+   "stem": "Describe the classification of success and failure according to the ADA.",
+   "options": [],
+   "model": [
+    "Healed: functional, asymptomatic, no or minimal radiographic periradicular pathosis",
+    "Nonhealed: nonfunctional, symptomatic, with or without radiographic pathosis",
+    "Healing: functional, symptomatic or asymptomatic, with or without pathosis (lesion reducing)",
+    "Functional: tooth serving its intended purpose in the dentition"
+   ],
+   "why": "The lecture gives these 'new terms' for outcome as the AAE classification; the recall says ADA, most likely meaning the same classification.",
+   "variations": [
+    "Older terms → success / failure / uncertain prognosis.",
+    "Lesion unchanged at 1 year → unsuccessful."
+   ],
+   "ref": "Evaluation of Endodontic Outcomes, slide 7–11",
+   "source": "Past paper",
+   "pastSource": "Endo First-Term Final, SAQ 3",
+   "note": "The recall names the ADA; the lecture presents this classification under the AAE. Model answer from the lecture.",
    "dupOf": null,
    "block": "Endodontics",
    "rotation": null
