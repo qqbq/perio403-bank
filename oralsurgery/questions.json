@@ -3,19 +3,23 @@
  "lectures": {
   "IM": {
    "title": "Impacted Teeth",
-   "lecturer": "Dr. Ahmed AlSubaie · Exam: 10 MCQ + 4 SAQ"
+   "lecturer": "Dr. Ahmed AlSubaie · Exam: 10 MCQ + 4 SAQ",
+   "art": "impacted"
   },
   "CY": {
    "title": "Cysts and Apicoectomy",
-   "lecturer": "Dr. Hesham Fattouh · Exam: 5 MCQ + 1 SAQ"
+   "lecturer": "Dr. Hesham Fattouh · Exam: 5 MCQ + 1 SAQ",
+   "art": "cyst"
   },
   "PP": {
    "title": "Pre-Prosthetic Surgery",
-   "lecturer": "Exam: 6 MCQ + 2 SAQ"
+   "lecturer": "Exam: 6 MCQ + 2 SAQ",
+   "art": "denture"
   },
   "MS": {
    "title": "Maxillary Sinus",
-   "lecturer": "Exam: 3 MCQ + 1 SAQ"
+   "lecturer": "Exam: 3 MCQ + 1 SAQ",
+   "art": "sinus"
   }
  },
  "questions": [
@@ -5277,5 +5281,27 @@
    "rotation": null
   }
  ],
- "unresolved": []
+ "unresolved": [],
+ "mock": [
+  [
+   "IM",
+   10,
+   4
+  ],
+  [
+   "CY",
+   5,
+   1
+  ],
+  [
+   "PP",
+   6,
+   2
+  ],
+  [
+   "MS",
+   3,
+   1
+  ]
+ ]
 }
