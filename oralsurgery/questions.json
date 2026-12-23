@@ -1577,6 +1577,199 @@
    "rotation": null
   },
   {
+   "id": "PS-41",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Definition",
+   "stem": "A 22 year old patient has a horizontal third molar that has not erupted, although the full crown appears in the oral cavity. What is this tooth called?",
+   "options": [],
+   "model": [
+    "Impacted"
+   ],
+   "why": "It has failed to reach its functional position within the expected time, even though part of it is visible. The other recalled options were 'transposed' and 'unerupted'.",
+   "variations": [
+    "Still within eruption age → unerupted.",
+    "Swapped position → transposed."
+   ],
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 3–5",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-42",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Decision making",
+   "stem": "An older patient has an impacted tooth with no symptoms. What do you do?",
+   "options": [],
+   "model": [
+    "Follow up regularly (yearly), acting on the findings"
+   ],
+   "why": "Over 40 with complete bone coverage and no pathology, extraction is usually not recommended but long-term follow-up is needed.",
+   "variations": [
+    "Pathology or infection → extract.",
+    "Under a planned denture with thin cover → extract."
+   ],
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 20",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-43",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Decision making",
+   "stem": "Tooth #17 is impacted and the adjacent #18 has mild root resorption, 3 mm pocket depth and no mobility. What is the management?",
+   "options": [],
+   "model": [
+    "Refer to the surgeon to extract #17 only"
+   ],
+   "why": "Remove the impacted third molar early; the second molar can be kept.",
+   "variations": [
+    "Severe resorption with mobility → reassess #18.",
+    "#17 = lower left third molar (Universal)."
+   ],
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 16",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-44",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Complications",
+   "stem": "During extraction of a mandibular third molar, the distal root is displaced. Into which space?",
+   "options": [],
+   "model": [
+    "Submandibular space"
+   ],
+   "why": "The thin lingual plate in the third molar region opens to the submandibular space. This point was not found in the slide text; the answer is standard textbook knowledge, so check your notes.",
+   "variations": [
+    "Maxillary third molar → infratemporal space.",
+    "Maxillary molar root → sinus."
+   ],
+   "ref": "Recall answer",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-45",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Complications",
+   "stem": "Which statement about maxillary third molar displacement is FALSE: a maxillary third molar goes into the infratemporal space, and it is retrieved by a Caldwell-Luc approach.",
+   "options": [],
+   "model": [
+    "The Caldwell-Luc part is false"
+   ],
+   "why": "Caldwell-Luc enters the maxillary sinus. It does not reach the infratemporal space. This point was not found in the slide text; the answer is standard textbook knowledge, so check your notes.",
+   "variations": [
+    "Tooth or root in the antrum → Caldwell-Luc.",
+    "Infratemporal space → oral surgeon."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 51–53",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-46",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Dry socket",
+   "stem": "A patient complains of pain 3 days after extraction. What do you do?",
+   "options": [],
+   "model": [
+    "Irrigate the socket with saline (dry socket)"
+   ],
+   "why": "Alveolar osteitis is the first listed complication; management starts with gentle irrigation.",
+   "variations": [
+    "Prevention → chlorhexidine 0.12%, atraumatic surgery.",
+    "Routine antibiotics not needed."
+   ],
+   "ref": "Management of Impacted Teeth, slide 1–6",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-47",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Complications",
+   "stem": "What causes trismus after impacted third molar surgery, and name the muscle involved.",
+   "options": [],
+   "model": [
+    "Inflammation from surgical trauma (or the inferior alveolar nerve block) in the muscles of mastication",
+    "Mainly the medial pterygoid (the masseter can also be involved)"
+   ],
+   "why": "Inflamed muscles limit mouth opening. This point was not found in the slide text; the answer is standard textbook knowledge, so check your notes.",
+   "variations": [
+    "Atraumatic surgery → less trismus.",
+    "Persisting or worsening → suspect infection."
+   ],
+   "ref": "Recall question",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-48",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Impacted canine",
+   "stem": "A permanent canine is mesioangularly impacted and has not passed the midline of the lateral incisor, crowding is minimal, and the primary canine is retained. How do you manage it?",
+   "options": [],
+   "model": [
+    "Extract the primary canine and reposition the permanent canine orthodontically"
+   ],
+   "why": "The canine is in a favourable position to be guided.",
+   "variations": [
+    "Age 10–13, palatal, not palpable → interceptive extraction.",
+    "Unfavourable position → surgical removal or transplantation."
+   ],
+   "ref": "Management of Impacted Teeth, slide 56–58",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
    "id": "PSU-01",
    "lec": "IM",
    "fmt": "MCQ",
@@ -1592,6 +1785,40 @@
    "dupOf": null,
    "ref": "Impactions (Dr. Ahmed AlSubaie), slide 10, 19",
    "unresolvedNote": "The stem and the third option were recalled incompletely and no key was given. If the missing part describes pericoronitis, the lecture supports extraction (the most common indication after age 20).",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PSU-02",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "stem": "A patient for orthognathic surgery has a mandibular third molar that should be extracted. When is the most appropriate time?",
+   "options": [
+    "3–6 months before surgery"
+   ],
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "unresolved": true,
+   "dupOf": null,
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 11",
+   "unresolvedNote": "The recall itself marks the answer with question marks, and the lecture slide on this is partly hidden. Textbooks commonly advise at least 6 months before a sagittal split osteotomy.",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PSU-03",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "stem": "Autotransplantation of an impacted canine: how long is it splinted?",
+   "options": [
+    "6 months"
+   ],
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "unresolved": true,
+   "dupOf": null,
+   "ref": "Management of Impacted Teeth, slide 56",
+   "unresolvedNote": "The recalled '6 months' is doubtful: a transplanted tooth is usually splinted for a few weeks only, because long rigid splinting favours ankylosis. The slides do not give a duration.",
    "block": "Oral Surgery",
    "rotation": null
   },
@@ -2577,6 +2804,252 @@
    "source": "Past paper",
    "pastSource": "Surgery recall (Dec 2025)",
    "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-31",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Types",
+   "stem": "What is the most common odontogenic cyst?",
+   "options": [],
+   "model": [
+    "Periapical (radicular) cyst"
+   ],
+   "why": "It forms at the apex of a non-vital tooth.",
+   "variations": [
+    "Left after extraction → residual cyst.",
+    "On the lateral root surface → lateral cyst."
+   ],
+   "ref": "Cysts lecture 1, slide 9–10",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-32",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Radiography",
+   "stem": "Which cyst is associated with a radiopaque appearance?",
+   "options": [],
+   "model": [
+    "Gorlin cyst (calcifying odontogenic cyst)"
+   ],
+   "why": "It can contain calcifications, so it may show radiopacity. This point was not found in the slide text; the answer is standard textbook knowledge, so check your notes.",
+   "variations": [
+    "Most jaw cysts → radiolucent.",
+    "Radicular cyst → radiolucent with a corticated border."
+   ],
+   "ref": "Recall answer",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-33",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Recurrence",
+   "stem": "Which cyst has a high recurrence rate?",
+   "options": [],
+   "model": [
+    "Odontogenic keratocyst (20–60%)"
+   ],
+   "why": "The lecture gives 20–60% recurrence.",
+   "variations": [
+    "High recurrence → enucleation with curettage.",
+    "Now classified as a tumour."
+   ],
+   "ref": "Cysts lecture 1, slide 59",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-34",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Types",
+   "stem": "What is the soft tissue counterpart of the dentigerous cyst?",
+   "options": [],
+   "model": [
+    "Eruption cyst"
+   ],
+   "why": "It is the dentigerous cyst of an erupting tooth, in soft tissue.",
+   "variations": [
+    "May need no enucleation once the tooth erupts.",
+    "Marsupialization assists eruption."
+   ],
+   "ref": "Cysts lecture 1, slide 46, 48",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-35",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Types",
+   "stem": "Which of the following is NOT associated with an impacted tooth?",
+   "options": [],
+   "model": [
+    "Residual cyst"
+   ],
+   "why": "A residual cyst remains after a tooth has been extracted.",
+   "variations": [
+    "Around the crown of an unerupted tooth → dentigerous.",
+    "Incomplete removal of a radicular cyst → residual."
+   ],
+   "ref": "Cysts lecture 1, slide 10",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-36",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Radiography",
+   "stem": "Identify the lesion in the radiograph.",
+   "options": [],
+   "model": [
+    "Dentigerous cyst"
+   ],
+   "why": "A radiolucency surrounds the crown of an unerupted molar.",
+   "variations": [
+    "Large and symptomatic → enucleate with extraction.",
+    "Eruption wanted → marsupialization."
+   ],
+   "ref": "Cysts lecture 1, slide 9, 46–48",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "The recall records only the answer 'dentigerous cyst' with this picture; the question wording was written to match.",
+   "dupOf": null,
+   "figure": "img/dent.jpg",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-37",
+   "lec": "CY",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Treatment",
+   "stem": "A large symptomatic dentigerous cyst. What is the treatment?",
+   "options": [
+    "Enucleation and extraction",
+    "Curettage"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Curettage alone does not remove the cyst and its tooth."
+   },
+   "why": "Removing the cyst together with the involved tooth is the definitive treatment.",
+   "variations": [
+    "Medically compromised or near vital structures → marsupialization first.",
+    "Tooth to be kept → marsupialize to assist eruption."
+   ],
+   "ref": "Cysts lecture 1, slide 46–50",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-38",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Marsupialization",
+   "stem": "List the indications of marsupialization.",
+   "options": [],
+   "model": [
+    "Medically compromised patient",
+    "Difficult surgical access or proximity to vital structures (risk of oroantral or oronasal fistula, devitalizing teeth, jaw fracture)",
+    "To assist tooth eruption"
+   ],
+   "why": "It is less traumatic and spares structures.",
+   "variations": [
+    "Disadvantage → pathologic tissue left behind.",
+    "May be followed by enucleation."
+   ],
+   "ref": "Cysts lecture 1, slide 48–49",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-39",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Diagnosis",
+   "stem": "Case of a lateral periodontal cyst: how do you confirm the clinical diagnosis?",
+   "options": [],
+   "model": [
+    "The associated tooth is vital"
+   ],
+   "why": "A vital tooth separates it from a lateral radicular cyst.",
+   "variations": [
+    "Non-vital tooth → lateral radicular cyst.",
+    "Final diagnosis → histopathology."
+   ],
+   "ref": "Recall answer",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself. This point was not found in the slide text; the answer is standard textbook knowledge, so check your notes.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-40",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Treatment",
+   "stem": "Lateral periodontal cyst: what is the treatment?",
+   "options": [],
+   "model": [
+    "Surgical enucleation, keeping the vital tooth, and send the specimen for histopathology"
+   ],
+   "why": "A small, well-defined cyst is enucleated.",
+   "variations": [
+    "Large cyst near vital structures → marsupialize.",
+    "All tissue → pathology."
+   ],
+   "ref": "Cysts lecture 1, slide 25–40",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture. This point was not found in the slide text; the answer is standard textbook knowledge, so check your notes.",
    "dupOf": null,
    "block": "Oral Surgery",
    "rotation": null
@@ -3784,6 +4257,208 @@
    "rotation": null
   },
   {
+   "id": "PS-23",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Alveoloplasty",
+   "stem": "What is an advantage of intraseptal alveoloplasty?",
+   "options": [],
+   "model": [
+    "Reduction of the labial/buccal undercut (without losing ridge height)"
+   ],
+   "why": "Dean's technique removes the intraseptal bone and repositions the labial cortex, correcting the undercut.",
+   "variations": [
+    "Periosteum stays attached → less resorption.",
+    "Splint or immediate denture can hold the result."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 26–29",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-24",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Tori",
+   "stem": "Which of the following is NOT an indication to surgically remove a palatal torus?",
+   "options": [],
+   "model": [
+    "An extremely small torus"
+   ],
+   "why": "Small tori are removed only if irregular, extremely undercut, or in the posterior palatal seal area.",
+   "variations": [
+    "Large torus before a denture → remove.",
+    "Ulcerated overlying mucosa → a reason to treat."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 43",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-25",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Tori",
+   "stem": "Which of the following is NOT a purpose of the splint after palatal torus removal?",
+   "options": [],
+   "model": [
+    "Helping in swallowing"
+   ],
+   "why": "The splint or pressure dressing prevents haematoma and pressure necrosis of the thin mucosa.",
+   "variations": [
+    "Lined with a soft liner.",
+    "Complications → haematoma, nasal floor fracture, flap necrosis."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 47",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-26",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Tori",
+   "stem": "Which of the following is NOT a complication of mandibular tori removal?",
+   "options": [],
+   "model": [
+    "Ulceration"
+   ],
+   "why": "Recalled answer. The lecture describes haematoma, unfavourable fracture and exposed bone as concerns.",
+   "variations": [
+    "Keep the bur trough parallel to the medial mandible.",
+    "Keep a midline band of tissue in bilateral cases."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 48–51",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-27",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Alveoloplasty",
+   "stem": "What is the correct operative sequence for bony irregularities?",
+   "options": [],
+   "model": [
+    "Incision",
+    "Reflection",
+    "Recontouring",
+    "Smoothing",
+    "Trimming",
+    "Suturing"
+   ],
+   "why": "Flap first, bone work next, then soft tissue trimming and closure.",
+   "variations": [
+    "Envelope flap is the usual access.",
+    "Avoid excessive reflection."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 18–20",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-28",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Resorption",
+   "stem": "List the problems of an atrophic (severely resorbed) ridge.",
+   "options": [],
+   "model": [
+    "Increased interarch space",
+    "Greater influence of the surrounding soft tissue",
+    "Decreased denture stability and retention",
+    "Higher risk of spontaneous mandibular fracture"
+   ],
+   "why": "All follow from loss of bone height.",
+   "variations": [
+    "Mandible resorbs more than maxilla.",
+    "Fracture is the most severe."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 4",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-29",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Tuberosity",
+   "stem": "What is the problem shown in the picture?",
+   "options": [],
+   "model": [
+    "Limited interarch distance (excess tissue in the maxillary tuberosity area)"
+   ],
+   "why": "The enlarged tuberosity nearly reaches the lower ridge, leaving no room for a denture base.",
+   "variations": [
+    "Bony or soft tissue excess → radiograph or probing.",
+    "Treatment → tuberosity reduction."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 11, 30; Pre-prosthetic lecture 2, slide 3–4",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "figure": "img/interarch.jpg",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-30",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Tuberosity",
+   "stem": "Why is an OPG (panoramic radiograph) taken before tuberosity reduction?",
+   "options": [],
+   "model": [
+    "To tell whether the excess is bone or soft tissue and how much soft tissue can be removed",
+    "To see the position and pneumatization of the maxillary sinus"
+   ],
+   "why": "Both decide how much can safely be removed.",
+   "variations": [
+    "Probing under anaesthesia also measures soft tissue.",
+    "Avoid perforating the sinus floor."
+   ],
+   "ref": "Pre-prosthetic lecture 2, slide 4; Pre-prosthetic lecture 1, slide 8, 31",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
    "id": "MS-001",
    "lec": "MS",
    "fmt": "MCQ",
@@ -4496,6 +5171,106 @@
    "ref": "Maxillary Sinusitis and OAC, slide 45–48",
    "source": "Past paper",
    "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-49",
+   "lec": "MS",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Complications",
+   "stem": "Untreated maxillary sinusitis may lead to:",
+   "options": [],
+   "model": [
+    "Orbital cellulitis"
+   ],
+   "why": "Also cavernous sinus thrombosis, meningitis, osteomyelitis and intracranial abscess.",
+   "variations": [
+    "Proptosis, eye movement pain → orbital spread.",
+    "Treat with antibiotics and decongestants."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 42",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-50",
+   "lec": "MS",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "OAF closure",
+   "stem": "A healthy (ASA I) patient: after extracting the maxillary first molar a bone fragment is attached to the root and there is a 7 mm sinus opening. What is the management?",
+   "options": [],
+   "model": [
+    "Buccal advancement flap"
+   ],
+   "why": "A large opening needs primary closure with a flap.",
+   "variations": [
+    "Edentulous patient → palatal rotation flap keeps vestibular depth.",
+    "Give sinus precautions."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 44–48",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-51",
+   "lec": "MS",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Radiography",
+   "stem": "Thickening of the mucosa at the antral borders on a radiograph: does it always mean severe sinusitis?",
+   "options": [],
+   "model": [
+    "No: it can be seen in healthy, asymptomatic people on routine radiographs"
+   ],
+   "why": "The recalled option 'always severe sinusitis' is the false one.",
+   "variations": [
+    "Normal mucosa → 1–2 mm.",
+    "Thickened walls → usually chronic disease."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 15",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "figure": "img/ct.jpg",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-52",
+   "lec": "MS",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Treatment",
+   "stem": "Name 2 decongestant medications used for maxillary sinusitis.",
+   "options": [],
+   "model": [
+    "Ephedrine 0.5–2% nasal drops",
+    "Xylometazoline 0.1%",
+    "Phenylephrine 0.25%",
+    "Pseudoephedrine tablets"
+   ],
+   "why": "Any two.",
+   "variations": [
+    "They reduce oedema and help drainage.",
+    "Used after oroantral closure for about 1 week."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 40",
+   "source": "Past paper",
+   "pastSource": "Surgery final recall",
    "note": "Recalled as a short-answer question; model answer written from the lecture.",
    "dupOf": null,
    "block": "Oral Surgery",
