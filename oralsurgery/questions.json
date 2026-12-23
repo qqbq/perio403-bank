@@ -1300,6 +1300,302 @@
    "rotation": null
   },
   {
+   "id": "PS-01",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "IAN risk",
+   "stem": "Radiograph shows impacted mandibular third molar located near the inferior alveolar canal and its root appears darker?",
+   "options": [
+    "Root resorption",
+    "Root is close to IA canal"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Darkening where the root crosses the canal is a nerve proximity sign, not resorption."
+   },
+   "why": "Darkening of the root is one of Rood and Shehab's seven predictors of inferior alveolar nerve injury.",
+   "variations": [
+    "Other root signs → deflection, narrowing, dark bifid apex.",
+    "Canal signs → interrupted white line, diversion, narrowing."
+   ],
+   "ref": "Management of Impacted Teeth, slide 14–15",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-02",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Definition",
+   "stem": "A 18 year old female patient came for oral examination; the third molars are not shown and the radiograph shows incomplete root formation. What do you call this tooth?",
+   "options": [],
+   "model": [
+    "Unerupted"
+   ],
+   "why": "Roots complete at about 18 and eruption finishes at 20–24, so the tooth is still within its developmental period: unerupted, not impacted.",
+   "variations": [
+    "Failed to erupt in the expected period → impacted.",
+    "Fused to bone → ankylosed."
+   ],
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 3, 5",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-03",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Terminology",
+   "stem": "A 30 years old patient has no complaint and came for examination; radiograph reveals impacted third molar. 2nd molar has distal caries. The third molar is:",
+   "options": [
+    "Symptomatic diseased",
+    "Asymptomatic disease free",
+    "Symptomatic disease free",
+    "Asymptomatic diseased"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "There are no symptoms.",
+    "1": "Caries on the adjacent tooth means disease is present.",
+    "2": "There are no symptoms and disease is present."
+   },
+   "why": "Asymptomatic means no symptoms, not no disease. Distal caries on the second molar makes it diseased.",
+   "variations": [
+    "No symptoms and no pathology → asymptomatic disease free.",
+    "Pain with pericoronitis → symptomatic diseased."
+   ],
+   "ref": "Management of Impacted Teeth, slide 12",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-04",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Difficulty",
+   "stem": "Which classification of mandibular third molar impaction is the most difficult to extract?",
+   "options": [
+    "Mesioangular",
+    "Mesioangular",
+    "Distoangular"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Least difficult.",
+    "1": "Least difficult (the recall repeats this option)."
+   },
+   "why": "Distoangular is the most difficult; mesioangular the least.",
+   "variations": [
+    "Vertical and horizontal → intermediate.",
+    "Class III + Position C also adds difficulty."
+   ],
+   "ref": "Management of Impacted Teeth, slide 48",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-05",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Flap design",
+   "stem": "Which type of flap design is commonly used in impacted third molar extraction?",
+   "options": [
+    "Envelope",
+    "Triangular"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "A releasing incision variation used when access is insufficient."
+   },
+   "why": "The envelope flap gives good exposure, can be extended, has a broad base with good blood supply and closes easily.",
+   "variations": [
+    "Deep impaction → triangular variation.",
+    "Keep the distal incision buccal (lingual nerve)."
+   ],
+   "ref": "Management of Impacted Teeth, slide 30–33",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-06",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Coronectomy",
+   "stem": "When is coronectomy indicated?",
+   "options": [
+    "Infection",
+    "Root fractured during procedure",
+    "It is near the IAN"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Active infection is a contraindication.",
+    "1": "Not an indication listed."
+   },
+   "why": "Coronectomy keeps the roots when they are intimately related to the inferior alveolar nerve.",
+   "variations": [
+    "Horizontal impaction → contraindicated.",
+    "Roots left ≥3 mm below the crest."
+   ],
+   "ref": "Management of Impacted Teeth, slide 35–41",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-07",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Indications",
+   "stem": "List 4 indications of surgical removal (of impacted teeth).",
+   "options": [],
+   "model": [
+    "Pericoronitis",
+    "Periodontal disease of the adjacent molar",
+    "Dental caries",
+    "Root resorption of the adjacent tooth",
+    "Associated cyst or tumor",
+    "Under a planned prosthesis",
+    "Prevention of jaw fracture",
+    "Orthodontic reasons"
+   ],
+   "why": "Any four.",
+   "variations": [
+    "Most common after 20 → pericoronitis.",
+    "Crowding alone is not proven."
+   ],
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 10–19",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-08",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Classification",
+   "stem": "Describe the Pell & Gregory classification of the tooth in the picture (position and class).",
+   "options": [],
+   "model": [
+    "Class III",
+    "Position B"
+   ],
+   "why": "The third molar lies within the ramus (no room: Class III) and its occlusal surface is between the second molar occlusal plane and cervical line (Position B).",
+   "variations": [
+    "Level with the second molar → Position A.",
+    "Half covered by ramus → Class II."
+   ],
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 6",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "The recall gives Class III, position B; the drawing agrees.",
+   "dupOf": null,
+   "figure": "img/pell.jpg",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-09",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Technique",
+   "stem": "List 2 advantages of tooth sectioning.",
+   "options": [],
+   "model": [
+    "Less bone needs to be removed",
+    "Less force is needed, so less risk of root or jaw fracture and damage to adjacent structures"
+   ],
+   "why": "The lecture says a need for more force signals that the tooth should be divided. The two advantages as worded here are standard oral surgery textbook points.",
+   "variations": [
+    "Resistance to elevation → section, remove bone or make a purchase point.",
+    "Sequence → flap, bone, section, deliver, close."
+   ],
+   "ref": "Management of Impacted Teeth, slide 34",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "The slides do not list these advantages as such; check your lecture notes.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-10",
+   "lec": "IM",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Technique",
+   "stem": "List the sequence of mandibular 3rd molar surgical extraction.",
+   "options": [],
+   "model": [
+    "Reflect an adequate flap",
+    "Remove overlying bone",
+    "Section the tooth",
+    "Deliver the sections with an elevator",
+    "Prepare the wound and close"
+   ],
+   "why": "The five steps in order.",
+   "variations": [
+    "Envelope flap commonly used.",
+    "Irrigate while drilling."
+   ],
+   "ref": "Management of Impacted Teeth, slide 1; Impactions (Dr. Ahmed AlSubaie), slide 23–27",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PSU-01",
+   "lec": "IM",
+   "fmt": "MCQ",
+   "stem": "A 23 year old patient complains of pain from the 3rd molar …, what is the management?",
+   "options": [
+    "Extract the tooth",
+    "Recall after 2 years",
+    "Recall every 6 months and evaluate for 2 years … second episode"
+   ],
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "unresolved": true,
+   "dupOf": null,
+   "ref": "Impactions (Dr. Ahmed AlSubaie), slide 10, 19",
+   "unresolvedNote": "The stem and the third option were recalled incompletely and no key was given. If the missing part describes pericoronitis, the lecture supports extraction (the most common indication after age 20).",
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
    "id": "CY-001",
    "lec": "CY",
    "fmt": "MCQ",
@@ -2229,6 +2525,58 @@
    ],
    "ref": "Cysts lecture 2, slide 12–13",
    "source": "New",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-11",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Why treat",
+   "stem": "List 2 reasons why we should remove cysts.",
+   "options": [],
+   "model": [
+    "They may become infected and painful",
+    "They grow and destroy surrounding structures (sinus, nose, tooth eruption, pathological jaw fracture)",
+    "Some behave aggressively with high recurrence (keratocyst)",
+    "Some undergo change into tumours (ameloblastoma, mucoepidermoid carcinoma)"
+   ],
+   "why": "Any two.",
+   "variations": [
+    "All tissue → histopathology.",
+    "Large cyst near vital structures → marsupialize."
+   ],
+   "ref": "Cysts lecture 1, slide 25",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-12",
+   "lec": "CY",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Marsupialization",
+   "stem": "An advantage of marsupialization:",
+   "options": [],
+   "model": [
+    "Protects vital structures from damage",
+    "It is a simple procedure"
+   ],
+   "why": "Marsupialization opens a window and leaves the lining, sparing vital structures.",
+   "variations": [
+    "Disadvantage → pathologic tissue left in place.",
+    "Also lowers intracystic pressure."
+   ],
+   "ref": "Cysts lecture 1, slide 49",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
    "dupOf": null,
    "block": "Oral Surgery",
    "rotation": null
@@ -3230,6 +3578,212 @@
    "rotation": null
   },
   {
+   "id": "PS-13",
+   "lec": "PP",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Planning",
+   "stem": "Principle of patient evaluation and treatment planning:",
+   "options": [
+    "Soft tissue surgeries then bone surgeries",
+    "Bone surgeries then soft tissue surgeries"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Soft tissue surgery is delayed until bone problems are corrected."
+   },
+   "why": "Bone first, to conserve keratinized tissue.",
+   "variations": [
+    "Never start before the prosthesis is planned.",
+    "Conserve tissue for implants."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 16",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-14",
+   "lec": "PP",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Evaluation",
+   "stem": "What structure are you inspecting in the anterior mandible that is important for lower denture support?",
+   "options": [
+    "Mylohyoid",
+    "Genioglossus"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The mylohyoid is assessed along the posterior lingual ridge."
+   },
+   "why": "The genioglossus attachment in the anterior mandible must be assessed; with tongue movement it can dislodge the lower denture.",
+   "variations": [
+    "Posterior lingual → mylohyoid.",
+    "Both are common causes of lower denture displacement."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 15",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-15",
+   "lec": "PP",
+   "fmt": "MCQ",
+   "kind": "past",
+   "topic": "Alveoloplasty",
+   "stem": "Which simple alveoloplasty is performed after simple tooth extraction?",
+   "options": [
+    "Bone grafting",
+    "Digital compression of the lateral walls"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Grafting is not the simplest alveoloplasty."
+   },
+   "why": "Digital compression of the socket walls is the simplest alveoloplasty.",
+   "variations": [
+    "Gross irregularity → flap and recontouring.",
+    "Undercut with good height → Dean's technique."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 17",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-16",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Epulis fissuratum",
+   "stem": "When is a nonsurgical treatment used in inflammatory fibrous hyperplasia?",
+   "options": [],
+   "model": [
+    "In early stages with minimal fibrosis (denture with soft liner)"
+   ],
+   "why": "Once fibrosis is significant, excision is the treatment of choice.",
+   "variations": [
+    "Cause → ill-fitting denture.",
+    "Excised tissue → pathology."
+   ],
+   "ref": "Pre-prosthetic lecture 2, slide 13",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-17",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Splint",
+   "stem": "Advantage of using a splint after surgery:",
+   "options": [],
+   "model": [
+    "Improves tissue adaptation",
+    "Reduces postoperative bleeding and edema",
+    "Protects the surgical site"
+   ],
+   "why": "Listed functions of immediate dentures, which act as a splint.",
+   "variations": [
+    "Palatal torus → splint prevents haematoma.",
+    "Dean's technique → splint holds the bone position."
+   ],
+   "ref": "Pre-prosthetic lecture 2, slide 28",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-18",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Lip switch",
+   "stem": "When is the transpositional flap vestibuloplasty (lip switch) indicated?",
+   "options": [],
+   "model": [
+    "Adequate anterior mandibular height (at least 15 mm) with inadequate facial vestibular depth"
+   ],
+   "why": "The lecture's indication.",
+   "variations": [
+    "Disadvantages → relapse and scarring.",
+    "Flaps → lingually based mucosal, labially based periosteal."
+   ],
+   "ref": "Pre-prosthetic lecture 2, slide 39",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "The recalled options were incomplete ('10 mm facial vestibular depth' with small or large lip), so it is shown as a card with the lecture's answer.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-19",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Resorption",
+   "stem": "What is the most severe complication of severe mandibular resorption?",
+   "options": [],
+   "model": [
+    "Spontaneous (pathological) fracture of the mandible"
+   ],
+   "why": "Severe resorption markedly raises the risk of spontaneous mandibular fracture.",
+   "variations": [
+    "Also → more interarch space, less denture stability.",
+    "Mandible resorbs more than maxilla."
+   ],
+   "ref": "Pre-prosthetic lecture 1, slide 4",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-20",
+   "lec": "PP",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Frenectomy",
+   "stem": "List 2 procedures done when performing labial frenectomy.",
+   "options": [],
+   "model": [
+    "Simple excision",
+    "Z-plasty",
+    "Localized vestibuloplasty",
+    "Laser-assisted frenectomy"
+   ],
+   "why": "Any two of the lecture's techniques.",
+   "variations": [
+    "Narrow band → excision or Z-plasty.",
+    "Wide base → localized vestibuloplasty."
+   ],
+   "ref": "Pre-prosthetic lecture 2, slide 17",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
    "id": "MS-001",
    "lec": "MS",
    "fmt": "MCQ",
@@ -3893,6 +4447,56 @@
    ],
    "ref": "Maxillary Sinusitis and OAC, slide 47–48",
    "source": "New",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-21",
+   "lec": "MS",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "Caldwell-Luc",
+   "stem": "Caldwell-Luc approach is performed through:",
+   "options": [],
+   "model": [
+    "Intraorally, through the canine fossa region (window in the buccal wall)"
+   ],
+   "why": "The flap begins at the canine and a window is opened in the buccal (anterolateral) bone to enter the antrum.",
+   "variations": [
+    "Root floating in antrum → Caldwell-Luc.",
+    "Root near socket → transalveolar."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 9, 51–53",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Only one option or answer was recalled, so it is shown as a card and you mark yourself.",
+   "dupOf": null,
+   "block": "Oral Surgery",
+   "rotation": null
+  },
+  {
+   "id": "PS-22",
+   "lec": "MS",
+   "fmt": "SAQ",
+   "kind": "past",
+   "topic": "OAF closure",
+   "stem": "List 2 surgical procedures done following an oroantral communication.",
+   "options": [],
+   "model": [
+    "Buccal advancement flap",
+    "Palatal rotation flap",
+    "(Small fresh defect: haemostatic agent and suturing)"
+   ],
+   "why": "Closure of the communication by a surgical flap.",
+   "variations": [
+    "Root in antrum → Caldwell-Luc.",
+    "Always sinus precautions."
+   ],
+   "ref": "Maxillary Sinusitis and OAC, slide 45–48",
+   "source": "Past paper",
+   "pastSource": "Surgery recall (Dec 2025)",
+   "note": "Recalled as a short-answer question; model answer written from the lecture.",
    "dupOf": null,
    "block": "Oral Surgery",
    "rotation": null
