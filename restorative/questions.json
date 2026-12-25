@@ -40,6 +40,11 @@
    "title": "Mutilated Tooth and Pins",
    "lecturer": "2 marks · Exam: 4 MCQ",
    "art": "pinned"
+  },
+  "E": {
+   "title": "Contemporary Esthetics",
+   "lecturer": "2 marks · Exam: 4 MCQ",
+   "art": "smile"
   }
  },
  "questions": [
@@ -6511,6 +6516,833 @@
     "Pulp penetration or external perforation",
     "Heat generation"
    ]
+  },
+  {
+   "id": "E-001",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In which third of the tooth is the perceived colour closest to pure dentin?",
+   "why": "Enamel is thin at the cervical third, so the perceived colour is close to pure dentin. Enamel influence grows toward the incisal edge.",
+   "variations": [
+    "If asked the middle third → body colour: dentin hue under thick enamel.",
+    "If asked the incisal third → mainly enamel."
+   ],
+   "ref": "Contemporary Esthetics, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "The whole crown",
+    "Incisal third",
+    "Cervical third",
+    "Middle third"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Human teeth are never a single colour.",
+    "1": "There, enamel dominates and dentin has minimal influence.",
+    "3": "There, dentin hue is influenced by a thick enamel layer."
+   }
+  },
+  {
+   "id": "E-002",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which operating light is recommended for shade selection?",
+   "why": "Shade needs shadow-free, colour-balanced light: standard daylight, CRI above 90 and about 5000 K.",
+   "variations": [
+    "If walls are strongly coloured → they distort the shade.",
+    "If the tooth is dry → it looks lighter."
+   ],
+   "ref": "Contemporary Esthetics, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "CRI above 90, about 5000 K",
+    "CRI above 50, about 2700 K",
+    "Any strong yellow room lamp",
+    "CRI below 90, about 9000 K"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Too warm and poor colour rendering.",
+    "2": "It gives false colour.",
+    "3": "Too blue, with low colour rendering."
+   }
+  },
+  {
+   "id": "E-003",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "A crown matches the tooth in the clinic but not in daylight. What is this called?",
+   "why": "Metamerism means two objects match under one light and not under another.",
+   "variations": [
+    "If the light is UV → think fluorescence.",
+    "If asked prevention → check the shade under more than one light source."
+   ],
+   "ref": "Contemporary Esthetics, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Opalescence",
+    "Fluorescence",
+    "Translucency",
+    "Metamerism"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Bluish in reflected and orange in transmitted light.",
+    "1": "Light emitted under UV.",
+    "2": "How much light passes through."
+   }
+  },
+  {
+   "id": "E-004",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In what year were PFM crowns introduced, according to the lecture?",
+   "why": "PFM was introduced in 1962, refined in the 1970s and became the standard of care in the 1980s.",
+   "variations": [
+    "If asked about zirconia cores → 2000.",
+    "If asked about alumina-reinforced feldspathic → 1960s."
+   ],
+   "ref": "Contemporary Esthetics, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "1980",
+    "1962",
+    "2000",
+    "1998"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The 1980s were the years of widespread adoption.",
+    "2": "2000 is when zirconia cores appeared.",
+    "3": "That is the year of the ADA composite statement."
+   }
+  },
+  {
+   "id": "E-005",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is a classic esthetic limitation of a PFM crown?",
+   "why": "The metal substructure gives strength but produces an opaque look and a dark line when the gum recedes.",
+   "variations": [
+    "If rapid wear and colour instability are described → acrylic–metal restoration.",
+    "If poor margins and high fracture → feldspathic porcelain jacket."
+   ],
+   "ref": "Contemporary Esthetics, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Rapid occlusal wear of the crown",
+    "Grey line at the margin",
+    "Low overall strength",
+    "Poor colour stability"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is acrylic on metal.",
+    "2": "Metal gives it strength.",
+    "3": "That is also the acrylic–metal restoration."
+   }
+  },
+  {
+   "id": "E-006",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which material is the biomechanical gold standard against which esthetic materials are measured?",
+   "why": "Gold has 30+ years of longevity, superior margins, minimal opposing wear and thermal expansion close to tooth.",
+   "variations": [
+    "If esthetics is the priority → gold is not chosen.",
+    "If asked preparation → minimal."
+   ],
+   "ref": "Contemporary Esthetics, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Zirconia",
+    "Lithium disilicate",
+    "Feldspathic porcelain",
+    "Cast gold"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Strongest ceramic, but not called the standard.",
+    "1": "Balanced, but not the standard.",
+    "2": "Beautiful, but brittle."
+   }
+  },
+  {
+   "id": "E-007",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the flexural strength range of lithium disilicate in the lecture?",
+   "why": "Lithium disilicate is the balanced material: 360–400 MPa with good esthetics and machinability.",
+   "variations": [
+    "If asked the weakest → feldspathic, 90–160 MPa.",
+    "If asked the strongest → zirconia, 900–1200 MPa."
+   ],
+   "ref": "Contemporary Esthetics, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "360–400 MPa",
+    "1500–2000 MPa",
+    "90–160 MPa",
+    "900–1200 MPa"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Higher than any material listed.",
+    "2": "That is feldspathic porcelain.",
+    "3": "That is zirconia."
+   }
+  },
+  {
+   "id": "E-008",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which situation is appropriate for a direct posterior composite?",
+   "why": "Composite needs enamel margins, isolation and moderate load. The other three are on the ADA list of unsuitable cases.",
+   "variations": [
+    "If the patient is allergic → not appropriate.",
+    "If used correctly → expected lifetime comparable to amalgam in Class I, II and V."
+   ],
+   "ref": "Contemporary Esthetics, slides 25–26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Deep subgingival margin",
+    "Heavy occlusal stress on it",
+    "Margin on sound enamel",
+    "Site that cannot be isolated"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Not appropriate.",
+    "1": "Not appropriate.",
+    "3": "The ADA list says composite is not appropriate here."
+   }
+  },
+  {
+   "id": "E-009",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the maximum facial–lingual width for a conservative posterior composite in this lecture?",
+   "why": "A narrow restoration, under one third of the intercuspal distance, keeps the cusps strong.",
+   "variations": [
+    "If wider with weak cusps → cuspal coverage.",
+    "If centric stops fall on the filling → less favourable."
+   ],
+   "ref": "Contemporary Esthetics, slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "More than 2/3 of intercuspal distance",
+    "Less than 3/4 of intercuspal distance",
+    "Less than 1/3 of intercuspal distance",
+    "Equal to the full intercuspal distance"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That needs cusp coverage.",
+    "1": "Too wide; the cusps are weakened.",
+    "3": "No cusp support would remain."
+   }
+  },
+  {
+   "id": "E-010",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the filler size of nanocomposites?",
+   "why": "Nanocomposite fillers are 1–100 nm. Macrofillers have the same numbers in micrometres.",
+   "variations": [
+    "If 0.01–0.1 µm → microfilled.",
+    "If between micro and macro → hybrid."
+   ],
+   "ref": "Contemporary Esthetics, slide 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "1–100 nm",
+    "1–100 µm",
+    "0.01–0.1 µm",
+    "10–100 mm"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is macrofilled.",
+    "2": "That is microfilled.",
+    "3": "That is the size of a pebble."
+   }
+  },
+  {
+   "id": "E-011",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is a DISADVANTAGE of dental ceramics?",
+   "why": "High abrasion resistance can wear the opposing teeth. Ceramic is also brittle, needs bulk and costs more.",
+   "variations": [
+    "If asked why it needs more reduction → brittleness needs adequate thickness.",
+    "If asked an advantage → inert, colour stable, less plaque."
+   ],
+   "ref": "Contemporary Esthetics, slides 34–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Poor long-term colour stability",
+    "High plaque retention",
+    "Solubility in oral fluids",
+    "Wear of the opposing teeth"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Colour stability is excellent.",
+    "1": "It retains less plaque.",
+    "2": "It is chemically inert and does not dissolve."
+   }
+  },
+  {
+   "id": "E-012",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What did the literature conclude about tooth-coloured inlays versus direct composite?",
+   "why": "Reviews could not show a clear superiority of tooth-coloured inlays over direct composite.",
+   "variations": [
+    "If asked about the indirect technique → may perform better, but not consistently.",
+    "If asked the most conservative option → direct composite."
+   ],
+   "ref": "Contemporary Esthetics, slides 19 and 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Inlays should never be used",
+    "No clear superiority of inlays",
+    "Inlays are clearly superior",
+    "Direct fillings fail much earlier"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They remain a valid option.",
+    "2": "A clear superiority could not be established.",
+    "3": "No significantly higher survival of ceramic inlays was detected."
+   }
+  },
+  {
+   "id": "E-013",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A patient has a small mesial defect on 11 and wants one visit, low cost and easy future repair. Which option fits best?",
+   "why": "Direct composite is the most conservative, single-visit, lower-cost option and is easily repaired; it suits small to moderate defects.",
+   "variations": [
+    "If wear resistance matters more → indirect composite.",
+    "If colour stability is the priority → ceramic."
+   ],
+   "ref": "Contemporary Esthetics, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Zirconia crown",
+    "Direct composite",
+    "Indirect composite",
+    "PFM crown"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Far more tooth removal than needed.",
+    "2": "It needs a laboratory and more visits.",
+    "3": "Heavy reduction and a possible grey margin."
+   }
+  },
+  {
+   "id": "E-014",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is an advantage of indirect over direct composite?",
+   "why": "Indirect composite offers better wear resistance, better margins, less shrinkage and laboratory precision.",
+   "variations": [
+    "If compared with full ceramic → it is more conservative.",
+    "If asked about evidence → superiority is not consistent."
+   ],
+   "ref": "Contemporary Esthetics, slides 19 and 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Lower cost with fewer appointments",
+    "Easier chairside repair and changes",
+    "Excellent stain resistance for life",
+    "Reduced polymerization shrinkage"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Laboratory work raises the cost.",
+    "1": "That is a direct composite advantage.",
+    "2": "That is a ceramic advantage."
+   }
+  },
+  {
+   "id": "E-015",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which handling type of composite is described as the main subtype for general use?",
+   "why": "Universal composite is advocated for general use.",
+   "variations": [
+    "If very small restoration → flowable.",
+    "If stiff and viscous for posterior teeth → packable."
+   ],
+   "ref": "Contemporary Esthetics, slide 30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Universal",
+    "Packable",
+    "Bulk-fill",
+    "Flowable"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Stiffer, only for posterior teeth.",
+    "2": "Cured in bulk up to 4 mm in this lecture.",
+    "3": "For very small restorations."
+   }
+  },
+  {
+   "id": "E-016",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which composite property is listed as an ADVANTAGE?",
+   "why": "Advantages: more esthetic than amalgam, conservative preparation, low thermal conductivity and radiopacity.",
+   "variations": [
+    "If asked disadvantages → shrinkage, sensitivity, secondary caries, cost, time.",
+    "If compared with amalgam cost → more expensive."
+   ],
+   "ref": "Contemporary Esthetics, slides 23–24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "No polymerization stress",
+    "High resistance to wear",
+    "Low thermal conductivity",
+    "Low technique sensitivity"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Polymerization shrinkage is a disadvantage.",
+    "1": "Wear resistance is decreased.",
+    "3": "It is technique sensitive."
+   }
+  },
+  {
+   "id": "E-017",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What do modern universal adhesives allow?",
+   "why": "They work on enamel, dentin, metals and ceramics, in total-etch, self-etch and selective-etch modes.",
+   "variations": [
+    "If asked how chemical bonding occurs → functional monomers.",
+    "If asked the clinical gain → less microleakage and minimal preparation."
+   ],
+   "ref": "Contemporary Esthetics, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Restoring teeth without any isolation",
+    "Removing the need for light curing",
+    "Bonding to several substrates and modes",
+    "Bonding only to enamel after acid etching"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Isolation is still required.",
+    "1": "Curing is still needed.",
+    "3": "They also bond to dentin, metals and ceramics."
+   }
+  },
+  {
+   "id": "E-018",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which restoration had poor marginal integrity and high fracture rates in early anterior dentistry?",
+   "why": "Porcelain jackets fitted poorly, fractured often and needed significant tooth reduction.",
+   "variations": [
+    "If mechanical retention with metal beads → acrylic–metal.",
+    "If a grey margin → PFM."
+   ],
+   "ref": "Contemporary Esthetics, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Feldspathic porcelain jacket",
+    "Cast gold with a facing",
+    "Acrylic on metal with retention beads",
+    "Nanofilled composite"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Gold has superior marginal integrity.",
+    "2": "Its problems were wear and colour change.",
+    "3": "A modern material with good properties."
+   }
+  },
+  {
+   "id": "E-019",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "When did zirconia cores appear in the lecture timeline?",
+   "why": "The order is alumina-reinforced feldspathic, glass-infiltrated, all-alumina, then zirconia.",
+   "variations": [
+    "If 1980s → glass-infiltrated cores.",
+    "If 1990s → all-alumina."
+   ],
+   "ref": "Contemporary Esthetics, slide 33",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "1990s",
+    "1960s",
+    "1980s",
+    "2000"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "All-alumina cores.",
+    "1": "Alumina-reinforced feldspathic.",
+    "2": "Glass-infiltrated high-strength cores."
+   }
+  },
+  {
+   "id": "E-020",
+   "lec": "E",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which future direction aims to prevent secondary caries through the material itself?",
+   "why": "Bioactive materials interact positively with tooth structure to prevent secondary caries.",
+   "variations": [
+    "If the aim is natural biomechanics → biomimetic.",
+    "If the aim is precision and efficiency → digital."
+   ],
+   "ref": "Contemporary Esthetics, slide 44",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [
+    "Digital integration",
+    "Bioactive materials",
+    "Personalized esthetics",
+    "Biomimetic approach"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "3D printing, scanning and AI design.",
+    "2": "Respects individual facial features.",
+    "3": "Recreates the biomechanics of natural teeth."
+   }
+  },
+  {
+   "id": "E-021",
+   "lec": "E",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Strongest ceramic, with only moderate esthetics.",
+   "why": "Zirconia reaches 900–1200 MPa.",
+   "variations": [
+    "If balanced → lithium disilicate.",
+    "If most esthetic → feldspathic."
+   ],
+   "ref": "Contemporary Esthetics, slides 16–19 and 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "group": "E-G",
+   "theme": "Match the material to its description",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Direct composite",
+    "Feldspathic porcelain",
+    "Lithium disilicate",
+    "Zirconia",
+    "PFM",
+    "Cast gold"
+   ],
+   "optionKeys": [
+    "Conservative, single visit, repairable.",
+    "Excellent esthetics, 90–160 MPa.",
+    "Balanced, 360–400 MPa.",
+    "Superior strength, 900–1200 MPa.",
+    "Metal strength with porcelain; grey margin.",
+    "30+ years, minimal opposing wear."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "E-022",
+   "lec": "E",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Highly technique sensitive but with excellent esthetics.",
+   "why": "Feldspathic porcelain is beautiful and weak.",
+   "variations": [
+    "Strength → 90–160 MPa.",
+    "High load → choose another ceramic."
+   ],
+   "ref": "Contemporary Esthetics, slides 16–19 and 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "group": "E-G",
+   "theme": "Match the material to its description",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Direct composite",
+    "Feldspathic porcelain",
+    "Lithium disilicate",
+    "Zirconia",
+    "PFM",
+    "Cast gold"
+   ],
+   "optionKeys": [
+    "Conservative, single visit, repairable.",
+    "Excellent esthetics, 90–160 MPa.",
+    "Balanced, 360–400 MPa.",
+    "Superior strength, 900–1200 MPa.",
+    "Metal strength with porcelain; grey margin.",
+    "30+ years, minimal opposing wear."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "E-023",
+   "lec": "E",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Shows a dark line at the margin after gingival recession.",
+   "why": "The metal substructure becomes visible.",
+   "variations": [
+    "Introduced → 1962.",
+    "Some patients → metal allergy."
+   ],
+   "ref": "Contemporary Esthetics, slides 16–19 and 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "group": "E-G",
+   "theme": "Match the material to its description",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Direct composite",
+    "Feldspathic porcelain",
+    "Lithium disilicate",
+    "Zirconia",
+    "PFM",
+    "Cast gold"
+   ],
+   "optionKeys": [
+    "Conservative, single visit, repairable.",
+    "Excellent esthetics, 90–160 MPa.",
+    "Balanced, 360–400 MPa.",
+    "Superior strength, 900–1200 MPa.",
+    "Metal strength with porcelain; grey margin.",
+    "30+ years, minimal opposing wear."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "E-024",
+   "lec": "E",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Thermal expansion similar to tooth and superior marginal integrity.",
+   "why": "These describe cast gold.",
+   "variations": [
+    "Longevity → often 30+ years.",
+    "Weak point → colour."
+   ],
+   "ref": "Contemporary Esthetics, slides 16–19 and 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "group": "E-G",
+   "theme": "Match the material to its description",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Direct composite",
+    "Feldspathic porcelain",
+    "Lithium disilicate",
+    "Zirconia",
+    "PFM",
+    "Cast gold"
+   ],
+   "optionKeys": [
+    "Conservative, single visit, repairable.",
+    "Excellent esthetics, 90–160 MPa.",
+    "Balanced, 360–400 MPa.",
+    "Superior strength, 900–1200 MPa.",
+    "Metal strength with porcelain; grey margin.",
+    "30+ years, minimal opposing wear."
+   ],
+   "answer": 5
+  },
+  {
+   "id": "E-025",
+   "lec": "E",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Compare feldspathic porcelain, lithium disilicate and zirconia.",
+   "why": "As strength rises, esthetics falls. That single line organises the whole answer.",
+   "variations": [
+    "If the case is an anterior veneer with high esthetic demand → feldspathic.",
+    "If the load is high → zirconia."
+   ],
+   "ref": "Contemporary Esthetics, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [],
+   "model": [
+    "Feldspathic: excellent esthetics, moderate strength (90–160 MPa), highly technique sensitive",
+    "Lithium disilicate: balanced esthetics and strength (360–400 MPa), versatile, good machinability",
+    "Zirconia: superior strength (900–1200 MPa), moderate esthetics, excellent biocompatibility"
+   ]
+  },
+  {
+   "id": "E-026",
+   "lec": "E",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the ADA situations in which resin composite is not appropriate.",
+   "why": "The same statement says that, used correctly, composite lifetime can match amalgam in Class I, II and V.",
+   "variations": [
+    "If the cavity is small with enamel margins → composite is suitable.",
+    "If isolation is the only problem → solve it or change material."
+   ],
+   "ref": "Contemporary Esthetics, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [],
+   "model": [
+    "Subgingival margins or insufficient enamel",
+    "Sites that cannot be isolated",
+    "Large restorations and teeth with heavy occlusal stress",
+    "Patients allergic or sensitive to composite"
+   ]
+  },
+  {
+   "id": "E-027",
+   "lec": "E",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the viewing conditions that affect shade selection.",
+   "why": "Shade guides named in the lecture: Vita Classical, Vita 3D-Master and Chromascop.",
+   "variations": [
+    "If the match changes with the light → metamerism.",
+    "If asked colour dimensions → hue, chroma, value, plus translucency."
+   ],
+   "ref": "Contemporary Esthetics, slides 7 and 10–12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Contemporary Esthetics",
+   "options": [],
+   "model": [
+    "Lighting: standard daylight, CRI > 90, 5000 K, no shadow or glare",
+    "Surroundings: walls, floors and ceiling",
+    "Time",
+    "Patient position",
+    "Tooth condition"
+   ]
   }
  ],
  "unresolved": 0,
@@ -6554,12 +7386,12 @@
    "M",
    4,
    0
+  ],
+  [
+   "E",
+   4,
+   0
   ]
  ],
- "soon": [
-  [
-   "Contemporary Esthetics",
-   "2 marks · Exam: 4 MCQ"
-  ]
- ]
+ "soon": []
 }
