@@ -1,0 +1,5747 @@
+{
+ "course": "Restorative Dentistry",
+ "lectures": {
+  "W": {
+   "title": "Whitening Modalities",
+   "lecturer": "5 marks · Exam: 6 MCQ + 1 SAQ",
+   "art": "incisor"
+  },
+  "R": {
+   "title": "Management of Root Caries",
+   "lecturer": "7 marks · Exam: 6 MCQ + 2 SAQ",
+   "art": "rooted"
+  },
+  "C": {
+   "title": "Class II, IV and Bulk-Fill",
+   "lecturer": "7 marks · Exam: 6 MCQ + 2 SAQ",
+   "art": "classiv"
+  },
+  "P": {
+   "title": "Post-op Pain and Sensitivity",
+   "lecturer": "5 marks · Exam: 6 MCQ + 1 SAQ",
+   "art": "ring"
+  },
+  "G": {
+   "title": "Geriatric Restorative",
+   "lecturer": "5 marks · Exam: 6 MCQ + 1 SAQ",
+   "art": "denture"
+  },
+  "I": {
+   "title": "Partial Coverage Indirect",
+   "lecturer": "5 marks · Exam: 6 MCQ + 1 SAQ",
+   "art": "onlay"
+  },
+  "N": {
+   "title": "Non-Carious Lesions",
+   "lecturer": "2 marks · Exam: 4 MCQ",
+   "art": "notch"
+  }
+ },
+ "questions": [
+  {
+   "id": "W-001",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which type of discolouration is removed mechanically, by prophylaxis?",
+   "why": "Extrinsic chromogens sit in the surface pellicle, so prophylaxis lifts them off. Intrinsic colour is inside enamel or dentin and needs another approach.",
+   "variations": [
+    "If the stain entered through a crack or a leaking margin → internalized stain.",
+    "If the colour comes from ageing → vital bleaching."
+   ],
+   "ref": "Whitening, slides 3–4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Tetracycline banding",
+    "Pulpal haemorrhage",
+    "Extrinsic stain",
+    "Fluorosis opacity"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is intrinsic: extended at-home bleaching over months.",
+    "1": "It is intrinsic: the tooth needs internal bleaching.",
+    "3": "It is an enamel defect: microabrasion or resin infiltration."
+   }
+  },
+  {
+   "id": "W-002",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does 10% carbamide peroxide release?",
+   "why": "Carbamide peroxide breaks down to release hydrogen peroxide at about one third of its strength, so 10% CP gives about 3.5% HP.",
+   "variations": [
+    "If asked how fast → most peroxide is released within about 30 minutes.",
+    "If asked for legal limits → CP is judged by the HP it releases."
+   ],
+   "ref": "Whitening, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "About 3.5% H₂O₂",
+    "About 35% H₂O₂",
+    "About 10% H₂O₂",
+    "About 6.5% H₂O₂"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "35% is an in-office HP strength.",
+    "2": "Carbamide peroxide is only partly hydrogen peroxide.",
+    "3": "Too high: the ratio is roughly one third."
+   }
+  },
+  {
+   "id": "W-003",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the default first choice for a vital tooth with ageing discolouration?",
+   "why": "The lecture says start low: 10% CP in a custom tray is the default. Raise concentration or wear time only if progress stalls.",
+   "variations": [
+    "If speed matters → in-office bleaching.",
+    "If the tooth is root-filled → walking bleach."
+   ],
+   "ref": "Whitening, slides 7, 8 and 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Resin infiltration",
+    "Walking bleach",
+    "In-office 40% HP",
+    "At-home 10% CP"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is for white spots and mild to moderate fluorosis.",
+    "1": "That is for a root-filled tooth.",
+    "2": "It works, but sensitivity is more intense; keep it for when speed matters."
+   }
+  },
+  {
+   "id": "W-004",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "At-home versus in-office bleaching: what did the updated meta-analysis find?",
+   "why": "Sensitivity intensity favoured at-home (SMD −0.78), while sensitivity risk and shade-guide change showed no difference.",
+   "variations": [
+    "If asked about ΔE → it slightly favoured at-home.",
+    "If asked about certainty of evidence → low."
+   ],
+   "ref": "Whitening, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "In-office gave less intense sensitivity",
+    "At-home gave less intense sensitivity",
+    "In-office gave a clearly better final shade",
+    "At-home had a much higher sensitivity risk"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is the opposite: SMD −0.78 favours at-home.",
+    "2": "Shade guide change showed no difference.",
+    "3": "The risk of sensitivity did not differ; the intensity did."
+   }
+  },
+  {
+   "id": "W-005",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does light or laser activation add to in-office bleaching?",
+   "why": "Reviews found no consistent gain in final colour and no drop in sensitivity with lamps, while heat remains a concern for the pulp.",
+   "variations": [
+    "If the option is photobiomodulation → it reduced sensitivity without reducing colour change.",
+    "If asked about routine use → not recommended for efficacy."
+   ],
+   "ref": "Whitening, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Longer colour stability, for up to 47 months",
+    "Heat, with no consistent gain in colour",
+    "A proven drop in postoperative sensitivity",
+    "A final shade twice as light, with no heat"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "47 months belongs to nightguard 10% CP.",
+    "2": "Lamps did not reduce sensitivity. Photobiomodulation is a different thing.",
+    "3": "No consistent gain in final colour was found."
+   }
+  },
+  {
+   "id": "W-006",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which over-the-counter product truly bleaches the tooth?",
+   "why": "Strips hold hydrogen peroxide against enamel. They beat placebo and other OTC products and are the only OTC form that truly bleaches.",
+   "variations": [
+    "If the product is charcoal → no proven whitening and more abrasive.",
+    "If it is a rinse with low pH → erosive potential."
+   ],
+   "ref": "Whitening, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Blue covarine dentifrice",
+    "Charcoal toothpaste",
+    "Whitening mouth rinses",
+    "Whitening strips"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Dentifrices only remove extrinsic stain.",
+    "1": "No proven whitening, and it is more abrasive.",
+    "2": "Small effect; some have low pH and erosive potential."
+   }
+  },
+  {
+   "id": "W-007",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In the walking bleach technique, how far below the CEJ is the root filling removed?",
+   "why": "Going about 2 mm below the CEJ makes room for a GIC or RMGIC cervical barrier that protects the root from the bleaching agent.",
+   "variations": [
+    "If asked for the barrier material → GIC or RMGIC.",
+    "If asked how often to renew → every 3–7 days."
+   ],
+   "ref": "Whitening, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "About 2 mm",
+    "About 0.5 mm",
+    "Down to the apex",
+    "About 5 mm"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Not enough room for the cervical barrier.",
+    "2": "You must keep the root canal filling and its seal.",
+    "3": "Too deep, and it weakens the seal."
+   }
+  },
+  {
+   "id": "W-008",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which agent is preferred for walking bleach to lower the risk of cervical resorption?",
+   "why": "Perborate with 30% HP was linked to external cervical resorption in 6.9% of 58 teeth. Perborate with water showed none at 3 years in one series.",
+   "variations": [
+    "If heat is mentioned → the thermocatalytic technique is abandoned.",
+    "If the barrier was missed → higher resorption risk."
+   ],
+   "ref": "Whitening, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Sodium perborate + 30% HP",
+    "Heated 35% hydrogen peroxide",
+    "Sodium perborate + water",
+    "40% HP activated by a laser light"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "This mix was linked to resorption in 6.9% of 58 teeth.",
+    "1": "Heat (the thermocatalytic technique) is abandoned.",
+    "3": "Strong HP and heat both raise the risk."
+   }
+  },
+  {
+   "id": "W-009",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How is tetracycline staining managed first?",
+   "why": "Tetracycline stain is deep in dentin, so it needs extended at-home bleaching, about 6 months of nightly 10–20% CP.",
+   "variations": [
+    "If asked when most change happens → over 55% in month 1.",
+    "If asked about stability → over 65% of the lightening remained at 5 years."
+   ],
+   "ref": "Whitening, slides 4 and 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Walking bleach in each root canal",
+    "One session of in-office bleaching",
+    "At-home bleaching for months",
+    "Prophylaxis with a pumice paste"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "These teeth are vital; there is no canal to bleach from.",
+    "1": "One session is far too little for this stain.",
+    "3": "The stain is intrinsic, so polishing cannot reach it."
+   }
+  },
+  {
+   "id": "W-010",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How long should bonding be delayed after bleaching?",
+   "why": "Residual oxygen after bleaching weakens the resin bond, so bonding waits about 2–4 weeks.",
+   "variations": [
+    "If old composites do not match afterwards → replace them after the wait.",
+    "If antioxidants are offered → they work in vitro, clinical proof is lacking."
+   ],
+   "ref": "Whitening, slides 4, 19 and 24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "About 2–4 weeks",
+    "About 24 hours",
+    "About 2–4 days",
+    "About 6–8 months"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The same day or the next is the worst time to bond.",
+    "2": "Residual oxygen is still there.",
+    "3": "Much longer than needed."
+   }
+  },
+  {
+   "id": "W-011",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the first step when bleaching sensitivity appears?",
+   "why": "Sensitivity is common and transient. The lecture says lower the dose, shorten wear or pause before adding drugs.",
+   "variations": [
+    "If NSAIDs are offered as prevention → no meaningful effect.",
+    "If KNO₃ is added into the CP gel → no reduction in risk or intensity."
+   ],
+   "ref": "Whitening, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Add potassium nitrate to the bleaching gel",
+    "Give systemic NSAIDs before each session",
+    "Switch to a higher concentration for less time",
+    "Lower the dose or pause for a few days"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "KNO₃ in the CP gel did not reduce risk or intensity.",
+    "1": "NSAIDs had no meaningful preventive effect.",
+    "2": "Higher concentration raises sensitivity."
+   }
+  },
+  {
+   "id": "W-012",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Under the EU and UK rules, which products are NOT permitted for cosmetic whitening?",
+   "why": "Products above 6% HP are not permitted for cosmetic whitening. Up to 0.1% is for the public, and above 0.1% to 6% goes through dentists.",
+   "variations": [
+    "If the patient is under 18 → the >0.1–6% products are not allowed.",
+    "If the product is CP → count the HP it releases."
+   ],
+   "ref": "Whitening, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "From 0.1% to 6% HP",
+    "Above 6% HP",
+    "Any carbamide peroxide",
+    "Up to 0.1% HP"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Allowed through dentists, not for under-18s.",
+    "2": "CP is allowed; it is judged by the HP it releases.",
+    "3": "These are sold directly to the public."
+   }
+  },
+  {
+   "id": "W-013",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A 30-year-old has one dark upper central incisor after trauma. Its root filling is radiographically adequate. What is the best technique?",
+   "why": "This is Case B of the lecture: a single non-vital tooth with an adequate root filling is treated internally, with perborate + water over a barrier.",
+   "variations": [
+    "If the root filling is inadequate → retreat first.",
+    "If all teeth are uniformly yellow and vital → at-home 10% CP."
+   ],
+   "ref": "Whitening, slides 14, 22 and 23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Microabrasion followed by resin infiltration",
+    "Walking bleach with a cervical barrier",
+    "Extended nightly bleaching for about six months",
+    "At-home 10% carbamide peroxide in a full arch tray"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "These treat enamel opacities, not internal discolouration.",
+    "2": "This is the plan for tetracycline staining.",
+    "3": "This suits vital teeth; the colour here is inside the chamber of one tooth."
+   }
+  },
+  {
+   "id": "W-014",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the best single option for mild to moderate fluorosis?",
+   "why": "Resin fills the enamel pores and matches enamel optics, which masks the opacity.",
+   "variations": [
+    "If a combination is asked → microabrasion + in-office bleaching ranked first.",
+    "If the opacity is deep → microabrasion may leave concavities."
+   ],
+   "ref": "Whitening, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Charcoal dentifrice",
+    "Walking bleach",
+    "In-office 40% HP",
+    "Resin infiltration"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It has no proven whitening and is abrasive.",
+    "1": "It treats a root-filled tooth.",
+    "2": "Bleaching may be an adjunct, not the best single option."
+   }
+  },
+  {
+   "id": "W-015",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which step protects the soft tissue during in-office bleaching?",
+   "why": "With 25–40% HP the gingiva must be isolated with a light-cured resin barrier after retraction.",
+   "variations": [
+    "If asked the concentration → 25–40% HP.",
+    "If asked the number of sessions → 1–3, about a week apart."
+   ],
+   "ref": "Whitening, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "A light-cured resin barrier",
+    "A scalloped vacuum-formed tray",
+    "A 5% fluoride varnish layer",
+    "A GIC layer below the CEJ"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That belongs to at-home bleaching.",
+    "2": "It does not isolate the gingiva from 25–40% HP.",
+    "3": "That is the cervical barrier of walking bleach."
+   }
+  },
+  {
+   "id": "W-016",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A patient asks you to renew the gel in the middle of an in-office session to speed the result. What does the evidence say?",
+   "why": "The lecture states that renewing the gel mid-session adds nothing.",
+   "variations": [
+    "If speed is the goal → a single gel application per session is enough.",
+    "If rebound is asked → in-office rebounds faster early."
+   ],
+   "ref": "Whitening, slides 9 and 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Renewal removes sensitivity",
+    "Renewal doubles colour change",
+    "Renewal adds nothing",
+    "Renewal prevents any rebound"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It does not lower sensitivity.",
+    "1": "No such gain was shown.",
+    "3": "Rebound still occurs, and early rebound is faster in-office."
+   }
+  },
+  {
+   "id": "W-017",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Violet colour correctors whiten the smile by which mechanism?",
+   "why": "Violet pigment cancels yellow optically. It is masking, not bleaching, and stays below the effect of CP.",
+   "variations": [
+    "If the agent is PAP → a non-H₂O₂ oxidizer with limited clinical data.",
+    "If it is hydroxyapatite → a thin white layer on enamel."
+   ],
+   "ref": "Whitening, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "Abrasion of the stained pellicle",
+    "Oxidation of the chromophores",
+    "Optical cancelling of yellow",
+    "Filling of porous enamel with resin"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is a whitening dentifrice.",
+    "1": "That is peroxide.",
+    "3": "That is resin infiltration."
+   }
+  },
+  {
+   "id": "W-018",
+   "lec": "W",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "When should the final shade be re-recorded after bleaching?",
+   "why": "Some rebound is normal, so the shade is re-recorded at follow-up, not on the day of treatment.",
+   "variations": [
+    "If asked nightguard longevity → up to 47 months in 82%.",
+    "If asked in-office at 18 months → still a clinically acceptable change."
+   ],
+   "ref": "Whitening, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [
+    "At a follow-up visit",
+    "Immediately after the last session",
+    "During the bleaching session itself",
+    "Only if the patient complains"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Dehydration and early rebound mislead you.",
+    "2": "The colour is not yet stable.",
+    "3": "Recording is routine, not optional."
+   }
+  },
+  {
+   "id": "W-019",
+   "lec": "W",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Brown surface stain in a heavy tea drinker with sound enamel.",
+   "why": "Tea stain sits in the pellicle and is removed mechanically.",
+   "variations": [
+    "If it entered cracks → internalized.",
+    "For maintenance → whitening dentifrice."
+   ],
+   "ref": "Whitening, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "group": "W-G",
+   "theme": "Match the cause to the first-line approach",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Prophylaxis",
+    "At-home 10% CP",
+    "Extended at-home bleaching",
+    "Resin infiltration ± bleaching",
+    "Walking bleach",
+    "Treat or replace"
+   ],
+   "optionKeys": [
+    "Extrinsic stain on the surface.",
+    "Vital teeth with ageing or intrinsic yellowing.",
+    "Tetracycline banding, over months.",
+    "White spots and fluorosis.",
+    "A single non-vital tooth.",
+    "Stained restorations and caries do not bleach."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "W-020",
+   "lec": "W",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Grey-brown horizontal bands, darkest at the cervical third.",
+   "why": "This pattern is tetracycline staining, which needs months.",
+   "variations": [
+    "If results are inadequate → restorative options.",
+    "Prognosis → fair."
+   ],
+   "ref": "Whitening, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "group": "W-G",
+   "theme": "Match the cause to the first-line approach",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Prophylaxis",
+    "At-home 10% CP",
+    "Extended at-home bleaching",
+    "Resin infiltration ± bleaching",
+    "Walking bleach",
+    "Treat or replace"
+   ],
+   "optionKeys": [
+    "Extrinsic stain on the surface.",
+    "Vital teeth with ageing or intrinsic yellowing.",
+    "Tetracycline banding, over months.",
+    "White spots and fluorosis.",
+    "A single non-vital tooth.",
+    "Stained restorations and caries do not bleach."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "W-021",
+   "lec": "W",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Chalky white patches on the enamel of vital incisors.",
+   "why": "Porous enamel is masked by resin infiltration.",
+   "variations": [
+    "If superficial → microabrasion can remove it.",
+    "Prognosis → good if mild."
+   ],
+   "ref": "Whitening, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "group": "W-G",
+   "theme": "Match the cause to the first-line approach",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Prophylaxis",
+    "At-home 10% CP",
+    "Extended at-home bleaching",
+    "Resin infiltration ± bleaching",
+    "Walking bleach",
+    "Treat or replace"
+   ],
+   "optionKeys": [
+    "Extrinsic stain on the surface.",
+    "Vital teeth with ageing or intrinsic yellowing.",
+    "Tetracycline banding, over months.",
+    "White spots and fluorosis.",
+    "A single non-vital tooth.",
+    "Stained restorations and caries do not bleach."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "W-022",
+   "lec": "W",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "An old composite that is now darker than the tooth.",
+   "why": "Restorations do not bleach; they are repaired or replaced.",
+   "variations": [
+    "After bleaching → wait 2–4 weeks before replacing.",
+    "If caries is present → treat it."
+   ],
+   "ref": "Whitening, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "group": "W-G",
+   "theme": "Match the cause to the first-line approach",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Prophylaxis",
+    "At-home 10% CP",
+    "Extended at-home bleaching",
+    "Resin infiltration ± bleaching",
+    "Walking bleach",
+    "Treat or replace"
+   ],
+   "optionKeys": [
+    "Extrinsic stain on the surface.",
+    "Vital teeth with ageing or intrinsic yellowing.",
+    "Tetracycline banding, over months.",
+    "White spots and fluorosis.",
+    "A single non-vital tooth.",
+    "Stained restorations and caries do not bleach."
+   ],
+   "answer": 5
+  },
+  {
+   "id": "W-023",
+   "lec": "W",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the steps of the walking bleach technique.",
+   "why": "The order protects the root: confirm the seal, make space, place the barrier, then bleach with the mildest effective mix.",
+   "variations": [
+    "If the shade already matches → stop renewing and delay the final composite.",
+    "If the root filling is poor → retreat it first."
+   ],
+   "ref": "Whitening, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [],
+   "model": [
+    "Confirm an adequate root filling and record the shade",
+    "Remove the root filling to about 2 mm below the CEJ",
+    "Seal with a GIC or RMGIC cervical barrier",
+    "Pack sodium perborate + water, then a temporary seal",
+    "Renew every 3–7 days until the shade matches",
+    "Delay the final composite restoration"
+   ]
+  },
+  {
+   "id": "W-024",
+   "lec": "W",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List four ways to lower the risk of cervical resorption after internal bleaching.",
+   "why": "Resorption is the main risk of internal bleaching. The barrier, the water-based mix and avoiding heat remove the known triggers, and follow-up catches it early.",
+   "variations": [
+    "If asked when it appeared → 1–8 years after bleaching.",
+    "If asked for the risky mix → perborate + 30% HP."
+   ],
+   "ref": "Whitening, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [],
+   "model": [
+    "Always place a cervical barrier",
+    "Prefer sodium perborate + water",
+    "Avoid heat (no thermocatalytic technique)",
+    "Follow up clinically and radiographically"
+   ]
+  },
+  {
+   "id": "W-025",
+   "lec": "W",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "A patient with yellow vital teeth has mild sensitivity and old composites on 11 and 21. How do you plan the whitening?",
+   "why": "This is Case A of the lecture: a vital, uniformly yellow tooth goes to at-home 10% CP. Mild sensitivity calls for a lower dose, and restorations never bleach.",
+   "variations": [
+    "If the tooth is a single non-vital incisor → walking bleach.",
+    "If only surface stain is present → prophylaxis."
+   ],
+   "ref": "Whitening, slides 22–24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [],
+   "model": [
+    "Diagnose first: exam, vitality, baseline shade and photos",
+    "At-home 10% CP in a custom tray (start low)",
+    "Limit sensitivity: shorter wear, or pause a few days",
+    "Tell the patient the old composites will not change colour",
+    "Wait about 2–4 weeks, then replace the composites"
+   ]
+  },
+  {
+   "id": "W-026",
+   "lec": "W",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Compare at-home and in-office bleaching in four points.",
+   "why": "The exam usually wants the evidence line: both whiten, at-home hurts less.",
+   "variations": [
+    "If asked who controls it → both are supervised by the dentist.",
+    "If asked about rebound → faster early with in-office."
+   ],
+   "ref": "Whitening, slides 6–10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [],
+   "model": [
+    "Agent: 10–16% CP or low HP in a tray, against 25–40% HP with a gingival barrier",
+    "Time: about 2–3 weeks at home, against 1–3 chairside sessions",
+    "Colour: shade-guide change is the same",
+    "Sensitivity: less intense at home; the risk does not differ"
+   ]
+  },
+  {
+   "id": "W-027",
+   "lec": "W",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the baseline steps needed before any bleaching.",
+   "why": "Diagnosis comes first because peroxide only fixes the colour it can reach.",
+   "variations": [
+    "If a tooth is non-vital → the plan changes to internal bleaching.",
+    "If restorations are visible → warn that they will not bleach."
+   ],
+   "ref": "Whitening, slides 4 and 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Whitening Modalities",
+   "options": [],
+   "model": [
+    "History and clinical examination",
+    "Vitality tests",
+    "Radiographs where indicated",
+    "Baseline shade and photographs",
+    "Discussion of realistic expectations"
+   ]
+  },
+  {
+   "id": "R-001",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "At what pH range does root dentin start to demineralize?",
+   "why": "Root dentin has less mineral than enamel, so a smaller pH drop starts demineralization: 6.1–6.8 against below 5.5 for enamel.",
+   "variations": [
+    "If the question says enamel → below 5.5.",
+    "If asked about sugar → root-caries species depend less on carbohydrates."
+   ],
+   "ref": "Root Caries, slides 8–9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "7.0–7.4",
+    "4.0–4.5",
+    "6.1–6.8",
+    "5.0–5.5"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is neutral: no demineralization.",
+    "1": "Much lower than needed for dentin.",
+    "3": "That is near enamel: below 5.5."
+   }
+  },
+  {
+   "id": "R-002",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What must happen before root caries can develop?",
+   "why": "Recession exposes cementum and dentin to biofilm. The lecture’s conclusion is direct: no exposed root, no root caries.",
+   "variations": [
+    "If asked for the periodontal link → gingival recession.",
+    "If asked for a risk factor instead → low salivary flow, plaque, partial denture."
+   ],
+   "ref": "Root Caries, slides 7 and 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Root exposure",
+    "Pulp necrosis",
+    "Tooth loss",
+    "Enamel hypoplasia"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Pulp death is not the starting point.",
+    "2": "The number of teeth is only a risk factor.",
+    "3": "Root caries starts on cementum and dentin, not enamel."
+   }
+  },
+  {
+   "id": "R-003",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How is cervical caries different from root caries?",
+   "why": "The CEJ is the border. Cervical caries is on the lower third of the clinical crown and involves cervical enamel; root caries involves cementum and root dentin.",
+   "variations": [
+    "If the lesion involves cementum → root caries.",
+    "If the lesion sits above the CEJ → cervical caries."
+   ],
+   "ref": "Root Caries, slide 3",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "It involves only the cementum",
+    "It spares the clinical crown",
+    "It is found on the root apex",
+    "It involves cervical enamel"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Cementum and root dentin belong to root caries.",
+    "1": "It sits on the lower third of the clinical crown.",
+    "2": "Neither lesion is defined by the apex."
+   }
+  },
+  {
+   "id": "R-004",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which finding suggests an ACTIVE root lesion?",
+   "why": "Active lesions are dull, yellowish or light brown, plaque-covered and leathery to touch. They may not be cavitated.",
+   "variations": [
+    "If it is hard and shiny → inactive.",
+    "If it is black with no plaque → usually inactive."
+   ],
+   "ref": "Root Caries, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Black, hard and well polished",
+    "Leathery on gentle probing",
+    "Hard and smooth on probing",
+    "Shiny with no plaque on it"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Dark, hard and shiny: an inactive lesion.",
+    "2": "Hard means arrested.",
+    "3": "Shiny and plaque-free means inactive."
+   }
+  },
+  {
+   "id": "R-005",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the critical value for UNSTIMULATED salivary flow?",
+   "why": "The critical unstimulated flow is below 0.1 mL/min; the stimulated value is below 0.7 mL/min.",
+   "variations": [
+    "If the saliva was stimulated → 0.7 mL/min.",
+    "If flow is low → water, artificial saliva, xylitol stimulation, glycerin."
+   ],
+   "ref": "Root Caries, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Below 0.7 mL/min",
+    "Below 0.1 mL/min",
+    "Below 1.5 mL/min",
+    "Below 0.01 mL/min"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is the stimulated value.",
+    "2": "Higher than either critical value.",
+    "3": "Ten times too low."
+   }
+  },
+  {
+   "id": "R-006",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which enzymes degrade the exposed organic matrix of root dentin?",
+   "why": "Acid removes the mineral first. Then host-derived cathepsins and matrix metalloproteinases break down the exposed collagen.",
+   "variations": [
+    "If asked the origin of these enzymes → host, not bacteria.",
+    "If asked what they do to a filling → they degrade the hybrid layer."
+   ],
+   "ref": "Root Caries, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Glucosyltransferases",
+    "Amylase and lipase",
+    "Pepsin and trypsin",
+    "MMPs and cathepsins"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Bacterial enzymes that build plaque, not host matrix breakers.",
+    "1": "Salivary digestive enzymes, not collagen breakers here.",
+    "2": "These are gut enzymes."
+   }
+  },
+  {
+   "id": "R-007",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which statement about age and root caries matches the lecture?",
+   "why": "Age acts through recession, low saliva and poor access. The lecture lists it as an indirect risk factor.",
+   "variations": [
+    "If asked for direct factors → baseline root lesions, plaque index, number of teeth, partial denture.",
+    "If prevalence is asked → it rises with age."
+   ],
+   "ref": "Root Caries, slides 4 and 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Age is an indirect risk factor",
+    "Age is the direct cause of the lesion",
+    "Age is unrelated to its prevalence",
+    "Age matters only in edentulous mouths"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Age works through recession, dryness and poor access.",
+    "2": "Prevalence climbs clearly with age.",
+    "3": "No teeth, no root caries."
+   }
+  },
+  {
+   "id": "R-008",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "For root caries, what does silver diamine fluoride do best?",
+   "why": "SDF arrests root lesions. It does not rebuild shape and it does not whiten.",
+   "variations": [
+    "If asked for another arresting agent → chlorhexidine.",
+    "If asked its drawback → permanent black staining."
+   ],
+   "ref": "Root Caries, slide 23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Rebuilds the contour",
+    "Bonds to the composite",
+    "Arrests the lesion",
+    "Whitens the lesion"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is a liquid; it cannot restore shape.",
+    "1": "It is a topical arresting agent, not an adhesive.",
+    "3": "It does the opposite: it stains the lesion black."
+   }
+  },
+  {
+   "id": "R-009",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In root lesions, how did resin composite compare with GIC and RMGI?",
+   "why": "In the trials shown, composite had higher survival than GIC and than RMGI at the root surface.",
+   "variations": [
+    "If asked the composite annual failure rate → 17%.",
+    "If moisture control is impossible → GIC is still the practical choice."
+   ],
+   "ref": "Root Caries, slides 25–27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "It lasted as long as amalgam",
+    "It survived less than both",
+    "It survived better than both",
+    "It failed only by discolouration"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That comparison is not what the trials showed.",
+    "1": "The lecture shows the opposite.",
+    "3": "Retention loss and secondary caries were the main problems."
+   }
+  },
+  {
+   "id": "R-010",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What are the two main failure routes of composite on root dentin?",
+   "why": "Two routes are shown: MMPs degrade the hybrid layer and the filling is lost, or cariogenic biofilm causes caries around it.",
+   "variations": [
+    "If the hybrid layer is degraded → retention loss.",
+    "If biofilm is the cause → secondary caries (CARS)."
+   ],
+   "ref": "Root Caries, slides 27 and 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Retention loss and secondary caries",
+    "Marginal ridge fracture and open contact",
+    "Bulk discolouration and heavy wear",
+    "Pulp exposure and vertical fracture"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "These are Class II problems.",
+    "2": "Those are not the failure routes in this lecture.",
+    "3": "Not the failure route described here."
+   }
+  },
+  {
+   "id": "R-011",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which toothpaste remineralized root dentin better in the in-situ study?",
+   "why": "In the in-situ root dentin model, high-fluoride paste gave more remineralization than β-tricalcium phosphate paste.",
+   "variations": [
+    "If compared with conventional fluoride → high concentration is more effective.",
+    "If the lesion must be arrested → SDF or chlorhexidine."
+   ],
+   "ref": "Root Caries, slides 23–24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Beta-tricalcium phosphate",
+    "Conventional whitening type",
+    "Activated charcoal type",
+    "High-fluoride"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "High-fluoride did better than this one.",
+    "1": "Highly concentrated fluoride beats conventional products.",
+    "2": "Not in this study, and it is abrasive."
+   }
+  },
+  {
+   "id": "R-012",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the complete approach to root caries treatment?",
+   "why": "The lecture draws three overlapping circles: patient education, control of risk factors, and non-invasive then invasive treatment.",
+   "variations": [
+    "If only a filling is done → treatment is incomplete.",
+    "If the cause is dry mouth → manage saliva first."
+   ],
+   "ref": "Root Caries, slides 16–22 and 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Professional fluoride varnish and nothing further",
+    "Education, risk control and lesion treatment",
+    "Extraction of teeth that have exposed root surfaces",
+    "Drilling every lesion and then filling with GIC"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Only one part of the plan.",
+    "2": "Far too aggressive.",
+    "3": "Filling alone leaves the cause in place."
+   }
+  },
+  {
+   "id": "R-013",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "An 80-year-old has several soft, leathery, light-brown root lesions covered with plaque. What is the best first step?",
+   "why": "The lesions are active. Education, risk control and an arresting agent such as SDF or high fluoride come with, or before, restoration.",
+   "variations": [
+    "If the lesions were hard and shiny → inactive, monitor.",
+    "If cavitated and symptomatic → restore as well."
+   ],
+   "ref": "Root Caries, slides 14, 16 and 22–23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Extract the affected teeth and make a denture",
+    "Control risk and use a non-invasive agent",
+    "Restore each lesion with composite at once",
+    "Leave the lesions and review in one year"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "A partial denture is itself a risk factor.",
+    "2": "The cause is still active; the fillings would fail.",
+    "3": "These lesions are active and will progress."
+   }
+  },
+  {
+   "id": "R-014",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A patient has a stimulated salivary flow of 0.5 mL/min. How do you interpret it?",
+   "why": "The stimulated critical value is below 0.7 mL/min, so 0.5 is low and raises risk.",
+   "variations": [
+    "If this was unstimulated → 0.5 would be above the 0.1 critical value.",
+    "If low → water, artificial saliva, xylitol, glycerin."
+   ],
+   "ref": "Root Caries, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Above the critical value",
+    "Not usable for caries risk",
+    "Within the normal range",
+    "Below the critical value"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "0.5 is lower than 0.7.",
+    "1": "Salivary flow is a listed measurement for risk.",
+    "2": "The critical value is 0.7 mL/min."
+   }
+  },
+  {
+   "id": "R-015",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the role of xylitol in the lecture?",
+   "why": "Xylitol products stimulate salivary flow, which improves clearance and buffering.",
+   "variations": [
+    "If soft tissue is dry → glycerin.",
+    "If flow cannot be stimulated → artificial saliva and more water."
+   ],
+   "ref": "Root Caries, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Physical stimulation of saliva",
+    "Direct sealing of the tubules",
+    "Arrest of active root lesions",
+    "Lubrication of the soft tissues"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That belongs to desensitizing agents.",
+    "2": "That is SDF or chlorhexidine.",
+    "3": "That is glycerin."
+   }
+  },
+  {
+   "id": "R-016",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does CARS stand for?",
+   "why": "CARS means caries around restorations, one of the two failure routes of composite on roots.",
+   "variations": [
+    "If the restoration falls out → retention loss.",
+    "If biofilm is reduced by the material → bioactive composite, a future direction."
+   ],
+   "ref": "Root Caries, slides 27 and 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Calcium and root surfaces",
+    "Chlorhexidine arrest of root spots",
+    "Caries around restorations",
+    "Cathepsin-activated root sites"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Not a term in the lecture.",
+    "1": "Chlorhexidine arrests lesions, but this is not the term.",
+    "3": "Cathepsins matter, but this is not the term."
+   }
+  },
+  {
+   "id": "R-017",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which root caries option is listed as INVASIVE treatment?",
+   "why": "Invasive options are amalgam, GIC, RMGI and resin composite.",
+   "variations": [
+    "If asked non-invasive → fluoride, arginine, SDF, calcium-phosphate.",
+    "If the lesion is not cavitated → stay non-invasive."
+   ],
+   "ref": "Root Caries, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Arginine-containing products",
+    "Calcium-phosphate compounds",
+    "Resin-modified glass ionomer",
+    "Silver diamine fluoride liquid"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Non-invasive.",
+    "1": "Non-invasive.",
+    "3": "Non-invasive: it arrests."
+   }
+  },
+  {
+   "id": "R-018",
+   "lec": "R",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A lingual composite on a root surface is lost after 18 months. The margins show no caries. What is the most likely mechanism?",
+   "why": "Loss of retention without caries fits degradation of the hybrid layer by MMPs.",
+   "variations": [
+    "If caries were present → cariogenic biofilm route.",
+    "If the material were GIC → retention loss was even more frequent."
+   ],
+   "ref": "Root Caries, slides 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [
+    "Hybrid layer degradation",
+    "Low critical pH of the enamel",
+    "Cariogenic biofilm at the margin",
+    "Bulk fracture from occlusal load"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The lesion is on the root, not enamel.",
+    "2": "That gives secondary caries, which is absent here.",
+    "3": "A lingual root surface is not an occlusal load area."
+   }
+  },
+  {
+   "id": "R-019",
+   "lec": "R",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Raises root caries risk by adding plaque-retentive surfaces in the mouth.",
+   "why": "The removable partial denture is on the risk factor list.",
+   "variations": [
+    "If asked an indirect factor → age.",
+    "If asked a baseline factor → existing root lesions."
+   ],
+   "ref": "Root Caries, slides 7–23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "group": "R-G",
+   "theme": "Root caries: who does what?",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Silver diamine fluoride",
+    "High-fluoride products",
+    "Glycerin",
+    "Cathepsins and MMPs",
+    "Removable partial denture",
+    "Gingival recession"
+   ],
+   "optionKeys": [
+    "Arrests root lesions.",
+    "More effective than conventional fluoride.",
+    "Lubricates soft tissue.",
+    "Host enzymes that degrade exposed matrix.",
+    "A listed risk factor.",
+    "Exposes the root surface."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "R-020",
+   "lec": "R",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Breaks down collagen after acid has removed the mineral.",
+   "why": "These enzymes are host-derived.",
+   "variations": [
+    "If asked the first step → acid demineralization.",
+    "If asked their effect on fillings → hybrid layer degradation."
+   ],
+   "ref": "Root Caries, slides 7–23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "group": "R-G",
+   "theme": "Root caries: who does what?",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Silver diamine fluoride",
+    "High-fluoride products",
+    "Glycerin",
+    "Cathepsins and MMPs",
+    "Removable partial denture",
+    "Gingival recession"
+   ],
+   "optionKeys": [
+    "Arrests root lesions.",
+    "More effective than conventional fluoride.",
+    "Lubricates soft tissue.",
+    "Host enzymes that degrade exposed matrix.",
+    "A listed risk factor.",
+    "Exposes the root surface."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "R-021",
+   "lec": "R",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Must be present before a root lesion can start.",
+   "why": "No exposed root, no root caries.",
+   "variations": [
+    "If the CEJ is not passed → cervical caries.",
+    "If the gum covers the root → protected."
+   ],
+   "ref": "Root Caries, slides 7–23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "group": "R-G",
+   "theme": "Root caries: who does what?",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Silver diamine fluoride",
+    "High-fluoride products",
+    "Glycerin",
+    "Cathepsins and MMPs",
+    "Removable partial denture",
+    "Gingival recession"
+   ],
+   "optionKeys": [
+    "Arrests root lesions.",
+    "More effective than conventional fluoride.",
+    "Lubricates soft tissue.",
+    "Host enzymes that degrade exposed matrix.",
+    "A listed risk factor.",
+    "Exposes the root surface."
+   ],
+   "answer": 5
+  },
+  {
+   "id": "R-022",
+   "lec": "R",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Is applied to stop an existing root lesion.",
+   "why": "SDF is effective in arresting root carious lesions.",
+   "variations": [
+    "Another arresting agent → chlorhexidine.",
+    "Drawback → black stain."
+   ],
+   "ref": "Root Caries, slides 7–23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "group": "R-G",
+   "theme": "Root caries: who does what?",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Silver diamine fluoride",
+    "High-fluoride products",
+    "Glycerin",
+    "Cathepsins and MMPs",
+    "Removable partial denture",
+    "Gingival recession"
+   ],
+   "optionKeys": [
+    "Arrests root lesions.",
+    "More effective than conventional fluoride.",
+    "Lubricates soft tissue.",
+    "Host enzymes that degrade exposed matrix.",
+    "A listed risk factor.",
+    "Exposes the root surface."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "R-023",
+   "lec": "R",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Compare active and inactive root caries (appearance and touch).",
+   "why": "Judge appearance, then touch. Texture is the most useful sign: leathery means active, hard means inactive.",
+   "variations": [
+    "If colour alone is given → it is not enough, both can be brownish.",
+    "If plaque covers it → suspect an active lesion."
+   ],
+   "ref": "Root Caries, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [],
+   "model": [
+    "Active: yellowish or light brown, dull, usually with plaque",
+    "Active: smooth and leathery, may have no cavitation",
+    "Inactive: yellowish, brownish or black, shiny, usually no plaque",
+    "Inactive: hard, may have a rough cavity"
+   ]
+  },
+  {
+   "id": "R-024",
+   "lec": "R",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List five risk factors for root caries.",
+   "why": "These factors combine exposed root surface, plaque and poor salivary defence. The partial denture adds plaque retention.",
+   "variations": [
+    "If age is listed → write that it is indirect.",
+    "If saliva is asked → low flow and low buffering capacity."
+   ],
+   "ref": "Root Caries, slides 5, 11 and 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [],
+   "model": [
+    "Low salivary flow / low buffering capacity",
+    "Baseline root decayed-filled surfaces",
+    "High plaque index",
+    "Use of a removable partial denture",
+    "Number of teeth at baseline",
+    "Cariogenic diet (age is an indirect factor)"
+   ]
+  },
+  {
+   "id": "R-025",
+   "lec": "R",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Give four non-invasive and four restorative options for root caries.",
+   "why": "Non-invasive options remineralize or arrest. Restorative options replace lost tissue when the lesion is cavitated.",
+   "variations": [
+    "If the lesion is not cavitated → non-invasive first.",
+    "If aesthetics and isolation are good → composite."
+   ],
+   "ref": "Root Caries, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [],
+   "model": [
+    "Non-invasive: fluoride products, arginine, SDF, calcium-phosphate compounds",
+    "Restorative: amalgam, GIC, RMGI, resin composite"
+   ]
+  },
+  {
+   "id": "R-026",
+   "lec": "R",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Explain step by step how root caries develops.",
+   "why": "The order matters: mineral loss first, then matrix breakdown.",
+   "variations": [
+    "If asked why it starts earlier than in enamel → less mineral, higher critical pH.",
+    "If asked the enzyme source → the host."
+   ],
+   "ref": "Root Caries, slides 7–10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [],
+   "model": [
+    "Gingival recession exposes cementum and root dentin",
+    "Biofilm acid drops the pH below about 6.8 and removes calcium and phosphate",
+    "The organic matrix is exposed",
+    "Host cathepsins and MMPs degrade the collagen"
+   ]
+  },
+  {
+   "id": "R-027",
+   "lec": "R",
+   "fmt": "SAQ",
+   "kind": "case",
+   "stem": "An elderly patient with dry mouth has active root lesions. Give a complete plan using the three parts of the lecture.",
+   "why": "Treatment is not complete until the infection and its contributing factors are controlled.",
+   "variations": [
+    "If isolation is impossible → GIC is the practical material.",
+    "If the lesions become hard and shiny → they are arrested, keep monitoring."
+   ],
+   "ref": "Root Caries, slides 16–23 and 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Management of Root Caries",
+   "options": [],
+   "model": [
+    "Patient education: hygiene technique and diet",
+    "Control risk factors: measure salivary flow, water, artificial saliva, xylitol, glycerin; review the partial denture",
+    "Non-invasive: high-fluoride products, SDF or chlorhexidine",
+    "Invasive when cavitated: composite, RMGI, GIC or amalgam"
+   ]
+  },
+  {
+   "id": "C-001",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which is the most common reason for failure of posterior composite restorations?",
+   "why": "Practice-based studies give annual failure rates of 1–3%. Secondary caries and fracture of the restoration or tooth are the main reasons.",
+   "variations": [
+    "If asked what predicts failure → caries risk, bruxism and restoration size, more than brand.",
+    "If the tooth is a molar → fails more often than a premolar."
+   ],
+   "ref": "Composite handout, pages 1–2 and 18 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Discolouration of the restoration margin",
+    "Post-operative sensitivity of the tooth",
+    "Secondary caries and fracture",
+    "Occlusal wear of the composite surface"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Marginal staining shows, but it is not the main failure.",
+    "1": "Less common with modern adhesives.",
+    "3": "Wear happens, but it is not the top reason."
+   }
+  },
+  {
+   "id": "C-002",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "A Class I cavity has 5 bonded walls and 1 free surface. Its C-factor is:",
+   "why": "C-factor = bonded ÷ unbonded surfaces = 5 ÷ 1 = 5. This is the highest-stress situation.",
+   "variations": [
+    "If the cavity is Class IV → well below 1.",
+    "If increments touch fewer walls → lower stress."
+   ],
+   "ref": "Composite handout, pages 4–5 and 18 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "5",
+    "0.2",
+    "1",
+    "6"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "You divided it upside down.",
+    "2": "That would need equal bonded and free surfaces.",
+    "3": "You added them. It is a division."
+   }
+  },
+  {
+   "id": "C-003",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which composite has the lowest filler content and the highest polymerization shrinkage?",
+   "why": "Less filler means more resin and more shrinkage. Microfills hold only 32–50% filler by volume.",
+   "variations": [
+    "If gloss is the priority with low stress → microfilled is acceptable.",
+    "If a flowable is an option → flowables shrink about 3–6%."
+   ],
+   "ref": "Composite handout, pages 4, 10 and 18 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Nanofilled",
+    "Packable bulk-fill",
+    "Microhybrid",
+    "Microfilled"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "60–72% filler by volume.",
+    "1": "Highly filled, made for lower stress.",
+    "2": "60–70% filler by volume, strong."
+   }
+  },
+  {
+   "id": "C-004",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "A low-viscosity bulk-fill composite such as SDR should be:",
+   "why": "Flowable bulk-fill has less filler, wears more and is more translucent, so it needs a 1.5–2 mm cap of conventional composite.",
+   "variations": [
+    "If it is high-viscosity → no cap needed.",
+    "If asked the increment depth → 4–5 mm."
+   ],
+   "ref": "Composite handout, pages 7 and 19 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Cured for 5 seconds only per increment",
+    "Covered with a 1.5–2 mm composite cap",
+    "Used only for restoring the anterior teeth",
+    "Used to fill the whole cavity in one increment"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Some products need 20 s or more.",
+    "2": "It is a base or dentin replacement in posterior teeth.",
+    "3": "It lacks the wear resistance to be the occlusal surface."
+   }
+  },
+  {
+   "id": "C-005",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Compared with a clear Mylar matrix, an ultrathin metal matrix:",
+   "why": "A thin metal band can be burnished and keeps its contour, so contacts are tighter and excess is less than with Mylar.",
+   "variations": [
+    "If curing through the band is needed → clear matrix.",
+    "If metal is used → cure again from buccal and lingual after removal."
+   ],
+   "ref": "Composite handout, pages 6 and 19 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Leaves more excess at the margins",
+    "Gives tighter proximal contacts",
+    "Cannot be burnished to a contour",
+    "Gives weaker proximal contacts"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The clear matrix leaves significantly more excess.",
+    "2": "Metal can be burnished and holds its shape.",
+    "3": "It is the clear one that gives weak contacts."
+   }
+  },
+  {
+   "id": "C-006",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which colour dimension is most important to match in an anterior restoration?",
+   "why": "The eye notices a brightness error before a hue or chroma error. Enamel thickness controls value.",
+   "variations": [
+    "If asked for saturation → chroma, highest cervically.",
+    "If asked for the colour family → hue."
+   ],
+   "ref": "Composite handout, pages 12 and 19 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Chroma",
+    "Fluorescence",
+    "Hue",
+    "Value"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Saturation; highest at the cervical third.",
+    "1": "Matters under UV light, not the first thing you see.",
+    "2": "The colour family; usually set by the dentin."
+   }
+  },
+  {
+   "id": "C-007",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In the polychromatic technique, which layer is placed first?",
+   "why": "The tooth is rebuilt from palatal to labial: enamel shell, dentin with mamelons, effects, then labial enamel.",
+   "variations": [
+    "If asked how the shell is formed → against a putty index.",
+    "If asked for the last layer → labial enamel, about 0.3–0.5 mm."
+   ],
+   "ref": "Composite handout, pages 13 and 19 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Palatal enamel shell",
+    "Labial enamel layer",
+    "Opalescent effect layer",
+    "Dentin with mamelons"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is the very last layer.",
+    "2": "Effects go between the dentin lobes, third.",
+    "3": "It comes second, on top of the shell."
+   }
+  },
+  {
+   "id": "C-008",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "An opaquer is indicated to:",
+   "why": "Opaquers block dark tooth colour in a thin layer and raise the value.",
+   "variations": [
+    "If natural character is needed → tints, which lower the value.",
+    "If the layer is too thick → flat, chalky result."
+   ],
+   "ref": "Composite handout, pages 14 and 19 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Lower the value of the restoration",
+    "Replace the labial enamel layer",
+    "Mask a dark tooth background",
+    "Increase the incisal translucency"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Tints lower the value. Opaquers raise it.",
+    "1": "A thick opaquer looks flat and chalky.",
+    "3": "It blocks light, so it does the opposite."
+   }
+  },
+  {
+   "id": "C-009",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Bonded composite shrinks toward:",
+   "why": "Bonded composite shrinks toward the walls it is bonded to, not toward the light (Versluis 1996).",
+   "variations": [
+    "If asked why cure from several directions → to cure fully, not to steer shrinkage.",
+    "If asked what damages the tooth → shrinkage stress."
+   ],
+   "ref": "Composite handout, page 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "The free occlusal surface",
+    "The reflecting plastic wedge",
+    "The bonded cavity walls",
+    "The tip of the curing light"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is pulled away from there, toward the walls.",
+    "1": "The wedge does not steer shrinkage.",
+    "3": "That is the \"directional curing\" myth."
+   }
+  },
+  {
+   "id": "C-010",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "When restoring a Class II with composite, what is built first?",
+   "why": "Building the proximal wall first turns a Class II into a Class I, gives a good contact and simplifies the rest.",
+   "variations": [
+    "If asked the next step → oblique dentin increments or bulk-fill.",
+    "If asked about cusps → one at a time."
+   ],
+   "ref": "Composite handout, pages 5 and 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "The proximal wall",
+    "The flowable capping",
+    "The buccal cusp tip",
+    "The occlusal fissures"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Capping covers a flowable bulk-fill, later.",
+    "2": "Cusps come later, one at a time.",
+    "3": "Occlusal anatomy is one of the last steps."
+   }
+  },
+  {
+   "id": "C-011",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the current standard matrix for a Class II composite?",
+   "why": "Composite cannot be condensed against a band. A pre-contoured sectional band, ring and wedge create the contact.",
+   "variations": [
+    "If food impaction appears later → suspect a flat band and light contact.",
+    "If a gingival overhang appears → the wedge did not seal."
+   ],
+   "ref": "Composite handout, pages 5–6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Clear Mylar strip with light-reflecting wedge",
+    "Tofflemire circumferential band with no ring",
+    "Flat auto-matrix band without any wedging",
+    "Sectional metal band, ring and wedge"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "More excess and weaker contacts.",
+    "1": "Flat contour with a thin, high contact.",
+    "2": "No wedge means an overhang."
+   }
+  },
+  {
+   "id": "C-012",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "When should the shade be selected?",
+   "why": "Teeth dehydrate and lighten under the dam, so shade is taken first on a clean, moist tooth.",
+   "variations": [
+    "If the shade was taken on a dry tooth → the restoration looks too white.",
+    "If you are unsure → cure small buttons on the tooth."
+   ],
+   "ref": "Composite handout, pages 8 and 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "After the rubber dam is placed",
+    "Before isolation, tooth moist",
+    "At the end, before polishing",
+    "After etching and air-drying"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The tooth dries under the dam and looks lighter.",
+    "2": "Far too late to choose.",
+    "3": "Etched, dry enamel looks white."
+   }
+  },
+  {
+   "id": "C-013",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "A new restoration on 11 looks too grey. What is the likely cause?",
+   "why": "Thick or very translucent enamel lets the dark mouth show through and lowers the value.",
+   "variations": [
+    "If it looks chalky → too much opaquer or dentin near the surface.",
+    "If the tooth underneath is dark → thin opaquer."
+   ],
+   "ref": "Composite handout, pages 13 and 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Shade chosen on a dehydrated tooth",
+    "Labial enamel layer too thick",
+    "Dentin layer too near the surface",
+    "Opaquer layer much too thick"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That makes it too white.",
+    "2": "That makes it too opaque.",
+    "3": "That makes it flat, chalky and white."
+   }
+  },
+  {
+   "id": "C-014",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does the MODIFIED putty index add to the standard one?",
+   "why": "The modified index is extended to support the proximal outline, so the shell and marginal ridge are built in one step.",
+   "variations": [
+    "If the standard index is used → proximal walls need Mylar strips.",
+    "If contact gaps occur with Mylar → choose the modified index."
+   ],
+   "ref": "Composite handout, pages 14–15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "It allows curing in one bulk layer",
+    "It removes the need for isolation",
+    "It replaces the labial enamel layer",
+    "It supports the proximal outline"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "You still layer dentin and enamel.",
+    "1": "Rubber dam is still needed.",
+    "2": "Labial enamel is still layered."
+   }
+  },
+  {
+   "id": "C-015",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A 24-year-old has a mesio-occlusal lesion in a lower first molar, gingival margin in enamel, moderate caries risk and no parafunction. What is the best matrix choice?",
+   "why": "This is the handout scenario: composite under rubber dam with pre-wedging and a sectional system gives a tight contact.",
+   "variations": [
+    "If the gingival margin were deep and subgingival → relative contraindication.",
+    "If the patient were a bruxist → higher fracture risk, night guard."
+   ],
+   "ref": "Composite handout, pages 5–6 and 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Pre-contoured sectional band, ring and wedge",
+    "No matrix, with the proximal wall built freehand",
+    "Flat circumferential band without separation",
+    "Clear Mylar strip with a light-reflecting plastic wedge"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "A contact cannot be shaped freehand here.",
+    "2": "Flat contour and light contacts.",
+    "3": "Contacts are weaker and excess is greater."
+   }
+  },
+  {
+   "id": "C-016",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the main benefit of pre-wedging?",
+   "why": "Pre-wedging separates the teeth to compensate for band thickness, prevents overhangs and protects the dam and gingiva.",
+   "variations": [
+    "If the wedge is re-seated several times → the contact opens more.",
+    "If the margin has an overhang → the wedge did not seal it."
+   ],
+   "ref": "Composite handout, page 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Directs shrinkage to the wall",
+    "Hides the final labial margin",
+    "Separates teeth for the band",
+    "Replaces the need for a ring"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Shrinkage follows the bonded walls, not the wedge.",
+    "1": "That is the bevel in Class IV.",
+    "3": "The ring is still part of the standard system."
+   }
+  },
+  {
+   "id": "C-017",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which adhesive approach is recommended for composite margins in enamel?",
+   "why": "Phosphoric acid on enamel only, then a self-etch or universal adhesive, gives the best enamel margins without over-etching dentin.",
+   "variations": [
+    "If etch-and-rinse is used → do not over-dry dentin.",
+    "If asked the etch → 35–37% phosphoric acid, about 15–30 s."
+   ],
+   "ref": "Composite handout, pages 8 and 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "One-step self-etch without etching",
+    "Bonding resin with no conditioning",
+    "Selective enamel etching",
+    "Etching the dentin for 60 seconds"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is weaker on enamel unless enamel is etched first.",
+    "1": "There would be no reliable bond.",
+    "3": "Over-etching dentin harms the bond."
+   }
+  },
+  {
+   "id": "C-018",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A Class IV composite made from a microfilled material fractures at the incisal edge. What is the best change?",
+   "why": "Microfills are weak in stress areas. Nanohybrid or nanofilled composites are the all-purpose choice, with guidance checked.",
+   "variations": [
+    "If the patient grinds → add a night guard.",
+    "If asked the main Class IV failure → fracture."
+   ],
+   "ref": "Composite handout, pages 10 and 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Use a nanohybrid with adequate thickness",
+    "Use a thicker opaquer beneath the enamel layer",
+    "Use a flowable composite for the full build-up",
+    "Use the same microfill with a longer cure"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Opaquer affects colour, not strength.",
+    "2": "Flowables are weaker and shrink more.",
+    "3": "Curing longer does not raise its low filler content."
+   }
+  },
+  {
+   "id": "C-019",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "A visible line is seen at the labial margin of a Class IV composite. What was most likely omitted?",
+   "why": "Without a bevel there is an abrupt butt joint. A 1–2 mm or scalloped bevel blends the last layer over the margin.",
+   "variations": [
+    "If the line is white → enamel cracked by stress or rough finishing.",
+    "If it is stained later → microleakage or excess."
+   ],
+   "ref": "Composite handout, pages 14 and 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "The putty index",
+    "The palatal shell",
+    "The tint layer",
+    "The labial bevel"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It helps the shell, not the labial blend.",
+    "1": "Its absence affects outline, not the labial line.",
+    "2": "Tints characterise; they do not blend a butt joint."
+   }
+  },
+  {
+   "id": "C-020",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the correct order of finishing and polishing?",
+   "why": "Finishing gives shape and polishing gives gloss, so you move from coarse to fine without skipping.",
+   "variations": [
+    "If the surface is soft → remove the oxygen-inhibited layer.",
+    "If you want to reduce that layer → glycerine gel before the final cure."
+   ],
+   "ref": "Composite handout, pages 15–16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Paste first, then the discs",
+    "Coarse to fine, no step skipped",
+    "Coarse burs only, with no discs",
+    "Fine to coarse, then a paste"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Paste cannot remove deep scratches.",
+    "2": "The surface stays rough.",
+    "3": "Reversed order leaves scratches."
+   }
+  },
+  {
+   "id": "C-021",
+   "lec": "C",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "An intact occlusal surface hides a small Class I lesion. Which technique copies the original anatomy best?",
+   "why": "The stamp records the surface before preparation, then is pressed over Teflon tape on the last uncured increment.",
+   "variations": [
+    "If the surface is already broken → no stamp is possible.",
+    "If asked the benefit → very little occlusal adjustment."
+   ],
+   "ref": "Composite handout, pages 8–9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [
+    "Polychromatic layering technique",
+    "Occlusal stamp technique",
+    "Successive cusp build-up alone",
+    "Modified putty index technique"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is an anterior colour technique.",
+    "2": "Good anatomy, but not an exact copy.",
+    "3": "It is for proximal and palatal outlines of anterior teeth."
+   }
+  },
+  {
+   "id": "C-022",
+   "lec": "C",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Highest at the cervical third, where dentin is thickest.",
+   "why": "Chroma is saturation and follows dentin thickness.",
+   "variations": [
+    "If asked what the eye sees first → value.",
+    "If asked the A–D letters → hue."
+   ],
+   "ref": "Composite handout, page 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "group": "C-G",
+   "theme": "Colour terms",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Hue",
+    "Chroma",
+    "Value",
+    "Translucency",
+    "Opalescence",
+    "Fluorescence"
+   ],
+   "optionKeys": [
+    "The colour family.",
+    "Saturation of the hue.",
+    "Lightness or brightness.",
+    "How much light passes through.",
+    "Bluish in reflected, orange in transmitted light.",
+    "Emits visible light under UV."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "C-023",
+   "lec": "C",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Bluish at the incisal edge in reflected light and orange in transmitted light.",
+   "why": "This is the definition of opalescence.",
+   "variations": [
+    "It is reproduced with → effect composites.",
+    "Under UV light → fluorescence."
+   ],
+   "ref": "Composite handout, page 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "group": "C-G",
+   "theme": "Colour terms",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Hue",
+    "Chroma",
+    "Value",
+    "Translucency",
+    "Opalescence",
+    "Fluorescence"
+   ],
+   "optionKeys": [
+    "The colour family.",
+    "Saturation of the hue.",
+    "Lightness or brightness.",
+    "How much light passes through.",
+    "Bluish in reflected, orange in transmitted light.",
+    "Emits visible light under UV."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "C-024",
+   "lec": "C",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Too much of it makes the restoration look grey.",
+   "why": "Excess translucency lets the dark mouth show through.",
+   "variations": [
+    "Fix → thinner enamel, more dentin.",
+    "Highest normally at → the incisal edge."
+   ],
+   "ref": "Composite handout, page 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "group": "C-G",
+   "theme": "Colour terms",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Hue",
+    "Chroma",
+    "Value",
+    "Translucency",
+    "Opalescence",
+    "Fluorescence"
+   ],
+   "optionKeys": [
+    "The colour family.",
+    "Saturation of the hue.",
+    "Lightness or brightness.",
+    "How much light passes through.",
+    "Bluish in reflected, orange in transmitted light.",
+    "Emits visible light under UV."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "C-025",
+   "lec": "C",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Controlled mainly by enamel thickness.",
+   "why": "Enamel thickness controls value.",
+   "variations": [
+    "Raise it with → opaquer.",
+    "Lower it with → tints."
+   ],
+   "ref": "Composite handout, page 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "group": "C-G",
+   "theme": "Colour terms",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Hue",
+    "Chroma",
+    "Value",
+    "Translucency",
+    "Opalescence",
+    "Fluorescence"
+   ],
+   "optionKeys": [
+    "The colour family.",
+    "Saturation of the hue.",
+    "Lightness or brightness.",
+    "How much light passes through.",
+    "Bluish in reflected, orange in transmitted light.",
+    "Emits visible light under UV."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "C-026",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List four ways to reduce polymerization shrinkage stress in a Class II composite.",
+   "why": "Stress falls when each increment touches few opposing walls and when the material is stress-relieving.",
+   "variations": [
+    "If a flowable liner is offered → optional, evidence is mixed.",
+    "If the light direction is offered → it does not steer shrinkage."
+   ],
+   "ref": "Composite handout, pages 5 and 19 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "Small oblique increments (2 mm or less), or bulk-fill as directed",
+    "Build the proximal wall first (Class II to Class I)",
+    "Successive cusp build-up, so no increment joins opposing walls",
+    "Highly filled or stress-relieving materials",
+    "Keep margins in enamel"
+   ]
+  },
+  {
+   "id": "C-027",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Give three advantages of a sectional matrix over a circumferential band.",
+   "why": "A curved band copies natural anatomy, and the ring compensates for band thickness, giving a tight contact.",
+   "variations": [
+    "If the band is circumferential → flat contour, contact too high.",
+    "If asked the ring’s role → tooth separation."
+   ],
+   "ref": "Composite handout, pages 6 and 20 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "Anatomical proximal contour",
+    "Broad contact at the height of contour",
+    "The ring separates the teeth: tight contact, less food impaction"
+   ]
+  },
+  {
+   "id": "C-028",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Describe the putty index technique for a fractured central incisor in five steps.",
+   "why": "The hard parts, palatal shell and incisal length, are placed in one accurate step against the index.",
+   "variations": [
+    "If the fragment is available → reattach it and keep it hydrated.",
+    "If several teeth are involved → wax-up and mock-up first."
+   ],
+   "ref": "Composite handout, pages 14 and 20 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "Mock-up or wax-up the missing part",
+    "Take a palatal putty index and trim it",
+    "Prepare (round edges, labial bevel), isolate and bond",
+    "Build the palatal enamel shell against the index",
+    "Proximal walls with Mylar, then dentin, effects and labial enamel; finish and polish"
+   ]
+  },
+  {
+   "id": "C-029",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "A restored central incisor looks grey compared with its neighbour. Give two likely causes.",
+   "why": "A grey look means low value: enamel too thick or translucent, and too little opaque dentin behind it.",
+   "variations": [
+    "If the background is dark → thin opaquer.",
+    "If it is too white → shade was chosen on a dry tooth."
+   ],
+   "ref": "Composite handout, pages 13, 17 and 20 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "The labial enamel layer is too thick or too translucent",
+    "Not enough dentin (opaque) composite, so the dark mouth shows through"
+   ]
+  },
+  {
+   "id": "C-030",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "What did the 2025 Minamata decision agree about amalgam, and what does it mean for practice?",
+   "why": "COP-6 in Geneva agreed a phase-out by 2034 with limited exemptions; the EU banned routine use from 1 January 2025.",
+   "variations": [
+    "If asked for the EU date → 1 January 2025.",
+    "If asked about exemptions → specific medical needs."
+   ],
+   "ref": "Composite handout, pages 2 and 20 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "A global phase-out of dental amalgam by 2034, with limited exemptions",
+    "Composite technique for Class I and II is now a core skill"
+   ]
+  },
+  {
+   "id": "C-031",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Why is \"directional curing\" through light-reflecting wedges no longer taught?",
+   "why": "This is a handout self-assessment question, based on Versluis et al., 1996.",
+   "variations": [
+    "If asked what does reduce stress → small oblique increments and low C-factor building.",
+    "If asked when to cure buccally and lingually → after removing the matrix."
+   ],
+   "ref": "Composite handout, pages 5 and 20 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "Bonded composite shrinks toward the walls it is bonded to, not toward the light",
+    "So curing direction does not control shrinkage direction",
+    "Curing from several directions is still useful for a complete cure"
+   ]
+  },
+  {
+   "id": "C-032",
+   "lec": "C",
+   "fmt": "SAQ",
+   "kind": "case",
+   "stem": "Handout scenario: MO lesion in a lower first molar, enamel gingival margin, moderate caries risk, no parafunction. Describe material, matrix and placement.",
+   "why": "The model answer in the handout follows the same order. Justify each step in a few words.",
+   "variations": [
+    "If isolation were impossible → composite is contraindicated.",
+    "If the bulk-fill is sculptable → no cap is needed."
+   ],
+   "ref": "Composite handout, page 20 (handout question)",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Class II, IV and Bulk-Fill",
+   "options": [],
+   "model": [
+    "Composite is indicated: moderate size, enamel margin, isolation possible",
+    "Rubber dam, pre-wedge, sectional metal matrix with ring and wedge",
+    "Selective enamel etch and universal adhesive",
+    "Mesial wall first, then oblique 2 mm increments or bulk-fill (capped if flowable)",
+    "Successive cusp build-up; cure buccally and lingually after removing the matrix",
+    "Check contact and occlusion, finish, polish, recall by caries risk"
+   ]
+  },
+  {
+   "id": "P-001",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Cold pain after a new filling stops within 5 seconds, biting hurts and there is a high spot. What is the diagnosis?",
+   "why": "Cold pain is transient, there is no spontaneous pain, the periapical tissues are normal and the paper marks a high spot: reversible pulpitis from hyperocclusion.",
+   "variations": [
+    "If pain lingers or wakes the patient → irreversible pulpitis.",
+    "If the PDL is widened → symptomatic apical periodontitis."
+   ],
+   "ref": "Post-op Pain, slides 2–4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Dentine hypersensitivity from root exposure",
+    "Symptomatic irreversible pulpitis of the tooth",
+    "Reversible pulpitis from hyperocclusion",
+    "Symptomatic apical periodontitis from the pulp"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "There is a high contact and a new restoration here.",
+    "1": "That lingers, and hurts spontaneously or at night.",
+    "3": "The pulp is vital and the PDL is normal."
+   }
+  },
+  {
+   "id": "P-002",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which finding points to irreversible pulpitis rather than reversible?",
+   "why": "Lingering thermal pain or pain with no stimulus means the pulp is unlikely to recover.",
+   "variations": [
+    "If cold pain stops in seconds → reversible.",
+    "If pain is only on release of biting → crack."
+   ],
+   "ref": "Post-op Pain, slides 4 and 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Lingering, spontaneous pain",
+    "Cold pain that stops in 4 seconds",
+    "Pain only when biting on a high spot",
+    "Normal response to electric pulp test"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Brief cold pain is reversible.",
+    "2": "That points to occlusion.",
+    "3": "That is a vital, non-inflamed pulp."
+   }
+  },
+  {
+   "id": "P-003",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which part of the definition is essential for diagnosing dentine hypersensitivity?",
+   "why": "The definition needs exposed dentine, a stimulus, and no other defect or pathology to explain the pain.",
+   "variations": [
+    "If caries is found → it is not dentine hypersensitivity.",
+    "If it began after a restoration → postoperative sensitivity."
+   ],
+   "ref": "Post-op Pain, slides 6 and 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "A lingering response to heat",
+    "A history of recent restoration",
+    "Radiographic loss of lamina dura",
+    "Exclusion of other pathology"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Hypersensitivity is short and sharp.",
+    "1": "That is post-operative sensitivity.",
+    "2": "The radiograph is usually normal."
+   }
+  },
+  {
+   "id": "P-004",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which nerve fibres mediate the sharp, short, well-localized pain of dentine sensitivity?",
+   "why": "Myelinated A-delta fibres carry sharp, short, well-localized pain and are the main fibres in dentine sensitivity.",
+   "variations": [
+    "If the pain is dull and diffuse → C fibres.",
+    "If it radiates → think of C-fibre activation."
+   ],
+   "ref": "Post-op Pain, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "A-alpha fibres",
+    "A-delta fibres",
+    "Motor fibres",
+    "C fibres"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Not the fibres named for this pain.",
+    "2": "Motor fibres do not carry pain.",
+    "3": "C fibres give dull, diffuse pain."
+   }
+  },
+  {
+   "id": "P-005",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "According to the hydrodynamic theory, what triggers the pain?",
+   "why": "A stimulus shifts the fluid inside open tubules, and this movement activates nerve endings near the pulp.",
+   "variations": [
+    "If the tubule is blocked → fluid movement and pain fall.",
+    "If nerve excitability is reduced → potassium salts."
+   ],
+   "ref": "Post-op Pain, slides 19–20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "A signal carried by the odontoblast",
+    "Fluid movement in the tubules",
+    "Bacterial toxins entering the pulp",
+    "Direct excitation of dentine nerves"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is the odontoblastic transduction theory.",
+    "2": "That is infection, not this theory.",
+    "3": "That is the neural theory."
+   }
+  },
+  {
+   "id": "P-006",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the most common clinical route to exposed dentine?",
+   "why": "Recession removes coverage, cementum is easily lost, and root dentine is exposed. This is the most common route.",
+   "variations": [
+    "If enamel is lost instead → exposed coronal dentine, the alternative route.",
+    "If acids are frequent → tubules stay open."
+   ],
+   "ref": "Post-op Pain, slides 21–22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Enamel hypoplasia of the crown",
+    "Attrition, then pulp exposure",
+    "Occlusal caries, then cavitation",
+    "Recession, then cementum loss"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Not the common route in the lecture.",
+    "1": "Enamel loss is the alternative route, not the main one.",
+    "2": "Caries must be excluded, by definition."
+   }
+  },
+  {
+   "id": "P-007",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How do potassium salts reduce hypersensitivity?",
+   "why": "Potassium salts lower neural excitability; the other agents block or cover the tubules.",
+   "variations": [
+    "If the agent is stannous fluoride, arginine or bioactive glass → tubule occlusion or mineral deposition.",
+    "If it is oxalate or varnish → reduced permeability."
+   ],
+   "ref": "Post-op Pain, slides 24 and 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "By reducing nerve excitability",
+    "By coagulating tubular proteins",
+    "By depositing mineral in tubules",
+    "By sealing tubules with a resin"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is glutaraldehyde (Gluma).",
+    "2": "That is stannous fluoride, arginine or bioactive glass.",
+    "3": "That is resin sealing."
+   }
+  },
+  {
+   "id": "P-008",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is first-line care for confirmed dentine hypersensitivity?",
+   "why": "Care is staged: explain and remove risk factors, use a fluoride desensitizing paste, then review before professional treatment.",
+   "variations": [
+    "If pain persists → revisit the diagnosis, then professional occlusion.",
+    "If there is a structural defect → restoration or root coverage."
+   ],
+   "ref": "Post-op Pain, slide 23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Immediate glass ionomer restoration",
+    "Root canal treatment of the tooth",
+    "Risk control + desensitizing paste",
+    "Root-coverage surgery at that visit"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Restorations are for selected structural problems.",
+    "1": "The pulp is not diseased.",
+    "3": "Considered later, when clinically indicated."
+   }
+  },
+  {
+   "id": "P-009",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is a likely consequence of an open proximal contact?",
+   "why": "An open contact traps food and inflames the tissue, while a high contact causes biting pain or fracture.",
+   "variations": [
+    "If the contact is high → pain on biting.",
+    "If enamel continuity is lost → cuspal strain."
+   ],
+   "ref": "Post-op Pain, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Tubule occlusion by minerals",
+    "Trismus after the nerve block",
+    "Food impaction and inflammation",
+    "Deflection of the cusps on curing"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That would reduce sensitivity.",
+    "1": "That follows an inferior alveolar injection.",
+    "3": "That comes from shrinkage stress."
+   }
+  },
+  {
+   "id": "P-010",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which operative error dries dentine and injures the pulp?",
+   "why": "Dull burs, heavy pressure and poor cooling heat and dehydrate dentine and stress the pulp.",
+   "variations": [
+    "If isolation fails → contamination impairs the bond.",
+    "If the depth is great → less remaining dentine to protect the pulp."
+   ],
+   "ref": "Post-op Pain, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Overheating with poor cooling",
+    "Placing composite in thin increments",
+    "Using sharp burs with light pressure",
+    "Working under a rubber dam seal"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Incremental layering is recommended.",
+    "2": "That is exactly what you should do.",
+    "3": "Reliable isolation prevents contamination."
+   }
+  },
+  {
+   "id": "P-011",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which statement about radiographs and stimulus-linked pain is correct?",
+   "why": "Stimulus-linked dentine pain can exist with a normal radiograph, so history and examination lead.",
+   "variations": [
+    "If caries or a crack is suspected → take the film.",
+    "If the film is normal → keep sensitivity in the differential."
+   ],
+   "ref": "Post-op Pain, slides 5 and 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Films are the first test in each case",
+    "A normal film excludes dentine pain",
+    "Pain always shows as PDL widening",
+    "A normal film can coexist with pain"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "History and examination come first.",
+    "1": "Sensitivity may exist with a normal radiograph.",
+    "2": "PDL widening points to apical disease."
+   }
+  },
+  {
+   "id": "P-012",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which pain pattern suggests a high contact or a crack?",
+   "why": "Pain on biting or release points to occlusion or a crack, checked with contacts, a bite test and transillumination.",
+   "variations": [
+    "If the pain is brief with air → dentine hypersensitivity.",
+    "If it lingers → pulpal inflammation."
+   ],
+   "ref": "Post-op Pain, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Long lingering thermal pain",
+    "Pain on biting or on release",
+    "A brief sting with cold air blast",
+    "Pain near a carious margin"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Pulpal inflammation.",
+    "2": "Hypersensitivity: brief and stimulus-linked.",
+    "3": "Caries or a restoration defect."
+   }
+  },
+  {
+   "id": "P-013",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "Two days after a deep composite, a patient reports throbbing pain that wakes him and cold pain lasting several minutes. What is the most likely diagnosis?",
+   "why": "Spontaneous, nocturnal and lingering pain indicate irreversible pulpitis.",
+   "variations": [
+    "If cold pain stopped in 4 seconds → reversible.",
+    "If the apex is tender with normal pulp tests → check occlusion."
+   ],
+   "ref": "Post-op Pain, slides 4 and 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Soft tissue trauma from the injection",
+    "Symptomatic irreversible pulpitis",
+    "Reversible pulpitis from a high contact",
+    "Dentine hypersensitivity of the root"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is soreness at the injection site, not lingering cold pain.",
+    "2": "That pain is transient and not nocturnal.",
+    "3": "That is brief and stimulus-linked."
+   }
+  },
+  {
+   "id": "P-014",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "After an inferior alveolar block, the patient has pain on opening the next day. What is the best explanation?",
+   "why": "An inferior alveolar injection may cause pain on opening. Timing and the site separate it from tooth pain.",
+   "variations": [
+    "If there is swelling and discoloration → haematoma.",
+    "If pain is on biting → occlusion or crack."
+   ],
+   "ref": "Post-op Pain, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "A high proximal contact",
+    "Polymerization stress",
+    "Under-cured composite",
+    "Injection trauma"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It does not limit opening.",
+    "1": "It affects the bonded interface, not opening.",
+    "2": "It gives sensitivity, not pain on opening."
+   }
+  },
+  {
+   "id": "P-015",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Excessive distance of the light tip during curing mainly leads to:",
+   "why": "Distance, low intensity or attenuation leave under-cured, weak material and sensitivity.",
+   "variations": [
+    "If the increment is too thick → same result.",
+    "If asked prevention → thickness, exposure time, tip position."
+   ],
+   "ref": "Post-op Pain, slides 14–15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Weak, under-cured material",
+    "Deflection of the cusps inward",
+    "Dehydration of the dentine",
+    "Contamination of the bonded field"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That follows shrinkage stress.",
+    "2": "That follows heat and excess air.",
+    "3": "That follows poor isolation."
+   }
+  },
+  {
+   "id": "P-016",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A patient feels a brief sting with cold air at a recessed cervical surface. There is no caries or crack. What do you do first?",
+   "why": "This is illustrative case B: confirm the stimulus-linked response and begin non-invasive care.",
+   "variations": [
+    "If it persists at review → professional tubule occlusion.",
+    "If there is pain on biting → case A: check occlusion and crack."
+   ],
+   "ref": "Post-op Pain, slides 23 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Refer the patient for root canal treatment",
+    "Adjust the occlusion of the affected tooth",
+    "Control risks, start desensitizing paste",
+    "Place a composite over the cervical surface"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The pulp is not diseased.",
+    "1": "No biting pain or high contact is described.",
+    "3": "Reserved for structural problems or persistent cases."
+   }
+  },
+  {
+   "id": "P-017",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which finding should prompt you to repair or replace a restoration?",
+   "why": "Repair or replace only when findings justify it. Confirm the defect clinically first.",
+   "variations": [
+    "If a high contact is verified → adjust it.",
+    "If pain persists or worsens → reassess the diagnosis."
+   ],
+   "ref": "Post-op Pain, slides 10 and 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Any pain in the first two days",
+    "Mild pain that is improving",
+    "A confirmed local defect",
+    "A normal bitewing radiograph"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Investigate the cause before replacing.",
+    "1": "Reassure, review and give return precautions.",
+    "3": "It shows no defect."
+   }
+  },
+  {
+   "id": "P-018",
+   "lec": "P",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which desensitizing dentifrice ingredient is matched with its strength in the lecture?",
+   "why": "The lecture lists 10% strontium chloride, 5% potassium nitrate and fluoride dentifrices.",
+   "variations": [
+    "If asked which fluoride → sodium monofluorophosphate.",
+    "If asked how to use → regular home use."
+   ],
+   "ref": "Post-op Pain, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [
+    "Potassium nitrate, 5%",
+    "Strontium chloride, 38%",
+    "Strontium chloride, 2%",
+    "Potassium nitrate, 15%"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "38% belongs to silver diamine fluoride.",
+    "2": "The strength given is 10%.",
+    "3": "The strength given is 5%."
+   }
+  },
+  {
+   "id": "P-019",
+   "lec": "P",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "A dull bur is used with heavy pressure and little water.",
+   "why": "Heat and pressure stress the dentine–pulp complex during preparation.",
+   "variations": [
+    "Prevention → sharp bur, light pressure, cooling.",
+    "If air dries dentine → same phase."
+   ],
+   "ref": "Post-op Pain, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "group": "P-G",
+   "theme": "Match the clinical phase to its main risk",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Preoperative",
+    "Local anaesthesia",
+    "Operative",
+    "Restorative",
+    "Postoperative"
+   ],
+   "optionKeys": [
+    "Diagnosis or instrument control.",
+    "Injection trauma.",
+    "Heat, pressure, desiccation, contamination.",
+    "Shrinkage, under-curing, faulty bonding.",
+    "Finishing, fracture, cuspal strain, contact errors."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "P-020",
+   "lec": "P",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "The bonding step is contaminated with saliva.",
+   "why": "A faulty bond compromises the interface during placement.",
+   "variations": [
+    "Prevention → reliable isolation.",
+    "If the layer is too thick → under-curing."
+   ],
+   "ref": "Post-op Pain, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "group": "P-G",
+   "theme": "Match the clinical phase to its main risk",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Preoperative",
+    "Local anaesthesia",
+    "Operative",
+    "Restorative",
+    "Postoperative"
+   ],
+   "optionKeys": [
+    "Diagnosis or instrument control.",
+    "Injection trauma.",
+    "Heat, pressure, desiccation, contamination.",
+    "Shrinkage, under-curing, faulty bonding.",
+    "Finishing, fracture, cuspal strain, contact errors."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "P-021",
+   "lec": "P",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "A cracked tooth was missed before treatment.",
+   "why": "A pre-existing cause was missed.",
+   "variations": [
+    "Prevention → history, examination and tests.",
+    "If found later → reassess."
+   ],
+   "ref": "Post-op Pain, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "group": "P-G",
+   "theme": "Match the clinical phase to its main risk",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Preoperative",
+    "Local anaesthesia",
+    "Operative",
+    "Restorative",
+    "Postoperative"
+   ],
+   "optionKeys": [
+    "Diagnosis or instrument control.",
+    "Injection trauma.",
+    "Heat, pressure, desiccation, contamination.",
+    "Shrinkage, under-curing, faulty bonding.",
+    "Finishing, fracture, cuspal strain, contact errors."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "P-022",
+   "lec": "P",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "A haematoma appears near the injection site.",
+   "why": "Injection trauma causes soreness, bruising or haematoma.",
+   "variations": [
+    "If pain on opening → inferior alveolar injection.",
+    "If tooth-related → look at occlusion or pulp."
+   ],
+   "ref": "Post-op Pain, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "group": "P-G",
+   "theme": "Match the clinical phase to its main risk",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Preoperative",
+    "Local anaesthesia",
+    "Operative",
+    "Restorative",
+    "Postoperative"
+   ],
+   "optionKeys": [
+    "Diagnosis or instrument control.",
+    "Injection trauma.",
+    "Heat, pressure, desiccation, contamination.",
+    "Shrinkage, under-curing, faulty bonding.",
+    "Finishing, fracture, cuspal strain, contact errors."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "P-023",
+   "lec": "P",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List four causes of pain after a composite restoration.",
+   "why": "Each cause follows a step of the procedure: cutting, bonding, curing and finishing.",
+   "variations": [
+    "If symptoms start on biting → occlusion or crack.",
+    "If isolation failed → faulty bond."
+   ],
+   "ref": "Post-op Pain, slides 7 and 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [],
+   "model": [
+    "Pulpal irritation (deep preparation, heat, prior inflammation)",
+    "Poor dentine sealing / faulty bonding or contamination",
+    "Polymerization shrinkage stress",
+    "High occlusal contact or crack",
+    "Under-curing of the composite"
+   ]
+  },
+  {
+   "id": "P-024",
+   "lec": "P",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Define dentine hypersensitivity.",
+   "why": "All three parts are needed. Missing the exclusion line loses the mark because the diagnosis depends on it.",
+   "variations": [
+    "If asked for stimuli → thermal, chemical, tactile, osmotic.",
+    "If asked the fibres → A-delta."
+   ],
+   "ref": "Post-op Pain, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [],
+   "model": [
+    "Sharp, short pain arising from exposed dentine",
+    "In response to thermal, chemical, tactile or osmotic stimuli",
+    "Not attributable to another dental defect or pathology"
+   ]
+  },
+  {
+   "id": "P-025",
+   "lec": "P",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "How do you prevent sensitivity when placing a composite?",
+   "why": "Prevention protects the pulp and the interface: assess, isolate, cure properly, and check the bite.",
+   "variations": [
+    "If asked about curing → thickness, exposure time and tip position.",
+    "If asked the last step → margins and occlusal contacts."
+   ],
+   "ref": "Post-op Pain, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [],
+   "model": [
+    "Assess the pulp first; prepare conservatively with cooling",
+    "Isolate well and follow the adhesive instructions",
+    "Respect increment thickness, curing time and light position",
+    "Check margins and occlusal contacts at the end"
+   ]
+  },
+  {
+   "id": "P-026",
+   "lec": "P",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Describe a structured assessment of a patient with tooth sensitivity.",
+   "why": "Findings must agree before you name a diagnosis.",
+   "variations": [
+    "If the film is normal → sensitivity is still possible.",
+    "If pain is on biting → bite test and transillumination."
+   ],
+   "ref": "Post-op Pain, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [],
+   "model": [
+    "History: onset, location, trigger, duration, trend, spontaneous or night pain",
+    "Examination: recession, wear, caries, cracks, marginal defects, high contacts",
+    "Targeted tests: air or tactile, pulp sensibility, bite and percussion",
+    "Compare with control teeth and record baseline pain; radiographs when indicated"
+   ]
+  },
+  {
+   "id": "P-027",
+   "lec": "P",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Outline staged management of dentine hypersensitivity.",
+   "why": "Care climbs only when the step below has failed.",
+   "variations": [
+    "If asked for a nerve-calming agent → potassium salts.",
+    "If asked whether any agent is permanent → no."
+   ],
+   "ref": "Post-op Pain, slides 23–24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Post-op Pain and Sensitivity",
+   "options": [],
+   "model": [
+    "Explain the diagnosis and correct exposure factors",
+    "Fluoride desensitizing toothpaste, used consistently",
+    "Review with the same stimulus and pain measure",
+    "If persistent: revisit the diagnosis, then professional tubule occlusion",
+    "Restoration or root coverage for selected structural problems"
+   ]
+  },
+  {
+   "id": "G-001",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Why do more older adults need root-surface care today?",
+   "why": "Falling edentulism means more teeth stay in the mouth, with more exposed root surface at risk.",
+   "variations": [
+    "If asked the pooled prevalence → 41.5%.",
+    "If the patient is institutionalised → worst caries figures."
+   ],
+   "ref": "Geriatric, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Fluoride no longer protects older roots",
+    "Their enamel becomes much thinner",
+    "They keep more of their teeth",
+    "Edentulism is rising in most countries"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "High fluoride works well on roots.",
+    "1": "That is not the reason given.",
+    "3": "Edentulism is falling."
+   }
+  },
+  {
+   "id": "G-002",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does secondary dentine do in an older tooth?",
+   "why": "Secondary dentine is laid on the pulpal side throughout life, so the pulp narrows and endodontics becomes harder.",
+   "variations": [
+    "If the lesion is deep → selective removal avoids exposure.",
+    "If asked about periodontal change → recession and reduced support."
+   ],
+   "ref": "Geriatric, slides 5 and 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "It narrows the pulp",
+    "It softens the enamel",
+    "It exposes the root",
+    "It widens the canal"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Dentine is laid inside, on the pulp side.",
+    "2": "Recession exposes the root.",
+    "3": "The opposite: canals become narrower."
+   }
+  },
+  {
+   "id": "G-003",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does polypharmacy do that speeds up caries in older patients?",
+   "why": "Xerogenic and anticholinergic drugs lower flow, so buffering, clearance and remineralization drop.",
+   "variations": [
+    "If the patient denies dryness → still measure flow.",
+    "If alternatives exist → ask the physician."
+   ],
+   "ref": "Geriatric, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Thickens the cementum",
+    "Lowers the critical pH",
+    "Raises salivary flow",
+    "Lowers salivary flow"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Drugs do not thicken cementum.",
+    "1": "Critical pH belongs to the tissue, not the pills.",
+    "2": "Xerogenic drugs reduce flow."
+   }
+  },
+  {
+   "id": "G-004",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In mild cognitive impairment, what is the best timing for definitive care?",
+   "why": "In mild impairment the patient can still consent and cooperate, so definitive care is finished early.",
+   "variations": [
+    "If moderate → short familiar visits, fluoride, SDF, GIC.",
+    "If severe → comfort, pain and infection control."
+   ],
+   "ref": "Geriatric, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Start complex work in the severe stage",
+    "Finish it early, while they cooperate",
+    "Avoid any treatment from this point on",
+    "Delay it until dementia is moderate"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The severe stage is for comfort and infection control.",
+    "2": "Decline is not inevitable with good care.",
+    "3": "By then only short, simple visits work."
+   }
+  },
+  {
+   "id": "G-005",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In the Seattle Care Pathway, what is the focus at high dependency (level 5)?",
+   "why": "As dependency rises, complexity falls. At level 5 the aim is pain and infection control with carer-delivered hygiene.",
+   "variations": [
+    "If level 2 → simplify and add high-fluoride paste.",
+    "If level 4 → domiciliary care, SDF, GIC or ART."
+   ],
+   "ref": "Geriatric, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "High-fluoride paste and simplifying",
+    "Pain and infection control",
+    "SDF, GIC and domiciliary visits",
+    "Full range of care and prevention"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is pre-dependency (level 2).",
+    "2": "That is moderate dependency (level 4).",
+    "3": "That is no dependency (level 1)."
+   }
+  },
+  {
+   "id": "G-006",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the recommended toothpaste for older adults at high root-caries risk?",
+   "why": "In the trial (n = 130), 5,000 ppm gave harder root lesions than 1,350 ppm at 3 and 6 months.",
+   "variations": [
+    "If it is a professional varnish → 22,500 ppm NaF.",
+    "If the patient is institutionalised → annual 38% SDF is effective."
+   ],
+   "ref": "Geriatric, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "1,350 ppm F, once a day",
+    "22,500 ppm F, twice daily",
+    "500 ppm F, before sleeping",
+    "5,000 ppm F, twice daily"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Lesions stayed softer with this one in the RCT.",
+    "1": "That is professional varnish, not toothpaste.",
+    "2": "Far too low."
+   }
+  },
+  {
+   "id": "G-007",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the main trade-off to discuss before using 38% SDF?",
+   "why": "SDF is quick, cheap and painless, but the arrested lesion stains black permanently, so consent comes first.",
+   "variations": [
+    "If aesthetics matter → discuss alternatives.",
+    "If asked about silver → antibacterial and inhibits cathepsins."
+   ],
+   "ref": "Geriatric, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Permanent black staining",
+    "Loss of pulp vitality",
+    "Long and painful procedure",
+    "High cost of each visit"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It protects the lesion; it does not kill the pulp.",
+    "2": "It is quick and painless.",
+    "3": "It is cheap."
+   }
+  },
+  {
+   "id": "G-008",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In a deep lesion of a vital tooth, what is left over the pulp in selective removal?",
+   "why": "Hard dentine is kept at the periphery for the seal, and leathery dentine is left over the pulp to avoid exposure.",
+   "variations": [
+    "If two-step is offered → one visit did better.",
+    "If the pulp is non-vital → this approach does not apply."
+   ],
+   "ref": "Geriatric, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Infected pulp tissue",
+    "Soft enamel edges",
+    "Leathery dentine",
+    "Hard dentine only"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The pulp must be vital.",
+    "1": "The edges must be sound for the seal.",
+    "3": "Digging to hard dentine risks exposure."
+   }
+  },
+  {
+   "id": "G-009",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which material suits a high-risk patient with dry mouth, poor access and difficult moisture control?",
+   "why": "GIC adheres chemically, tolerates moisture, releases fluoride and needs only hand instruments.",
+   "variations": [
+    "If the patient cooperates and light curing is possible → RMGIC.",
+    "If isolation is good and the area is visible → composite."
+   ],
+   "ref": "Geriatric, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Lithium disilicate",
+    "Resin-modified GIC",
+    "High-viscosity GIC",
+    "Bulk-fill composite"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "An indirect ceramic needs bonding and isolation.",
+    "1": "It needs light curing and better isolation.",
+    "3": "Moisture-sensitive and technique-demanding."
+   }
+  },
+  {
+   "id": "G-010",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "When is ART the right choice for root caries?",
+   "why": "Evidence comparing ART with conventional care is inconclusive, so it is chosen when it makes care possible.",
+   "variations": [
+    "If full clinic care is feasible → conventional restoration.",
+    "If asked its material → high-viscosity GIC."
+   ],
+   "ref": "Geriatric, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "When it makes care possible",
+    "When it is proven superior",
+    "When isolation is excellent",
+    "When a crown is planned next"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Evidence is inconclusive; survival was similar in one trial.",
+    "2": "Then conventional care works well.",
+    "3": "ART is a definitive simple filling."
+   }
+  },
+  {
+   "id": "G-011",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How many occluding pairs does the shortened dental arch in the lecture keep?",
+   "why": "The lecture’s arch keeps 10 occluding pairs, incisors to premolars, and does not replace the missing molars.",
+   "variations": [
+    "If asked success at 36 months → 90.4% against 73.0% for partial dentures.",
+    "If asked a functional dentition → 21 or more teeth."
+   ],
+   "ref": "Geriatric, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "21 pairs",
+    "6 pairs",
+    "14 pairs",
+    "10 pairs"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "21 is the number of teeth for a functional dentition.",
+    "1": "Too few: only the anterior teeth.",
+    "2": "That is a full arch to the second molars."
+   }
+  },
+  {
+   "id": "G-012",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In the 3-year care-home trial, which regimen gave the fewest new root lesions?",
+   "why": "Annual 38% SDF gave 0.7 new surfaces over 3 years, the lowest of the four groups.",
+   "variations": [
+    "If advice alone → 2.5.",
+    "If the patient already had varnish at 12 months → one SDF application added no measurable benefit."
+   ],
+   "ref": "Geriatric, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "1% CHX varnish 3-monthly",
+    "38% SDF once a year",
+    "5% NaF varnish 3-monthly",
+    "Hygiene advice alone"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It gave 1.1 surfaces.",
+    "2": "It gave 0.9 surfaces.",
+    "3": "It gave the most: 2.5 surfaces."
+   }
+  },
+  {
+   "id": "G-013",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "An 82-year-old lives at home, has mild cognitive impairment and nine medicines, two anticholinergic. What should you do about the medicines?",
+   "why": "This is Mrs A, the teaching case: ask the GP to review anticholinergics, measure flow and add fluoride and salivary support.",
+   "variations": [
+    "If she moves to a care home → re-plan for higher dependency.",
+    "If asked her Seattle level → low dependency."
+   ],
+   "ref": "Geriatric, slides 8 and 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Give a sialogogue and skip the fluoride",
+    "Ask the physician about alternatives",
+    "Ignore them if she denies dryness",
+    "Stop the two anticholinergic drugs"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Fluoride support is part of the plan.",
+    "2": "Symptoms alone under-detect low flow.",
+    "3": "A dentist should not stop them alone."
+   }
+  },
+  {
+   "id": "G-014",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "An 82-year-old with dry mouth has shallow lingual root lesions on the lower anteriors and accepts staining. What is the best management?",
+   "why": "Shallow lesions in a non-visible area are arrested with SDF after consent about staining.",
+   "variations": [
+    "If the lesions were deep → selective removal and GIC/RMGIC.",
+    "If on visible surfaces → discuss the black stain carefully."
+   ],
+   "ref": "Geriatric, slides 16 and 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Restore each with composite",
+    "Place full coverage crowns",
+    "Extract the lower anteriors",
+    "Arrest them with 38% SDF"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "More visits and moisture-sensitive on lingual roots.",
+    "1": "Far too invasive for shallow lesions.",
+    "2": "They are restorable and useful teeth."
+   }
+  },
+  {
+   "id": "G-015",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "An older patient who wants few visits has a serviceable crown on 16 with an open margin. What does the teaching plan suggest?",
+   "why": "Repair rather than replace: fewer visits and less complexity, which fits her goal.",
+   "variations": [
+    "If the crown were loose → replacement may be needed.",
+    "If she has missing molars → accept a shortened arch."
+   ],
+   "ref": "Geriatric, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Repair the margin",
+    "Extract the molar",
+    "Observe for two years",
+    "Replace the full crown"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The tooth is functional.",
+    "2": "The open margin would progress.",
+    "3": "More complex than needed for her goals."
+   }
+  },
+  {
+   "id": "G-016",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What number of teeth defines a functional dentition in the frailty meta-analysis?",
+   "why": "Older adults with 21 or more teeth had markedly lower odds of frailty (OR 0.24).",
+   "variations": [
+    "If asked frailty prevalence → 8.5% to 66%.",
+    "If asked its use in clinics → rarely recorded, so record it."
+   ],
+   "ref": "Geriatric, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "15 or more",
+    "28 or more",
+    "21 or more",
+    "10 or more"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Below the cut-off used.",
+    "1": "That is nearly a full dentition.",
+    "3": "10 refers to occluding pairs in the shortened arch."
+   }
+  },
+  {
+   "id": "G-017",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which sign suggests an ARRESTED root lesion?",
+   "why": "Arrested lesions are dark brown to black, hard, smooth, shiny and plaque-free.",
+   "variations": [
+    "If soft to gentle probing → active.",
+    "If SDF was used → expect hard and black."
+   ],
+   "ref": "Geriatric, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "Yellow, soft and dull",
+    "Plaque-covered near red gingiva",
+    "Dark, hard and shiny",
+    "Light brown and leathery"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Soft and yellow is active.",
+    "1": "Plaque with inflamed gingiva suggests activity.",
+    "3": "Leathery is active."
+   }
+  },
+  {
+   "id": "G-018",
+   "lec": "G",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Why is selective caries removal especially useful in older patients?",
+   "why": "One-visit care suits frail patients, and endodontics is harder in narrowed canals.",
+   "variations": [
+    "If asked the evidence → higher success and fewer exposures up to 18 months.",
+    "If asked the periphery → hard dentine."
+   ],
+   "ref": "Geriatric, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [
+    "A second visit may never happen",
+    "The pulp chamber is much larger with age",
+    "The dentine is always sclerotic there",
+    "The composite bonds better to soft dentine"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is narrower with age.",
+    "2": "Not the reason given.",
+    "3": "The seal depends on hard peripheral dentine."
+   }
+  },
+  {
+   "id": "G-019",
+   "lec": "G",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Needs help with self-care, so recalls become shorter with professional fluoride.",
+   "why": "Help with self-care defines low dependency.",
+   "variations": [
+    "If bed-bound → level 5.",
+    "If only early change → level 2."
+   ],
+   "ref": "Geriatric, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "group": "G-G",
+   "theme": "Seattle Care Pathway",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Level 1: no dependency",
+    "Level 2: pre-dependency",
+    "Level 3: low dependency",
+    "Level 4: moderate dependency",
+    "Level 5: high dependency"
+   ],
+   "optionKeys": [
+    "Full range of care, risk-based prevention.",
+    "Simplify, future-proof, high-fluoride paste.",
+    "Shorter recalls, professional fluoride.",
+    "Domiciliary care, SDF, GIC/ART.",
+    "Pain and infection control."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "G-020",
+   "lec": "G",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Care is given at home with SDF and GIC or ART.",
+   "why": "Domiciliary care marks moderate dependency.",
+   "variations": [
+    "Aim → keep function and comfort.",
+    "If pain only → level 5."
+   ],
+   "ref": "Geriatric, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "group": "G-G",
+   "theme": "Seattle Care Pathway",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Level 1: no dependency",
+    "Level 2: pre-dependency",
+    "Level 3: low dependency",
+    "Level 4: moderate dependency",
+    "Level 5: high dependency"
+   ],
+   "optionKeys": [
+    "Full range of care, risk-based prevention.",
+    "Simplify, future-proof, high-fluoride paste.",
+    "Shorter recalls, professional fluoride.",
+    "Domiciliary care, SDF, GIC/ART.",
+    "Pain and infection control."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "G-021",
+   "lec": "G",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Restorations are simplified now, before decline, and 5,000 ppm paste is added.",
+   "why": "Pre-dependency is the time to future-proof.",
+   "variations": [
+    "If fully independent → level 1.",
+    "If help is needed → level 3."
+   ],
+   "ref": "Geriatric, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "group": "G-G",
+   "theme": "Seattle Care Pathway",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Level 1: no dependency",
+    "Level 2: pre-dependency",
+    "Level 3: low dependency",
+    "Level 4: moderate dependency",
+    "Level 5: high dependency"
+   ],
+   "optionKeys": [
+    "Full range of care, risk-based prevention.",
+    "Simplify, future-proof, high-fluoride paste.",
+    "Shorter recalls, professional fluoride.",
+    "Domiciliary care, SDF, GIC/ART.",
+    "Pain and infection control."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "G-022",
+   "lec": "G",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Carers deliver hygiene and care is palliative.",
+   "why": "High dependency focuses on comfort.",
+   "variations": [
+    "Behaviour change → may signal pain.",
+    "Complex work → avoid."
+   ],
+   "ref": "Geriatric, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "group": "G-G",
+   "theme": "Seattle Care Pathway",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Level 1: no dependency",
+    "Level 2: pre-dependency",
+    "Level 3: low dependency",
+    "Level 4: moderate dependency",
+    "Level 5: high dependency"
+   ],
+   "optionKeys": [
+    "Full range of care, risk-based prevention.",
+    "Simplify, future-proof, high-fluoride paste.",
+    "Shorter recalls, professional fluoride.",
+    "Domiciliary care, SDF, GIC/ART.",
+    "Pain and infection control."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "G-023",
+   "lec": "G",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the five steps of the planning sequence for an older restorative patient.",
+   "why": "The order starts with the person, not the tooth, and ends with a recall set by risk.",
+   "variations": [
+    "If dependency changes → change the plan.",
+    "If the lesion is deep → selective removal and a sealing restoration."
+   ],
+   "ref": "Geriatric, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [],
+   "model": [
+    "Assess the person",
+    "Agree the goals (shared decision, consent, carers)",
+    "Control the disease",
+    "Manage each lesion (arrest or selective removal)",
+    "Restore function, with risk-based recall"
+   ]
+  },
+  {
+   "id": "G-024",
+   "lec": "G",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Why is root caries hard to restore well? Give four reasons.",
+   "why": "Difficult access, a poor substrate, a tired patient and short survival combine at the root surface.",
+   "variations": [
+    "If optimal care is impossible → long-term stabilisation, for example GIC.",
+    "If asked GIC median survival → 3.7 years for multi-surface cervical fillings."
+   ],
+   "ref": "Geriatric, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [],
+   "model": [
+    "Access and moisture control are difficult",
+    "Difficult substrate: thin root dentine close to the pulp, weak bonding",
+    "Limited patient capacity (time, opening, cooperation)",
+    "Short restoration survival"
+   ]
+  },
+  {
+   "id": "G-025",
+   "lec": "G",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "How does SDF arrest a root lesion? Give its mechanisms and its main disadvantage.",
+   "why": "Silver and fluoride act on bacteria, mineral and enzymes together, and the alkaline pH hinders collagen breakdown.",
+   "variations": [
+    "If asked the enzyme for silver → cathepsins.",
+    "If asked the enzyme for fluoride → MMPs."
+   ],
+   "ref": "Geriatric, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [],
+   "model": [
+    "Silver: antibacterial and inhibits cathepsins",
+    "Fluoride: forms fluorohydroxyapatite and inhibits MMPs",
+    "Alkaline pH hinders collagen-degrading enzymes",
+    "Disadvantage: permanent black stain, so take consent"
+   ]
+  },
+  {
+   "id": "G-026",
+   "lec": "G",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List five questions to ask before any restorative plan for an older adult.",
+   "why": "These questions turn a tooth plan into a person plan.",
+   "variations": [
+    "If nobody can clean it → choose simple, cleansable designs.",
+    "If visits are limited → one-visit care."
+   ],
+   "ref": "Geriatric, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [],
+   "model": [
+    "What matters most: eating, appearance, comfort or cost?",
+    "Who will clean this: patient, carer or nobody reliably?",
+    "How many visits, and how long in the chair, can you manage?",
+    "Would arresting or monitoring this lesion meet your goals?",
+    "Will this still work in five years if health declines?"
+   ]
+  },
+  {
+   "id": "G-027",
+   "lec": "G",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "How does dental management change with mild, moderate and severe dementia?",
+   "why": "Plan early, then simplify over time.",
+   "variations": [
+    "If asked whether decline is inevitable → not with good dental care.",
+    "If behaviour changes → consider dental pain."
+   ],
+   "ref": "Geriatric, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Geriatric Restorative",
+   "options": [],
+   "model": [
+    "Mild: finish definitive care while the patient can consent and cooperate",
+    "Moderate: short, familiar visits; carers help; fluoride, SDF and GIC",
+    "Severe: comfort, pain and infection control; watch for behaviour change"
+   ]
+  },
+  {
+   "id": "I-001",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the minimum wall thickness to keep in a VITAL tooth?",
+   "why": "Remaining walls must be at least 2.0 mm in vital teeth and 3.0 mm in endodontically treated teeth.",
+   "variations": [
+    "If the tooth is root-filled → 3 mm.",
+    "If the wall is thinner → reduce and cover the cusp."
+   ],
+   "ref": "Partial Coverage, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "0.5 mm",
+    "3 mm",
+    "2 mm",
+    "1 mm"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That wall would fracture.",
+    "1": "That is for endodontically treated teeth.",
+    "3": "Too thin; that wall should be reduced."
+   }
+  },
+  {
+   "id": "I-002",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the minimum occlusal isthmus width for lithium disilicate or composite?",
+   "why": "Composite and lithium disilicate need an isthmus of at least 2 mm to resist fracture.",
+   "variations": [
+    "If asked cusp coverage → 1 to 1.5 mm for the same materials.",
+    "If the isthmus is narrower → widen it or change design."
+   ],
+   "ref": "Partial Coverage, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "2 mm",
+    "0.5 mm",
+    "4 mm",
+    "1 mm"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Far too thin for ceramic.",
+    "2": "Wider than needed; you lose sound tooth.",
+    "3": "Too narrow: it would fracture there."
+   }
+  },
+  {
+   "id": "I-003",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How thick must lithium disilicate be over a covered cusp?",
+   "why": "Stronger materials need less thickness: 1–1.5 mm for composite and lithium disilicate.",
+   "variations": [
+    "If leucite-reinforced or feldspathic → 2 to 2.5 mm.",
+    "If less space is available → choose the stronger material."
+   ],
+   "ref": "Partial Coverage, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "0.3–0.5 mm",
+    "2–2.5 mm",
+    "3–3.5 mm",
+    "1–1.5 mm"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is a labial enamel layer, not a cusp.",
+    "1": "That is for feldspathic and leucite-reinforced ceramic.",
+    "2": "Too much reduction."
+   }
+  },
+  {
+   "id": "I-004",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How should the interior walls of the preparation be?",
+   "why": "Walls diverging 6–10° let the restoration seat passively. Margins stay sharp and inside angles rounded.",
+   "variations": [
+    "If the occlusal margin is bevelled → thin edges fracture.",
+    "If undercuts remain → fill them in the build-up."
+   ],
+   "ref": "Partial Coverage, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Diverging 20–25°",
+    "Diverging 6–10°",
+    "Parallel at 0°",
+    "Converging 6–10°"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Too much taper loses form and tooth.",
+    "2": "The restoration must seat passively.",
+    "3": "Converging walls are undercuts."
+   }
+  },
+  {
+   "id": "I-005",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the surface treatment of lithium disilicate before bonding?",
+   "why": "Lithium disilicate gets 5% HF for 20 seconds, then silane for 1 minute.",
+   "variations": [
+    "If leucite → 5% HF for 1 minute.",
+    "If feldspathic → 10% HF for 1 minute."
+   ],
+   "ref": "Partial Coverage, slides 26–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Air abrasion, then MDP primer",
+    "5% HF for 20 s, then silane",
+    "10% HF for 1 min, then silane",
+    "5% HF for 1 min, then silane"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is zirconia, alumina and glass-infiltrated alumina.",
+    "2": "That is predominantly glass (feldspathic) ceramic.",
+    "3": "That is leucite."
+   }
+  },
+  {
+   "id": "I-006",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Why does zirconia not get HF acid and silane?",
+   "why": "HF works on glass. Zirconia is polycrystalline, so it needs air abrasion and an MDP agent.",
+   "variations": [
+    "If the ceramic is glass-infiltrated alumina → also air abrasion and MDP.",
+    "If it is e.max Press → HF and silane."
+   ],
+   "ref": "Partial Coverage, slides 26–28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "It is already etched at the factory",
+    "It bonds best to an untreated surface",
+    "It dissolves completely in the acid",
+    "It has no glass phase to etch"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It still needs treatment at the chair.",
+    "1": "It needs air abrasion and MDP.",
+    "2": "It resists the acid."
+   }
+  },
+  {
+   "id": "I-007",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "When is immediate dentin sealing (IDS) done?",
+   "why": "IDS seals freshly cut dentin as part of the build-up, before the impression.",
+   "variations": [
+    "If asked the benefit → less postoperative sensitivity.",
+    "If asked survival → 96.4% to 100%."
+   ],
+   "ref": "Partial Coverage, slides 12, 18 and 42",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Right after preparation",
+    "After the temporary is removed",
+    "One week after the impression",
+    "At the final cementation"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Dentin was already contaminated.",
+    "2": "It is done before the impression.",
+    "3": "Too late: dentin was open all that time."
+   }
+  },
+  {
+   "id": "I-008",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the purpose of cervical margin relocation (deep margin elevation)?",
+   "why": "Composite raises a deep cervical margin coronally so isolation, impression and bonding become easier.",
+   "variations": [
+    "If the biologic width is violated → not indicated.",
+    "If asked its other name → deep margin elevation."
+   ],
+   "ref": "Partial Coverage, slides 12, 18 and 43",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Lengthen the clinical crown",
+    "Widen the occlusal isthmus",
+    "Move a deep margin coronally",
+    "Remove all unsupported enamel"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is surgery; this uses composite.",
+    "1": "It works at the gingival margin, not occlusally.",
+    "3": "That is part of tooth analysis."
+   }
+  },
+  {
+   "id": "I-009",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which cement suits areas where curing light cannot reach?",
+   "why": "Chemical-cured cement sets without light, for metal, posts and thick or opaque ceramics.",
+   "variations": [
+    "If it is a veneer → light-cured.",
+    "If both modes are wanted → dual-cured."
+   ],
+   "ref": "Partial Coverage, slides 31–34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Bonding resin used alone",
+    "Light-cured veneer cement",
+    "Chemical-cured cement",
+    "Shade-stable light cement"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "A bond is not a luting cement.",
+    "1": "It needs light to set.",
+    "3": "Good colour, but it still needs light."
+   }
+  },
+  {
+   "id": "I-010",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How does self-etching cement compare with total-etch?",
+   "why": "Self-etching cements are easier and less technique sensitive, with good but weaker bond strength than total-etch.",
+   "variations": [
+    "If all steps are in one → self-adhesive.",
+    "If the strongest bond is needed → total-etch."
+   ],
+   "ref": "Partial Coverage, slides 31 and 35–37",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Easier, but a weaker bond",
+    "Harder, but a stronger bond",
+    "Same steps and same bond",
+    "Stronger bond on all ceramics"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is easier and less technique sensitive.",
+    "2": "Total-etch has more steps.",
+    "3": "Its bond is good, but weaker than total-etch."
+   }
+  },
+  {
+   "id": "I-011",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the maximum recommended interproximal overjet of the restoration?",
+   "why": "The overjet should be 2 mm or less, because a larger one raises fracture risk of the restored ridge.",
+   "variations": [
+    "If the box is wide → support it with the build-up.",
+    "If asked what fractures → the marginal ridge."
+   ],
+   "ref": "Partial Coverage, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "At least 2.5 mm",
+    "4 mm or less",
+    "3 to 5 mm",
+    "2 mm or less"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is an upper limit, not a minimum.",
+    "1": "Too long; unsupported ceramic breaks.",
+    "2": "Fracture risk rises."
+   }
+  },
+  {
+   "id": "I-012",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the main indication for an adhesive partial coverage restoration?",
+   "why": "Indications are a wide Class II needing cusp coverage or a large occlusal surface lost to wear or defects.",
+   "variations": [
+    "If the cavity is small → direct composite.",
+    "If the vertical dimension must rise → supports an indirect approach."
+   ],
+   "ref": "Partial Coverage, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Class V lesion on a sound premolar",
+    "Wide Class II needing cusp cover",
+    "Vertical root fracture of a molar",
+    "Small Class I pit and fissure caries"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Restore it directly.",
+    "2": "That tooth is usually lost.",
+    "3": "A direct composite is enough."
+   }
+  },
+  {
+   "id": "I-013",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A root-filled molar needs an onlay. After caries removal the buccal wall measures 2.5 mm. What should you do?",
+   "why": "Endodontically treated teeth need at least 3.0 mm, so 2.5 mm is too thin to keep.",
+   "variations": [
+    "If the tooth were vital → 2.5 mm is acceptable.",
+    "If the ceramic is e.max → cover with 1–1.5 mm."
+   ],
+   "ref": "Partial Coverage, slides 15–16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Keep it, as 2 mm is enough",
+    "Reduce it and cover the cusp",
+    "Fill the undercut and keep it",
+    "Bevel its occlusal margin only"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "2 mm is the limit for vital teeth.",
+    "2": "Filling does not raise wall resistance to the limit.",
+    "3": "A bevel leaves thin ceramic that can fracture."
+   }
+  },
+  {
+   "id": "I-014",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "You must bond a leucite-reinforced onlay. Which surface treatment is correct?",
+   "why": "Leucite-reinforced ceramic: 5% HF for 1 minute, rinse, dry, silane 1 minute.",
+   "variations": [
+    "If e.max Press → 20 seconds.",
+    "If zirconia → no HF."
+   ],
+   "ref": "Partial Coverage, slides 27–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "10% HF for 1 minute, then silane",
+    "5% HF for 20 seconds, then silane",
+    "50-µm alumina, then an MDP primer",
+    "5% HF for 1 minute, then silane"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is predominantly glass ceramic.",
+    "1": "That is lithium disilicate.",
+    "2": "That is zirconia."
+   }
+  },
+  {
+   "id": "I-015",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "An \"adhesive indirect restoration\" is defined as:",
+   "why": "The lecture defines it as a partial crown in composite or full ceramic that has to be seated passively.",
+   "variations": [
+    "If asked the wall taper → 6–10°.",
+    "If asked the materials → composite or ceramic."
+   ],
+   "ref": "Partial Coverage, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "A bonded partial crown that seats passively",
+    "A direct composite placed in several layers",
+    "A full crown cemented with zinc phosphate",
+    "A metal inlay kept by friction in the cavity"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is a direct technique.",
+    "2": "Complete coverage and not adhesive.",
+    "3": "Retention there is mechanical."
+   }
+  },
+  {
+   "id": "I-016",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A deep mesial margin lies subgingivally, and the biologic width is not violated. What helps before the impression?",
+   "why": "Deep margin elevation moves the margin coronally for isolation, scanning and bonding.",
+   "variations": [
+    "If the biologic width is violated → surgery or other options first.",
+    "If asked its place → composite build-up step."
+   ],
+   "ref": "Partial Coverage, slides 12, 18 and 43",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Take the impression without isolation",
+    "Bevel the occlusal enamel margin",
+    "Relocate the margin with composite",
+    "Extend the ceramic below the margin"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Moisture ruins accuracy and later bonding.",
+    "1": "It does not solve a cervical problem.",
+    "3": "Deeper margins are harder to bond and clean."
+   }
+  },
+  {
+   "id": "I-017",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What did the survival figures show for posterior partial onlays?",
+   "why": "Posterior onlays 98.53%, inlays 96.78%, complete posterior crowns 96.38%.",
+   "variations": [
+    "If asked IDS survival → 96.4–100%.",
+    "If tooth structure can be saved → partial coverage is justified."
+   ],
+   "ref": "Partial Coverage, slide 41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Not measured in the lecture",
+    "Far lower than inlays",
+    "Similar to complete crowns",
+    "Half that of complete crowns"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The lecture gives 98.53%.",
+    "1": "Onlays were slightly higher than inlays.",
+    "3": "The figures are close."
+   }
+  },
+  {
+   "id": "I-018",
+   "lec": "I",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which cement gives longer working time and good colour stability?",
+   "why": "Light-cured cement sets only when you cure it, so it suits veneers and metal-free aesthetic work.",
+   "variations": [
+    "If light cannot reach → chemical-cured.",
+    "If both are needed → dual-cured."
+   ],
+   "ref": "Partial Coverage, slides 32–34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [
+    "Light-cured",
+    "Dual-cured only",
+    "Self-cured MDP",
+    "Chemical-cured"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Its chemical part limits working time.",
+    "2": "It is a chemical-cure example.",
+    "3": "It sets by itself after mixing."
+   }
+  },
+  {
+   "id": "I-019",
+   "lec": "I",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "IPS e.max Press onlay.",
+   "why": "It is lithium disilicate.",
+   "variations": [
+    "If over-etched → weaker surface.",
+    "Silane → 1 minute."
+   ],
+   "ref": "Partial Coverage, slides 26–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "group": "I-G",
+   "theme": "Ceramic and surface treatment",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "10% HF 1 min + silane",
+    "5% HF 1 min + silane",
+    "5% HF 20 s + silane",
+    "Air abrasion + MDP agent"
+   ],
+   "optionKeys": [
+    "Predominantly glass.",
+    "Leucite-reinforced.",
+    "Lithium disilicate.",
+    "Glass-infiltrated alumina, alumina and zirconia."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "I-020",
+   "lec": "I",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Zirconia restoration such as Lava.",
+   "why": "Polycrystalline ceramic has no glass to etch.",
+   "variations": [
+    "Abrasive → 50-µm aluminum oxide.",
+    "Primer → contains MDP."
+   ],
+   "ref": "Partial Coverage, slides 26–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "group": "I-G",
+   "theme": "Ceramic and surface treatment",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "10% HF 1 min + silane",
+    "5% HF 1 min + silane",
+    "5% HF 20 s + silane",
+    "Air abrasion + MDP agent"
+   ],
+   "optionKeys": [
+    "Predominantly glass.",
+    "Leucite-reinforced.",
+    "Lithium disilicate.",
+    "Glass-infiltrated alumina, alumina and zirconia."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "I-021",
+   "lec": "I",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "IPS Empress Esthetic.",
+   "why": "It is leucite-reinforced glass ceramic.",
+   "variations": [
+    "Cusp thickness → 2 to 2.5 mm.",
+    "If lithium disilicate → 20 s."
+   ],
+   "ref": "Partial Coverage, slides 26–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "group": "I-G",
+   "theme": "Ceramic and surface treatment",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "10% HF 1 min + silane",
+    "5% HF 1 min + silane",
+    "5% HF 20 s + silane",
+    "Air abrasion + MDP agent"
+   ],
+   "optionKeys": [
+    "Predominantly glass.",
+    "Leucite-reinforced.",
+    "Lithium disilicate.",
+    "Glass-infiltrated alumina, alumina and zirconia."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "I-022",
+   "lec": "I",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Vita VM 7 layering ceramic.",
+   "why": "It is predominantly glass.",
+   "variations": [
+    "It needs → the strongest acid, 10%.",
+    "Then → silane 1 minute."
+   ],
+   "ref": "Partial Coverage, slides 26–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "group": "I-G",
+   "theme": "Ceramic and surface treatment",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "10% HF 1 min + silane",
+    "5% HF 1 min + silane",
+    "5% HF 20 s + silane",
+    "Air abrasion + MDP agent"
+   ],
+   "optionKeys": [
+    "Predominantly glass.",
+    "Leucite-reinforced.",
+    "Lithium disilicate.",
+    "Glass-infiltrated alumina, alumina and zirconia."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "I-023",
+   "lec": "I",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List five reasons for the composite build-up under an indirect partial restoration.",
+   "why": "The build-up seals dentin, corrects geometry and keeps the restoration thin enough for light to cure the cement.",
+   "variations": [
+    "If the margin is deep → relocate it coronally.",
+    "If undercuts remain → block them here."
+   ],
+   "ref": "Partial Coverage, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [],
+   "model": [
+    "Obey the principle of immediate dentin sealing",
+    "Fill the undercuts left after caries removal",
+    "Provide correct cavity geometry",
+    "Give an optimal restoration thickness for light-cured cement",
+    "Relocate a deep cervical margin coronally"
+   ]
+  },
+  {
+   "id": "I-024",
+   "lec": "I",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Outline the surface treatment of glass ceramics and of zirconia before cementation.",
+   "why": "Match the treatment to the glass content: etch and silanate glass ceramics, abrade and prime zirconia with MDP.",
+   "variations": [
+    "If asked the abrasive → 50-µm aluminum oxide.",
+    "If asked silane time → 1 minute."
+   ],
+   "ref": "Partial Coverage, slides 26–29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [],
+   "model": [
+    "Feldspathic: 10% HF 1 min, silane 1 min",
+    "Leucite: 5% HF 1 min, silane 1 min",
+    "Lithium disilicate: 5% HF 20 s, silane 1 min",
+    "Zirconia: air abrasion with 50 µm alumina, then MDP primer"
+   ]
+  },
+  {
+   "id": "I-025",
+   "lec": "I",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the clinical steps of an adhesive indirect restoration in order.",
+   "why": "The sequence protects the pulp first, then the geometry, then the bond.",
+   "variations": [
+    "If asked where IDS sits → in the build-up, before preparation is finished.",
+    "If asked the last step → radiograph and follow-up."
+   ],
+   "ref": "Partial Coverage, slides 8–40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [],
+   "model": [
+    "Pulpal diagnosis and shade",
+    "Silicone matrix of the original anatomy",
+    "Remove old restoration and caries",
+    "Analyse the remaining tooth structure",
+    "Composite build-up (IDS, margin relocation)",
+    "Preparation, then impression or scan",
+    "Temporization",
+    "Try-in: adaptation, contact, occlusion",
+    "Adhesive cementation with isolation",
+    "Finish, polish, X-ray and follow-up"
+   ]
+  },
+  {
+   "id": "I-026",
+   "lec": "I",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "State the preparation dimensions for an adhesive onlay.",
+   "why": "These numbers are the most testable part of the lecture.",
+   "variations": [
+    "If asked why no occlusal bevel → thin margins fracture.",
+    "If unsupported enamel remains → reduce it."
+   ],
+   "ref": "Partial Coverage, slides 14–17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [],
+   "model": [
+    "Walls kept: ≥ 2 mm vital, ≥ 3 mm endodontically treated",
+    "Occlusal isthmus ≥ 2 mm for composite and lithium disilicate",
+    "Cusp coverage 1–1.5 mm (composite, lithium disilicate) or 2–2.5 mm (feldspathic, leucite)",
+    "Interproximal overjet ≤ 2 mm",
+    "Interior walls diverging 6–10°, sharp margins, rounded inside angles"
+   ]
+  },
+  {
+   "id": "I-027",
+   "lec": "I",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Classify resin cements by polymerization and by adhesive type, with one use or feature each.",
+   "why": "Two separate classifications: how it sets, and how it bonds.",
+   "variations": [
+    "If an example is asked → RelyX Unicem is self-adhesive.",
+    "Panavia → chemical-cured."
+   ],
+   "ref": "Partial Coverage, slides 31–37",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Partial Coverage Indirect",
+   "options": [],
+   "model": [
+    "Light-cured: long working time, colour stable; veneers and metal-free",
+    "Chemical-cured: sets without light; metal, posts",
+    "Dual-cured: chemical and light",
+    "Total-etch: strongest bond",
+    "Self-etching: primer then cement; easier, weaker than total-etch",
+    "Self-adhesive: all in one"
+   ]
+  },
+  {
+   "id": "N-001",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What defines a non-carious lesion?",
+   "why": "Non-carious lesions lose dental tissue without bacterial biofilm: erosion, abrasion, abfraction and attrition.",
+   "variations": [
+    "If biofilm is involved → caries.",
+    "If the loss is tooth to tooth → attrition."
+   ],
+   "ref": "Non-carious Lesions, slide 3",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Tissue discolouration with no wear",
+    "Tooth loss due to periodontal disease",
+    "Tissue loss without bacterial biofilm",
+    "Tissue loss from acid-producing bacteria"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "There must be loss of dental tissue.",
+    "1": "That is attachment loss, not hard-tissue loss.",
+    "3": "That is caries."
+   }
+  },
+  {
+   "id": "N-002",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which feature points to abfraction rather than abrasion?",
+   "why": "Abfraction is wedge-shaped with sharp margins; abrasion is shallow and rounded.",
+   "variations": [
+    "If several teeth are affected above the gum → abrasion.",
+    "If occlusal interference is present → abfraction."
+   ],
+   "ref": "Non-carious Lesions, slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Wedge shape, sharp margins",
+    "Several teeth on the buccal side",
+    "Shallow shape, round margins",
+    "Margin of the lesion above the gum"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Abrasion usually affects multiple teeth.",
+    "2": "That is abrasion.",
+    "3": "Abfraction can go partly or fully under the gum."
+   }
+  },
+  {
+   "id": "N-003",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which lesion always shows occlusal interference in the lecture table?",
+   "why": "The table marks occlusal interference as always present in abfraction and absent in abrasion.",
+   "variations": [
+    "If you suspect it → check centric and eccentric contacts.",
+    "If confirmed → adjust the occlusion."
+   ],
+   "ref": "Non-carious Lesions, slides 17–19 and 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Abrasion",
+    "Acid erosion",
+    "Fluorosis",
+    "Abfraction"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "The table says no interference.",
+    "1": "It is caused by acid.",
+    "2": "It is a developmental defect, not a wear lesion."
+   }
+  },
+  {
+   "id": "N-004",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How long should a patient with erosion wait before brushing after acid?",
+   "why": "Acid softens the surface. Waiting 30–60 minutes lets it recover before brushing.",
+   "variations": [
+    "If the drink is acidic → use a straw.",
+    "If saliva is needed → sugar-free gum."
+   ],
+   "ref": "Non-carious Lesions, slides 7–10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Brush at once",
+    "30–60 min",
+    "5–10 min",
+    "2–3 hours"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Brushing softened enamel removes it.",
+    "2": "The enamel is still softened.",
+    "3": "Longer than the lecture advises."
+   }
+  },
+  {
+   "id": "N-005",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What relative dentin abrasivity (RDA) is advised for toothpaste in these patients?",
+   "why": "Relative dentin abrasivity should be below 70, with an extra-soft brush.",
+   "variations": [
+    "If the paste is highly abrasive → wear continues.",
+    "If sensitivity persists → a desensitizing agent."
+   ],
+   "ref": "Non-carious Lesions, slides 10, 14 and 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Above 100",
+    "Below 70",
+    "Below 150",
+    "Above 200"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "High abrasivity makes the wear worse.",
+    "2": "Too abrasive for these patients.",
+    "3": "This is sandpaper."
+   }
+  },
+  {
+   "id": "N-006",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How does Gluma reduce sensitivity?",
+   "why": "Gluma contains HEMA and glutaraldehyde: it coagulates protein and infiltrates resin into tubules.",
+   "variations": [
+    "If the active is arginine → plug formation.",
+    "If it is CPP-ACP → remineralize and occlude."
+   ],
+   "ref": "Non-carious Lesions, slide 32",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Forming hydroxycarbonate apatite",
+    "Forming a calcium arginine plug",
+    "Reducing the nerve excitability",
+    "Protein coagulation in tubules"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is bioactive glass.",
+    "1": "That is arginine with calcium carbonate.",
+    "2": "That is potassium salts."
+   }
+  },
+  {
+   "id": "N-007",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which is an indication to RESTORE a non-carious cervical lesion?",
+   "why": "Restoration is for aesthetic concern, unresolved sensitivity, or progression that threatens the pulp or tooth integrity.",
+   "variations": [
+    "If none apply → control the cause and monitor.",
+    "If sensitivity responds to a desensitizer → no filling needed."
+   ],
+   "ref": "Non-carious Lesions, slides 28 and 43",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Progressing, with pulp exposure risk",
+    "Shallow lesion with no patient concern",
+    "Any lesion the moment it is discovered",
+    "Mild sensitivity before desensitizers"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Monitor it and control the cause.",
+    "2": "Cause control comes first.",
+    "3": "Try the desensitizing agent first."
+   }
+  },
+  {
+   "id": "N-008",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "In the management flowchart, healthy perio and axial depth below 2 mm leads to:",
+   "why": "In the flowchart, healthy periodontium with axial depth below 2 mm goes to a graft only.",
+   "variations": [
+    "If depth exceeds 2 mm → graft, or restoration plus graft.",
+    "If the periodontium is unhealthy → treat it first."
+   ],
+   "ref": "Non-carious Lesions, slide 44",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Composite only",
+    "Full crown coverage",
+    "Graft only",
+    "Restoration + graft"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The chart does not choose composite alone here.",
+    "1": "Not part of this flowchart.",
+    "3": "That is for a depth above 2 mm."
+   }
+  },
+  {
+   "id": "N-009",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "A patient says his teeth are getting shorter and has morning headaches. What is the likely lesion?",
+   "why": "Shorter teeth, muscle signs and headache point to tooth-to-tooth wear.",
+   "variations": [
+    "If wear matches the age → physiologic.",
+    "If pathologic → mouthguard and check VD."
+   ],
+   "ref": "Non-carious Lesions, slides 20–24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Abrasion",
+    "Erosion",
+    "Attrition",
+    "Abfraction"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is a cervical groove from brushing.",
+    "1": "Acid dissolves surfaces; muscles are not the clue.",
+    "3": "That is a wedge at the neck."
+   }
+  },
+  {
+   "id": "N-010",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Why must the cause be controlled before restoring a cervical lesion?",
+   "why": "The restoration faces the same forces that made the lesion, so the cause must be controlled first.",
+   "variations": [
+    "If brushing is the cause → extra-soft brush and low RDA.",
+    "If occlusion is the cause → adjust it."
+   ],
+   "ref": "Non-carious Lesions, slide 43",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "The same factors will hit the filling",
+    "The bond only works on smooth enamel",
+    "The gingiva will cover the restoration",
+    "The lesion will refill with new dentine"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is not why.",
+    "2": "That is not a treatment aim here.",
+    "3": "Lost tissue does not grow back."
+   }
+  },
+  {
+   "id": "N-011",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A patient drinks cola daily and reports sensitivity and teeth that \"feel different\" to the tongue. What is the most likely lesion?",
+   "why": "Frequent acid (cola pH 2.7) dissolves the surface without bacteria: erosion.",
+   "variations": [
+    "If asked the first test → diet analysis.",
+    "If asked advice → straw, wait 30–60 min before brushing."
+   ],
+   "ref": "Non-carious Lesions, slides 5–10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Attrition",
+    "Root caries",
+    "Abfraction",
+    "Erosion"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That gives short, flat teeth from grinding.",
+    "1": "There is no biofilm lesion described.",
+    "2": "That is a sharp cervical wedge with interference."
+   }
+  },
+  {
+   "id": "N-012",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which food or drink in the lecture has the lowest pH?",
+   "why": "Lemons have pH 1.8–2.4, the lowest in the table.",
+   "variations": [
+    "Cola → 2.7.",
+    "Tomatoes → 3.7–4.7."
+   ],
+   "ref": "Non-carious Lesions, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Coffee",
+    "Lemons",
+    "Black tea",
+    "Beer"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "pH 2.4–3.3.",
+    "2": "pH 4.2.",
+    "3": "pH 4.0–5.0."
+   }
+  },
+  {
+   "id": "N-013",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "Several teeth show shallow, rounded buccal lesions above the gingival margin, with no occlusal interference. What is the best advice?",
+   "why": "This is abrasion. Change the brush and paste first; restore only when indicated.",
+   "variations": [
+    "If one sharp wedge with interference → adjust occlusion.",
+    "If still sensitive → Gluma."
+   ],
+   "ref": "Non-carious Lesions, slides 13–14 and 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Immediate crowns on all the teeth",
+    "Extra-soft brush, RDA below 70",
+    "Occlusal adjustment and mouthguard",
+    "Surgical retraction, then composite"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Overtreatment.",
+    "2": "No occlusal interference exists here.",
+    "3": "The cause has not been controlled."
+   }
+  },
+  {
+   "id": "N-014",
+   "lec": "N",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What does CPP-ACP (GC Tooth Mousse) do?",
+   "why": "CPP-ACP remineralizes and occludes dentinal tubules.",
+   "variations": [
+    "Bioactive glass → hydroxycarbonate apatite.",
+    "Fluoride varnish → tubule occlusion."
+   ],
+   "ref": "Non-carious Lesions, slide 32",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [
+    "Forms a plug of arginine and calcium",
+    "Coagulates protein with glutaraldehyde",
+    "Reduces the excitability of the nerve",
+    "Remineralizes and occludes tubules"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is arginine–calcium carbonate.",
+    "1": "That is Gluma.",
+    "2": "That is potassium salts."
+   }
+  },
+  {
+   "id": "N-015",
+   "lec": "N",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "A sharp wedge partly under the gum on one premolar with eccentric interference.",
+   "why": "Wedge, sharp margins, single tooth and interference.",
+   "variations": [
+    "Check → centric and eccentric.",
+    "Treat → adjust occlusion first."
+   ],
+   "ref": "Non-carious Lesions, slides 3–25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "group": "N-G",
+   "theme": "Name the lesion",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Erosion",
+    "Abrasion",
+    "Abfraction",
+    "Attrition"
+   ],
+   "optionKeys": [
+    "Acid dissolution.",
+    "Mechanical wear, for example brushing.",
+    "Cervical loss with occlusal stress.",
+    "Tooth-to-tooth wear."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-016",
+   "lec": "N",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Teeth becoming shorter with muscle tenderness.",
+   "why": "Shortening with muscle signs is attrition.",
+   "variations": [
+    "Protect with → mouthguard.",
+    "If normal for age → physiologic."
+   ],
+   "ref": "Non-carious Lesions, slides 3–25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "group": "N-G",
+   "theme": "Name the lesion",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Erosion",
+    "Abrasion",
+    "Abfraction",
+    "Attrition"
+   ],
+   "optionKeys": [
+    "Acid dissolution.",
+    "Mechanical wear, for example brushing.",
+    "Cervical loss with occlusal stress.",
+    "Tooth-to-tooth wear."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-017",
+   "lec": "N",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Shallow rounded buccal lesions on many teeth.",
+   "why": "Multiple, shallow and rounded is abrasion.",
+   "variations": [
+    "Advice → extra-soft brush.",
+    "Paste → RDA below 70."
+   ],
+   "ref": "Non-carious Lesions, slides 3–25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "group": "N-G",
+   "theme": "Name the lesion",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Erosion",
+    "Abrasion",
+    "Abfraction",
+    "Attrition"
+   ],
+   "optionKeys": [
+    "Acid dissolution.",
+    "Mechanical wear, for example brushing.",
+    "Cervical loss with occlusal stress.",
+    "Tooth-to-tooth wear."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-018",
+   "lec": "N",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Smooth loss in a patient who takes acidic drinks all day.",
+   "why": "Acid without bacteria is erosion.",
+   "variations": [
+    "First step → diet analysis.",
+    "Varnish → 5% fluoride."
+   ],
+   "ref": "Non-carious Lesions, slides 3–25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "group": "N-G",
+   "theme": "Name the lesion",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Erosion",
+    "Abrasion",
+    "Abfraction",
+    "Attrition"
+   ],
+   "optionKeys": [
+    "Acid dissolution.",
+    "Mechanical wear, for example brushing.",
+    "Cervical loss with occlusal stress.",
+    "Tooth-to-tooth wear."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-019",
+   "lec": "N",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Compare abrasion and abfraction: location, shape, number of teeth and occlusion.",
+   "why": "Location, shape, number of teeth and occlusion separate the two lesions.",
+   "variations": [
+    "If both patterns appear → NCCLs can be mixed.",
+    "If one tooth is affected under the gum → abfraction."
+   ],
+   "ref": "Non-carious Lesions, slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [],
+   "model": [
+    "Abrasion: buccal, above the gingival margin",
+    "Abrasion: shallow, rounded; multiple teeth; no interference",
+    "Abfraction: buccal, rarely lingual; partly or fully under the gum",
+    "Abfraction: wedge-shaped, sharp; can be one tooth; interference always"
+   ]
+  },
+  {
+   "id": "N-020",
+   "lec": "N",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List the indications for restoring a non-carious cervical lesion.",
+   "why": "Outside these four, control the cause and monitor.",
+   "variations": [
+    "If the cause is not controlled → the restoration faces the same factors.",
+    "If depth is below 2 mm with healthy periodontium → graft only in the flowchart."
+   ],
+   "ref": "Non-carious Lesions, slides 28, 43 and 44",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [],
+   "model": [
+    "The patient is concerned with aesthetics",
+    "Substantial sensitivity not resolved by a desensitizing agent",
+    "The lesion is progressing with a risk of pulp exposure",
+    "The lesion is progressing with a risk to tooth integrity"
+   ]
+  },
+  {
+   "id": "N-021",
+   "lec": "N",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "What instructions do you give a patient with dental erosion?",
+   "why": "The aim is less acid contact and less brushing on softened enamel.",
+   "variations": [
+    "If the lesion is abrasion → same brush and paste advice.",
+    "If attrition → mouthguard."
+   ],
+   "ref": "Non-carious Lesions, slides 7–10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "options": [],
+   "model": [
+    "Wait 30–60 minutes before brushing after acid",
+    "Use an extra-soft brush",
+    "Toothpaste with RDA below 70",
+    "5% fluoride varnish",
+    "Sugar-free chewing gum",
+    "Use a straw with soda; diet analysis"
+   ]
+  }
+ ],
+ "unresolved": 0,
+ "mock": [
+  [
+   "W",
+   6,
+   1
+  ],
+  [
+   "R",
+   6,
+   2
+  ],
+  [
+   "C",
+   6,
+   2
+  ],
+  [
+   "P",
+   6,
+   1
+  ],
+  [
+   "G",
+   6,
+   1
+  ],
+  [
+   "I",
+   6,
+   1
+  ],
+  [
+   "N",
+   4,
+   0
+  ]
+ ],
+ "soon": [
+  [
+   "Contemporary Esthetics",
+   "2 marks · Exam: 4 MCQ"
+  ],
+  [
+   "Mutilated Tooth and Pins",
+   "2 marks · Exam: 4 MCQ"
+  ]
+ ]
+}
