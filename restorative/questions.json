@@ -35,6 +35,11 @@
    "title": "Non-Carious Lesions",
    "lecturer": "2 marks · Exam: 4 MCQ",
    "art": "notch"
+  },
+  "M": {
+   "title": "Mutilated Tooth and Pins",
+   "lecturer": "2 marks · Exam: 4 MCQ",
+   "art": "pinned"
   }
  },
  "questions": [
@@ -5694,6 +5699,818 @@
     "Sugar-free chewing gum",
     "Use a straw with soda; diet analysis"
    ]
+  },
+  {
+   "id": "M-001",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "By definition, a mutilated tooth has:",
+   "why": "The lecture defines a mutilated tooth as grossly weakened and badly broken down, with less remaining tooth structure than was lost.",
+   "variations": [
+    "If asked the causes → long-standing caries, traumatic fracture, recurrent caries.",
+    "If the cause is an old restoration → recurrent caries."
+   ],
+   "ref": "Mutilated Teeth, slides 5–6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "More tooth structure than was lost",
+    "A pulp that has become necrotic",
+    "Less tooth remaining than lost",
+    "At least one crack in the enamel"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is the reverse.",
+    "1": "Pulp may be affected, but it is not the definition.",
+    "3": "Cracks are a characteristic, not the definition."
+   }
+  },
+  {
+   "id": "M-002",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How much is a FUNCTIONAL cusp reduced when capping with amalgam?",
+   "why": "Functional cusps carry the load, so amalgam needs at least 2 mm over them. Non-functional cusps are reduced by 1.5 mm.",
+   "variations": [
+    "If the cusp is non-functional → 1.5 mm.",
+    "If asked when to cap → extension two thirds from the primary groove toward the cusp tip."
+   ],
+   "ref": "Mutilated Teeth, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "2 mm minimum",
+    "1.5 mm only",
+    "0.75 mm only",
+    "1 mm minimum"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is the non-functional cusp.",
+    "2": "That is the counter bevel for composite.",
+    "3": "Too thin; amalgam would fracture."
+   }
+  },
+  {
+   "id": "M-003",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Compared with pins, slots in an amalgam preparation:",
+   "why": "Slots are stronger than pin-retained amalgam with less perforation risk, but they remove more tooth structure.",
+   "variations": [
+    "If asked slot dimensions → at least 0.5 mm deep and 1 mm long.",
+    "If asked its position → gingival floor, 0.5 mm pulpal to the DEJ."
+   ],
+   "ref": "Mutilated Teeth, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Remove less tooth structure",
+    "Provide a much weaker result",
+    "Need a cement to be retained",
+    "Have less perforation risk"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Slots remove more tooth than pins.",
+    "1": "They are stronger than pin-retained amalgam.",
+    "2": "That is a cemented pin."
+   }
+  },
+  {
+   "id": "M-004",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the depth of the dentin chambers in the amalgapin technique?",
+   "why": "Amalgapin chambers are 2 mm deep, cut parallel to the external tooth surface, with a bevelled junction.",
+   "variations": [
+    "If compared with slots → more perforation potential.",
+    "If asked retention → less than slots and pins."
+   ],
+   "ref": "Mutilated Teeth, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "6 mm",
+    "2 mm",
+    "4 mm",
+    "0.5 mm"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Far too deep; it would perforate.",
+    "2": "Too deep; higher perforation risk.",
+    "3": "That is the slot depth."
+   }
+  },
+  {
+   "id": "M-005",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which pin type has the STRONGEST retention?",
+   "why": "Self-threading pins have the strongest retention, but they create internal stresses.",
+   "variations": [
+    "If asked the weakest → cemented.",
+    "If asked which gives no placement stress → cemented."
+   ],
+   "ref": "Mutilated Teeth, slides 41–45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Friction-locked",
+    "Self-threading",
+    "Serrated cemented",
+    "Cemented steel"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "More than cemented, but less than threaded.",
+    "2": "Serrations help, but cemented is still the weakest.",
+    "3": "It has the weakest retention."
+   }
+  },
+  {
+   "id": "M-006",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which pin is preferred in an endodontically treated tooth?",
+   "why": "Friction-locked and threaded pins rely on dentin resilience, which non-vital dentin lacks. Cemented pins add no stress.",
+   "variations": [
+    "If the tooth is vital with good access → friction-locked is possible.",
+    "If dentin is sclerotic or dehydrated → cemented."
+   ],
+   "ref": "Mutilated Teeth, slides 42–45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Self-threading pin",
+    "Any threaded pin",
+    "Friction-locked pin",
+    "Cemented pin"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It relies on dentin viscoelasticity; not used in non-vital teeth.",
+    "1": "Threaded pins are not for non-vital teeth.",
+    "2": "Contraindicated in non-vital teeth."
+   }
+  },
+  {
+   "id": "M-007",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the general rule for the number of pins?",
+   "why": "The highlighted rule in the lecture is one pin per missing axial angle.",
+   "variations": [
+    "If several pins are needed → place them at different levels.",
+    "If asked what decides the number → dentin available, retention desired, missing structure, pin size."
+   ],
+   "ref": "Mutilated Teeth, slides 47–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "One per missing axial angle",
+    "One per tooth, never any more",
+    "Two per missing marginal ridge",
+    "One per missing millimetre"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "More than one is allowed when needed.",
+    "2": "The rule uses axial angles.",
+    "3": "It is not measured in millimetres."
+   }
+  },
+  {
+   "id": "M-008",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the minimum interpin distance for self-threading pins?",
+   "why": "Distance rises with stress: 2 mm for cemented, 4 mm for friction-lock and 5 mm for threaded pins.",
+   "variations": [
+    "If cemented → 2 mm.",
+    "If friction-lock → 4 mm."
+   ],
+   "ref": "Mutilated Teeth, slide 48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "2 mm",
+    "1 mm",
+    "5 mm",
+    "4 mm"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is for cemented pins.",
+    "1": "Too close for any pin.",
+    "3": "That is for friction-lock pins."
+   }
+  },
+  {
+   "id": "M-009",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which Thread Mate pin is the pin of choice in grossly decayed posterior teeth?",
+   "why": "Minikin gives less crazing, better retention and less risk to the pulp and periodontium.",
+   "variations": [
+    "If the minikin hole is over-prepared → minim.",
+    "If asked the largest → regular, rarely used."
+   ],
+   "ref": "Mutilated Teeth, slide 44",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Minim",
+    "Minuta",
+    "Minikin",
+    "Regular"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Used when the minikin hole is over-prepared.",
+    "1": "Too small to retain; rarely used.",
+    "3": "Largest: great stress and crazing."
+   }
+  },
+  {
+   "id": "M-010",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "What is the minimum pulp chamber depth for an endocrown?",
+   "why": "At least 3 mm of chamber depth is needed for retention. Beyond 5 mm there is no significant gain and seating is harder.",
+   "variations": [
+    "If asked occlusal reduction → 2.0 mm uniform.",
+    "If asked the margin → 90° butt joint."
+   ],
+   "ref": "Mutilated Teeth, slides 32–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "3 mm",
+    "1 mm",
+    "8 mm",
+    "5 mm"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Far too shallow to retain.",
+    "2": "Too deep; it only complicates seating.",
+    "3": "Beyond 5 mm adds no real retention."
+   }
+  },
+  {
+   "id": "M-011",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which case is a CONTRAINDICATION for an endocrown?",
+   "why": "Small premolars and anterior teeth offer too little bonding surface, and severe bruxism raises debonding risk.",
+   "variations": [
+    "If the canals are calcified or curved → an indication.",
+    "If the chamber is under 3 mm → contraindicated."
+   ],
+   "ref": "Mutilated Teeth, slide 33",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "A molar lacking enough ferrule",
+    "A molar with calcified canals",
+    "Limited interocclusal space",
+    "A small premolar with a bruxer"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is an indication.",
+    "1": "That is an indication: a post would be risky there.",
+    "2": "That is an indication."
+   }
+  },
+  {
+   "id": "M-012",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "How much apical gutta-percha is kept when preparing a post space?",
+   "why": "Leaving 4–5 mm of gutta-percha protects the apical seal while the post retains the core.",
+   "variations": [
+    "If asked when to use a post → under 50% of the crown remains, or two walls or fewer.",
+    "If the canal is over-enlarged → root fracture risk."
+   ],
+   "ref": "Mutilated Teeth, slide 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "None at all",
+    "4–5 mm",
+    "7–9 mm",
+    "1–2 mm"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The endodontic seal would be destroyed.",
+    "2": "More than needed; the post becomes short.",
+    "3": "Too little; the seal is lost."
+   }
+  },
+  {
+   "id": "M-013",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A vital lower molar has lost its distolingual and distobuccal axial angles. How many pins does the rule suggest?",
+   "why": "One pin per missing axial angle gives two pins, placed at different levels.",
+   "variations": [
+    "If threaded → keep 5 mm between them.",
+    "If cemented → 2 mm is enough."
+   ],
+   "ref": "Mutilated Teeth, slides 47–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Two, at exactly the same level",
+    "Two, at different levels",
+    "Four, one for each cusp",
+    "One, in the deepest area"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They should be placed at different levels.",
+    "2": "Too many: more stress and crazing.",
+    "3": "The rule is one per missing axial angle."
+   }
+  },
+  {
+   "id": "M-014",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "During drilling the bur breaks inside a pinhole. It does not interfere with occlusion or condensation. What is best?",
+   "why": "Removing broken drills or pins is difficult, so leave it if harmless and choose another site about 1.5 mm away.",
+   "variations": [
+    "If asked the cause → stopping the drill in the hole or lateral stress.",
+    "If a pin breaks → over-turning or bending."
+   ],
+   "ref": "Mutilated Teeth, slide 53",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Cement a larger pin over the broken piece",
+    "Remove it by drilling around the fragment",
+    "Restart the root canal treatment at once",
+    "Leave it and drill about 1.5 mm away"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "The hole is blocked by the fragment.",
+    "1": "Removal is difficult and destroys dentin.",
+    "2": "There is no pulpal involvement."
+   }
+  },
+  {
+   "id": "M-015",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "case",
+   "stem": "A threaded pin spins loosely in its pinhole. Which action is acceptable?",
+   "why": "The lecture gives four options: a fresh hole and pin, a larger hole and pin, cementing the pin, or another hole 1.5 mm away.",
+   "variations": [
+    "If the minikin hole is over-prepared → minim pin.",
+    "If dentin chips → stripped-out hole."
+   ],
+   "ref": "Mutilated Teeth, slide 54",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Cement the existing pin in place",
+    "Leave it loose under the amalgam",
+    "Bend the pin to wedge it inside",
+    "Push it deeper toward the pulp"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "A loose pin gives no retention.",
+    "2": "Bending may fracture the pin and dentin.",
+    "3": "This risks pulp penetration."
+   }
+  },
+  {
+   "id": "M-016",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "For a mutilated tooth in a HIGH caries risk patient, which approach does the lecture suggest?",
+   "why": "High caries risk favours amalgam or full coverage; low risk favours adhesive restorations.",
+   "variations": [
+    "If low risk and stress-bearing → composite.",
+    "If low risk and low stress → glass ionomer."
+   ],
+   "ref": "Mutilated Teeth, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Ceramic inlay with enamel margins",
+    "Porcelain laminate veneer alone",
+    "Amalgam or full coverage",
+    "Adhesive composite restoration"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Ceramic inlays are contraindicated with multiple active caries.",
+    "1": "For multiple fractures of anterior teeth.",
+    "3": "Favoured in low caries risk."
+   }
+  },
+  {
+   "id": "M-017",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which is an indication for a full coverage restoration?",
+   "why": "Full coverage suits badly broken teeth, short occluso-gingival height, splinting for periodontal disease, and rotated, tilted or malposed teeth.",
+   "variations": [
+    "If the tooth needs splinting → also full coverage.",
+    "If a cusp only is weak → onlay."
+   ],
+   "ref": "Mutilated Teeth, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Tooth with an intact marginal ridge",
+    "Any vital tooth with a high smile line",
+    "Mutilated tooth with short crown height",
+    "Small Class I lesion surrounded by enamel"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The tooth is still strong.",
+    "1": "Not a listed indication.",
+    "3": "A direct restoration is enough."
+   }
+  },
+  {
+   "id": "M-018",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Why is the mesiofacial wall of a maxillary premolar not given a skirt?",
+   "why": "Skirts extend beyond the line angle and would show, so use secondary flares only in this area.",
+   "variations": [
+    "If asked skirt tissue → mainly enamel, minimal dentin.",
+    "If asked its benefit → braces the tooth and raises fracture resistance."
+   ],
+   "ref": "Mutilated Teeth, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "For esthetics",
+    "For caries control",
+    "For pulp safety",
+    "For tighter contact"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Caries is not the reason.",
+    "2": "Skirts stay mainly in enamel.",
+    "3": "The contact is not the reason."
+   }
+  },
+  {
+   "id": "M-019",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which mandibular molar site should be AVOIDED for a pin?",
+   "why": "The table lists the mesiobuccal corner of the gingival floor as the area to avoid in first and second mandibular molars.",
+   "variations": [
+    "If maxillary molars → place near the distolingual part.",
+    "If a third molar → decide after a radiograph."
+   ],
+   "ref": "Mutilated Teeth, slides 49–50",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "Distobuccal portion",
+    "Distolingual portion",
+    "Mesiolingual portion",
+    "Mesiobuccal corner"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "A recommended site.",
+    "1": "A recommended site.",
+    "2": "A recommended site."
+   }
+  },
+  {
+   "id": "M-020",
+   "lec": "M",
+   "fmt": "MCQ",
+   "kind": "recall",
+   "stem": "Which statement about ceramic inlays and onlays is correct?",
+   "why": "Ceramic is esthetic and biocompatible but brittle, costly, technique sensitive and abrasive to the opposing enamel.",
+   "variations": [
+    "If oral hygiene is poor → contraindicated.",
+    "If asked reduction → 1.5–2.0 mm occlusal and 1.2–1.5 mm axial."
+   ],
+   "ref": "Mutilated Teeth, slides 23–24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [
+    "They are finished in one appointment",
+    "They are abrasive to opposing enamel",
+    "They are the first choice in bruxers",
+    "They need marked undercuts to be kept"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They take two appointments.",
+    "2": "They are contraindicated: ceramic is brittle.",
+    "3": "Undercuts are a contraindication."
+   }
+  },
+  {
+   "id": "M-021",
+   "lec": "M",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Preferred when dentin is sclerotic, dehydrated or the tooth is root-filled.",
+   "why": "It creates no placement stress.",
+   "variations": [
+    "Hole depth → 3–4 mm.",
+    "Weak point → lowest retention."
+   ],
+   "ref": "Mutilated Teeth, slides 15 and 41–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "group": "M-G",
+   "theme": "Choose the pin type",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cemented pin",
+    "Friction-locked pin",
+    "Self-threading pin",
+    "Amalgapin"
+   ],
+   "optionKeys": [
+    "Weakest retention, no stress, hole 3–4 mm.",
+    "Tapped into a hole 0.001 inch smaller, 2–3 mm deep.",
+    "Strongest retention, high stress.",
+    "A 2 mm dentin chamber filled with amalgam."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "M-022",
+   "lec": "M",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Its diameter is 0.001 inch larger than the twist drill and it needs no cement.",
+   "why": "It is held by the resilience of dentin.",
+   "variations": [
+    "Hole depth → 2–3 mm.",
+    "In non-vital teeth → contraindicated."
+   ],
+   "ref": "Mutilated Teeth, slides 15 and 41–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "group": "M-G",
+   "theme": "Choose the pin type",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cemented pin",
+    "Friction-locked pin",
+    "Self-threading pin",
+    "Amalgapin"
+   ],
+   "optionKeys": [
+    "Weakest retention, no stress, hole 3–4 mm.",
+    "Tapped into a hole 0.001 inch smaller, 2–3 mm deep.",
+    "Strongest retention, high stress.",
+    "A 2 mm dentin chamber filled with amalgam."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "M-023",
+   "lec": "M",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Belongs to the Thread Mate system and needs 5 mm between pins.",
+   "why": "Self-threading pins stress dentin the most.",
+   "variations": [
+    "Pin of choice → minikin.",
+    "Minimum location → 1.5 mm from the DEJ."
+   ],
+   "ref": "Mutilated Teeth, slides 15 and 41–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "group": "M-G",
+   "theme": "Choose the pin type",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cemented pin",
+    "Friction-locked pin",
+    "Self-threading pin",
+    "Amalgapin"
+   ],
+   "optionKeys": [
+    "Weakest retention, no stress, hole 3–4 mm.",
+    "Tapped into a hole 0.001 inch smaller, 2–3 mm deep.",
+    "Strongest retention, high stress.",
+    "A 2 mm dentin chamber filled with amalgam."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "M-024",
+   "lec": "M",
+   "fmt": "EMQ",
+   "kind": "vignette",
+   "stem": "Uses a chamber cut parallel to the external surface with no metal pin.",
+   "why": "The amalgam itself fills the chamber.",
+   "variations": [
+    "Compared with slots → more perforation potential.",
+    "Retention → less than slots and pins."
+   ],
+   "ref": "Mutilated Teeth, slides 15 and 41–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "group": "M-G",
+   "theme": "Choose the pin type",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cemented pin",
+    "Friction-locked pin",
+    "Self-threading pin",
+    "Amalgapin"
+   ],
+   "optionKeys": [
+    "Weakest retention, no stress, hole 3–4 mm.",
+    "Tapped into a hole 0.001 inch smaller, 2–3 mm deep.",
+    "Strongest retention, high stress.",
+    "A 2 mm dentin chamber filled with amalgam."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "M-025",
+   "lec": "M",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "A drill enters the pinhole and bleeding appears. How do you tell pulp exposure from perforation, and how do you manage pulp penetration?",
+   "why": "Bleeding after drilling means pulp penetration or periodontal perforation. The amount of bleeding and a radiograph separate them.",
+   "variations": [
+    "If the drill breaks instead → leave it if harmless and choose a site about 1.5 mm away.",
+    "If the hole is too large → larger pin, cement the pin, or a new hole 1.5 mm away."
+   ],
+   "ref": "Mutilated Teeth, slide 55",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [],
+   "model": [
+    "Periodontal perforation bleeds more profusely; confirm with a radiograph",
+    "Asymptomatic tooth with very little fresh red bleeding: direct pulp capping and another pinhole",
+    "Tooth with extensive restoration or caries: root canal treatment"
+   ]
+  },
+  {
+   "id": "M-026",
+   "lec": "M",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "Compare cemented, friction-locked and self-threading pins.",
+   "why": "As retention rises, stress and the distance between pins rise with it.",
+   "variations": [
+    "If the tooth is non-vital → cemented only.",
+    "If asked one size of choice → minikin."
+   ],
+   "ref": "Mutilated Teeth, slides 41–48",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [],
+   "model": [
+    "Cemented: weakest retention, no stress, hole 3–4 mm, 2 mm apart; non-vital or sclerotic dentin",
+    "Friction-locked: medium retention, hole 2–3 mm, 4 mm apart; vital teeth with good access",
+    "Self-threading: strongest retention, high stress, 5 mm apart; vital teeth only"
+   ]
+  },
+  {
+   "id": "M-027",
+   "lec": "M",
+   "fmt": "SAQ",
+   "kind": "recall",
+   "stem": "List five complications of pin placement.",
+   "why": "Any five earn the marks.",
+   "variations": [
+    "If the pinhole bleeds → pulp or periodontal perforation.",
+    "If a fragment breaks → leave it and move about 1.5 mm."
+   ],
+   "ref": "Mutilated Teeth, slide 51",
+   "source": "New",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Mutilated Tooth and Pins",
+   "options": [],
+   "model": [
+    "Failure of the restoration",
+    "Broken drills or pins",
+    "Loose pins",
+    "Enlarged pinholes",
+    "Dentinal cracks",
+    "Pulp penetration or external perforation",
+    "Heat generation"
+   ]
   }
  ],
  "unresolved": 0,
@@ -5732,15 +6549,16 @@
    "N",
    4,
    0
+  ],
+  [
+   "M",
+   4,
+   0
   ]
  ],
  "soon": [
   [
    "Contemporary Esthetics",
-   "2 marks · Exam: 4 MCQ"
-  ],
-  [
-   "Mutilated Tooth and Pins",
    "2 marks · Exam: 4 MCQ"
   ]
  ]
