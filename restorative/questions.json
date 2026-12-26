@@ -6513,6 +6513,33 @@
    "variations": []
   },
   {
+   "lec": "N",
+   "fmt": "MCQ",
+   "pastSource": "Non-Carious Lesions",
+   "stem": "Diet analysis has to be:",
+   "options": [
+    "Four weekdays",
+    "Three weekdays and one weekend day",
+    "Three weekdays and two weekend days",
+    "Two weekdays and two weekend days"
+   ],
+   "answer": 3,
+   "why": "The lecture shows a 4-day diet sheet: Thursday, Friday, Saturday and Sunday.",
+   "ref": "Non-carious, slide 7 (photo of the diet sheet)",
+   "wrongWhy": {
+    "0": "The weekend is missing, and habits change then.",
+    "1": "The sheet has two weekend days.",
+    "2": "That is five days; the sheet has four."
+   },
+   "id": "PR-153",
+   "source": "Trending",
+   "dupOf": null,
+   "block": "Restorative Dentistry",
+   "rotation": null,
+   "topic": "Non-Carious Lesions",
+   "variations": []
+  },
+  {
    "id": "M-001",
    "lec": "M",
    "fmt": "MCQ",
