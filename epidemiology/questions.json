@@ -302,7 +302,9 @@
     "0": "These are the descriptive characteristics.",
     "1": "This is not a model in the lecture.",
     "3": "These are key questions."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "A-010",
@@ -592,7 +594,9 @@
     "0": "It has no denominator.",
     "1": "It has a denominator but no time.",
     "2": "It is a graded numerical scale."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "A-020",
@@ -1053,7 +1057,9 @@
     "Acceptable",
     "Valid and reliable",
     "Sensitive and specific"
-   ]
+   ],
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "A-035",
@@ -1161,7 +1167,9 @@
     "1": "That is not public health.",
     "2": "That is a clinical trial.",
     "3": "It works at population level."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "B-003",
@@ -1978,7 +1986,9 @@
     "1": "It does not predict risk.",
     "2": "It does not judge restorations.",
     "3": "That is the D component alone."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "C-003",
@@ -2094,7 +2104,9 @@
     "0": "One tooth gets one score.",
     "1": "It has caries, so it counts.",
     "2": "F is only for sound fillings."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "C-007",
@@ -2239,7 +2251,9 @@
     "0": "That is behaviour.",
     "1": "That is incidence.",
     "2": "That is severity, as in ICDAS."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "C-012",
@@ -2442,7 +2456,9 @@
     "1": "It has no sealant or pulp score.",
     "2": "It covers only the advanced stages.",
     "3": "It uses its own surface codes."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "C-019",
@@ -2833,7 +2849,9 @@
     "Supernumerary",
     "Restored for a reason other than caries",
     "Extracted for a reason other than caries"
-   ]
+   ],
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "C-031",
@@ -3025,7 +3043,9 @@
     "0": "It raises caries.",
     "2": "Better access was the reason.",
     "3": "It raises caries."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "D-006",
@@ -3286,7 +3306,9 @@
     "0": "Both were higher in low SES.",
     "1": "It was higher in LOW SES.",
     "2": "It was higher in LOW SES."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "D-015",
@@ -3686,7 +3708,9 @@
     "Education affects self-care practices",
     "Attitudes and values differ",
     "Income affects access to health care"
-   ]
+   ],
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "P-001",
@@ -3715,7 +3739,9 @@
     "0": "That is recession.",
     "1": "That is the width of keratinized tissue.",
     "3": "That is the attachment loss."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "P-002",
@@ -4150,7 +4176,9 @@
     "0": "It is a partial-mouth method.",
     "1": "It is a partial-mouth method.",
     "3": "It is a partial-mouth method."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "P-017",
@@ -5114,7 +5142,9 @@
     "Little evidence",
     "Change plaque bacteria"
    ],
-   "answer": 1
+   "answer": 1,
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "Q-019",
@@ -5359,7 +5389,9 @@
     "1": "It starts in melanocytes.",
     "2": "It starts in lymphatic tissue.",
     "3": "It starts in glands."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "K-003",
@@ -6958,7 +6990,9 @@
     "0": "The peak is not in childhood.",
     "1": "It is more in early and middle adulthood.",
     "2": "26.7%, against 36.7% in women."
-   }
+   },
+   "came": 1,
+   "pastSource": ""
   },
   {
    "id": "T-023",
@@ -7336,9 +7370,1212 @@
     "Educate parents",
     "Defluoridation or another safe water source"
    ]
+  },
+  {
+   "id": "A-T01",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Descriptive epidemiology examines the distribution of a disease in a population, and observes its distribution in regards to:",
+   "why": "Who, where and when. Host, agent and environment belong to the cause.",
+   "variations": [],
+   "ref": "Introduction, slide 12",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Persons, causative agent and environment",
+    "Persons, place and causative agent",
+    "Persons, place and time",
+    "Persons, causative agent and time"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "A-T02",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which of the following is a non-probability sample?",
+   "why": "It fills fixed numbers without random selection.",
+   "variations": [],
+   "ref": "Introduction, slides 16 and 19",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Systematic sampling",
+    "Multi-stage sampling",
+    "Quota sampling",
+    "Cluster random sampling"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "A-T03",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Which of the following is an example of a probability sampling method?",
+   "why": "Simple, stratified and multi-stage random sampling are also right.",
+   "variations": [],
+   "ref": "Introduction, slide 16",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Systematic sampling; in another version: cluster random sampling"
+   ]
+  },
+  {
+   "id": "A-T04",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "The proportion of a population developing a particular disease in a specific study period is known as:",
+   "why": "\"Developing\" means new cases.",
+   "variations": [],
+   "ref": "Introduction, slide 26",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Proportion",
+    "Prevalence",
+    "Incidence",
+    "Counts"
+   ],
+   "wrongWhy": {},
+   "answer": 2,
+   "note": "Common mistake: prevalence; prevalence is existing cases."
+  },
+  {
+   "id": "A-T05",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which of the following measures of oral health diseases has an upper and lower scored scale?",
+   "why": "",
+   "variations": [],
+   "ref": "Introduction, slide 31",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "A rate",
+    "An index",
+    "A proportion",
+    "A count"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "A-T06",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Which of the following methods of measuring oral diseases can be used to measure annual loss of periodontal attachment in a longitudinal study?",
+   "why": "A rate has a time dimension.",
+   "variations": [],
+   "ref": "Introduction, slide 30",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Rate"
+   ]
+  },
+  {
+   "id": "A-T07",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Patient gingival index scores change from 3 in the first visit to 1 in the third visit. This is known as:",
+   "why": "The score really improved. The slide only names the two types, negative and positive.",
+   "variations": [],
+   "ref": "Introduction, slide 32",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Positive reversal"
+   ]
+  },
+  {
+   "id": "A-T08",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "The ability of an index to measure what it is intended to measure is:",
+   "why": "Reliability is getting the same result again.",
+   "variations": [],
+   "ref": "Introduction, slide 33",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Validity"
+   ]
+  },
+  {
+   "id": "A-T09",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "…………… is defined as the probability of a person who tests positive that he/she will have the disease.",
+   "why": "It starts from the positive TEST. Sensitivity starts from the people who have the DISEASE.",
+   "variations": [],
+   "ref": "Introduction, slide 37",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Negative predictive value",
+    "Positive predictive value",
+    "Sensitivity",
+    "Specificity"
+   ],
+   "wrongWhy": {},
+   "answer": 1,
+   "note": "Common mistake: sensitivity."
+  },
+  {
+   "id": "A-T10",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "…………… Probability of a person who tested negative will not have the disease.",
+   "why": "",
+   "variations": [],
+   "ref": "Introduction, slide 38",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Negative predictive value"
+   ]
+  },
+  {
+   "id": "A-T11",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Which of the following characteristics of a diagnostic test refers to the proportion of people without the disease who test negative?",
+   "why": "",
+   "variations": [],
+   "ref": "Introduction, slide 36",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Specificity"
+   ]
+  },
+  {
+   "id": "B-T01",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Regular reporting of COVID-19 cases by a physician to the local health department is an example of:",
+   "why": "The provider sends the report. In active surveillance the agency contacts the provider.",
+   "variations": [],
+   "ref": "Surveillance, slide 15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Public Health Surveillance",
+   "options": [
+    "Active surveillance",
+    "Syndromic surveillance",
+    "Passive surveillance",
+    "Sentinel surveillance"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "B-T02",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which of the following data sources can be used to monitor the trends on deaths in a geographic area?",
+   "why": "Birth and death certificates are vital records.",
+   "variations": [],
+   "ref": "Surveillance, slide 14",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Public Health Surveillance",
+   "options": [
+    "Administrative data",
+    "Patient registries",
+    "Vital statistics",
+    "Active surveillance"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "B-T03",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "According to the \"STEP wise\" approach, the collection of information about salivary buffer capacity of a patient is an example of:",
+   "why": "Step 1 self-reported, step 2 clinical, step 3 biological measurements.",
+   "variations": [],
+   "ref": "Surveillance, slides 12 and 24",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Public Health Surveillance",
+   "options": [
+    "Clinical examinations",
+    "Self-assessment",
+    "Oral health survey",
+    "Biochemical analysis"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "C-T01",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Which index has criteria for both tooth caries and root caries?",
+   "why": "It is used for coronal and root surface caries.",
+   "variations": [],
+   "ref": "Measuring Caries, slide 21",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Dental Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "ICDAS"
+   ]
+  },
+  {
+   "id": "C-T02",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "DMFS when third molars are not counted:",
+   "why": "With third molars: 0 to 148.",
+   "variations": [],
+   "ref": "Measuring Caries, slide 6",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Dental Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "0 to 128"
+   ]
+  },
+  {
+   "id": "C-T03",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Distinct cavity with visible dentin is characterized as what ICDAS code?",
+   "why": "Code 6 is an extensive cavity, more than half the surface.",
+   "variations": [],
+   "ref": "Measuring Caries, slide 14",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Dental Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "5"
+   ]
+  },
+  {
+   "id": "C-T04",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which of the following statements describes the limitation of the DMF index?",
+   "why": "The index counts only teeth lost to caries. Another version says: invalid when the tooth is lost because of periodontal disease.",
+   "variations": [],
+   "ref": "Measuring Caries, slides 8 and 10",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Dental Caries",
+   "options": [
+    "DMF index is valid when there is periodontal tooth loss",
+    "DMF index score directly indicates the intensity of the carious attack",
+    "DMF index is invalid when tooth extracted for orthodontic reasons",
+    "DMF index value is related to the number of teeth at risk of caries"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "D-T01",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "…………… most likely resulted in caries reduction in children and young adults in developed nations.",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 11",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [
+    "Various uses of fluorides",
+    "Better oral hygiene practices",
+    "Use of antibiotics on oral flora",
+    "Changes in bacterial ecology"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "D-T02",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Global variations in caries experience among different nations is most likely because of:",
+   "why": "There is little evidence for inherent differences between races.",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 22",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [
+    "Inherent racial attributes",
+    "Ethnic differences",
+    "Gender differences",
+    "Environmental factors"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "D-T03",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "What would be the pattern of caries in children from high socioeconomic (SES) groups?",
+   "why": "DMF is inversely related to SES in recent data.",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 25",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [
+    "High caries experience",
+    "High DMF score",
+    "Moderate caries incidence",
+    "Low DMF score"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "D-T04",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Which observation represents the caries picture in low socioeconomic groups in Dammam in a cross sectional study?",
+   "why": "The mirror of the high SES question.",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 25",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "High caries prevalence"
+   ]
+  },
+  {
+   "id": "D-T05",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which of the following is the most likely reason for higher DMFT value in female than male populations?",
+   "why": "Females receive more dental treatment, so F is higher.",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 21",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [
+    "Increased scores of filled teeth",
+    "Increased decay component",
+    "Decreased scores of restored teeth",
+    "Increased scores of missing teeth"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "D-T06",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Some families experience higher caries than others because of:",
+   "why": "The other choices were morphology, salivary composition and predisposition.",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 23",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Familial dietary patterns"
+   ]
+  },
+  {
+   "id": "D-T07",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "The difference between coronal caries and root caries is attributed to:",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 27",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Polymicrobial composition (type of bacteria)"
+   ]
+  },
+  {
+   "id": "D-T08",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Prevalence of root caries is:",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 27",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "High in older adults in developed countries"
+   ]
+  },
+  {
+   "id": "P-T01",
+   "lec": "P",
+   "fmt": "MCQ",
+   "stem": "What is the maximum score for gingival index (GI) if 4 surfaces in 6 teeth were examined?",
+   "why": "The scores are averaged, so the result never passes 3.",
+   "variations": [],
+   "ref": "Measuring Periodontal Diseases, slides 7 and 15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Periodontal Disease",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "Q-T01",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "Which of the following explains the relation between dental plaque and periodontal disease?",
+   "why": "The dysbiotic microbiome is responsible, not the amount of plaque.",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slides 10 and 17",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "Supragingival plaque is associated with moderate periodontitis",
+    "The microbial content of dental plaque determines the disease progression",
+    "The role of plaque on periodontitis is clear only on severe cases of the disease",
+    "Accumulation of plaque has a dose-response relationship with periodontitis"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "Q-T02",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "To predict future periodontitis among populations, researchers should:",
+   "why": "Smoking is a major causal factor. Not every gingivitis becomes periodontitis.",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slides 9 and 19",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "Perform genetic mapping",
+    "Assess gingival condition",
+    "Investigate tobacco use",
+    "Measure plaque accumulation"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "Q-T03",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "Which of the following is part of the current models of periodontal disease?",
+   "why": "It progresses only at some sites and in some subjects.",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slide 9",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "The Burst Theory neglects the role of nonbacterial factors",
+    "Periodontitis is usually related to age in longitudinal studies",
+    "Not all sites with gingivitis will develop into periodontitis",
+    "Periodontitis progression is linear"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "Q-T04",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "Which of the following explains the distribution of periodontal diseases globally?",
+   "why": "Prevalence rises with age, \"but not necessarily due to age per se\". CAL shows past disease.",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slides 14–15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "Younger age eliminates the effect of tobacco use on periodontal tissues",
+    "Older people are more susceptible to periodontitis than younger people",
+    "Severe periodontitis is not associated with socioeconomic status",
+    "Clinical attachment loss (CAL) is a reflection of active disease process"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "Q-T05",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "Less favorable response to periodontal therapy is usually found in individuals suffering from:",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slides 23–24",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "AIDS",
+    "Diabetes type I",
+    "Scurvy",
+    "Depression"
+   ],
+   "wrongWhy": {},
+   "unresolved": true,
+   "unresolvedNote": "The two likely answers are AIDS and depression. Your lecture says immune disorders give severe, fast periodontitis, and lists depression as a risk indicator. It does not say which one responds less to treatment."
+  },
+  {
+   "id": "K-T01",
+   "lec": "K",
+   "fmt": "MCQ",
+   "stem": "Which of the following is correct regarding the distribution of oral cancer worldwide?",
+   "why": "2024 ASR: 2.8 in males, 1.1 in females.",
+   "variations": [],
+   "ref": "Oral Cancer, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Oral Cancer",
+   "options": [
+    "There is a close relationship between oral cancer and younger age",
+    "Women smokers are at higher risk of developing oral cancer than men smokers",
+    "The prevalence of oral cancer is similar among different races",
+    "Mortality rates due to oral cancer are twice higher in men than women"
+   ],
+   "wrongWhy": {},
+   "answer": 3,
+   "note": "Be careful with the second option: your slide 21 says the effects of smoking tend to be more severe in women. The marked answer is still the mortality one."
+  },
+  {
+   "id": "K-T02",
+   "lec": "K",
+   "fmt": "MCQ",
+   "stem": "Recent data show that most cases of oral cancer in the Arab countries are in late stages. How do you explain these findings?",
+   "why": "Your lecture calls late detection the central problem (it speaks in general, not about Arab countries).",
+   "variations": [],
+   "ref": "Oral Cancer, slides 17–18",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Oral Cancer",
+   "options": [
+    "Lack of qualified oral surgeons in the Arab countries",
+    "Lack of awareness and early detection in the Arab populations",
+    "Low socioeconomic status of the Arab populations",
+    "Increased risk factors in the Arab world"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "K-T03",
+   "lec": "K",
+   "fmt": "SAQ",
+   "stem": "HPV is higher in:",
+   "why": "Your slide says developed countries, for example Sweden and the US.",
+   "variations": [],
+   "ref": "Oral Cancer, slide 25",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Oral Cancer",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "T-T01",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Which systemic disease has a bidirectional relationship with tooth loss?",
+   "why": "Your slide links diabetes to tooth loss through periodontitis.",
+   "variations": [],
+   "ref": "Tooth Loss and Other Conditions, slide 6",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Tooth Loss and Others",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Diabetes"
+   ]
+  },
+  {
+   "id": "T-T02",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Which lifestyle factor is more associated with tooth loss?",
+   "why": "",
+   "variations": [],
+   "ref": "Tooth Loss and Other Conditions, slide 6",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Tooth Loss and Others",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Smoking"
+   ]
+  },
+  {
+   "id": "T-T03",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "The global age standardized rate for edentulism in 2015 is:",
+   "why": "Your slide gives about 4.1% for 2023 too: the rate stayed stable.",
+   "variations": [],
+   "ref": "Tooth Loss and Other Conditions, slide 8",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Tooth Loss and Others",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "4.1%"
+   ]
+  },
+  {
+   "id": "T-T04",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What is the level of risk of fluorosis associated with the administration of fluoride dietary supplements to a child living in fluoridated areas?",
+   "why": "The supplement is not indicated there.",
+   "variations": [],
+   "ref": "Tooth Loss and Other Conditions, slide 16",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Tooth Loss and Others",
+   "options": [
+    "High risk",
+    "Mild risk",
+    "Moderate risk",
+    "No risk"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "T-T05",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Which of the following maternal factors is most likely associated with cleft lip and palate in a newborn baby?",
+   "why": "Teratogenic drugs. Results on maternal age are inconsistent.",
+   "variations": [],
+   "ref": "Tooth Loss and Other Conditions, slide 32",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Tooth Loss and Others",
+   "options": [
+    "Low family income of mother",
+    "Low education of mother",
+    "Age of mother",
+    "Drug use in first trimester"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "A-T12",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Epidemiology is concerned with describing the normal biologic processes. Which of the following is an example of this?",
+   "why": "Eruption is normal biology, not a disease.",
+   "variations": [],
+   "ref": "Introduction, slide 6",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Collecting data about the time of eruption of the permanent teeth in schoolchildren",
+    "Collecting data about children consumption of sugar and their caries level",
+    "Studying patient satisfaction with services provided in a newly opened dental clinic",
+    "Following up patient with common cold to determine the disease outcome"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "A-T13",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "The scope of epidemiology covers all of the following except:",
+   "why": "That is pathology.",
+   "variations": [],
+   "ref": "Introduction, slides 4–5",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Pathologic process causing disease",
+    "Distribution of disease",
+    "Measurement of disease",
+    "Health and health-related conditions"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "A-T14",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "The Dental Director in Dammam wants to know if caries is widely spread among primary schoolchildren. Which of the following methods to measure disease should he use?",
+   "why": "This is the prevalence. A count has no denominator.",
+   "variations": [],
+   "ref": "Introduction, slides 26 and 29",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Count the number of children with caries in primary schools",
+    "Measure the number of decayed, missing due to caries and filled teeth in children",
+    "Calculate the number of children with new carious lesions in the last year",
+    "Identify children with caries and divide that by the total number of children"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "A-T15",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "A researcher thinks that stress causes periodontal disease. Which of the following terms would accurately describe the factors in his study?",
+   "why": "Exposure is the suspected cause; outcome is the disease.",
+   "variations": [],
+   "ref": "Introduction, slides 10–11",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Introduction to Epidemiology",
+   "options": [
+    "Stress is a risk factor and periodontal disease is an indicator",
+    "Stress is an outcome and periodontal disease is an effect",
+    "Stress is a dependent variable and periodontal disease is an independent variable",
+    "Stress is an exposure and periodontal disease is an outcome"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "C-T05",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "DMF is a reversible index. It is applied only to permanent teeth.",
+   "why": "DMF never goes down. dmf is for primary teeth.",
+   "variations": [],
+   "ref": "Measuring Caries, slides 5 and 7",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Dental Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Statement 1 is false while 2 is true"
+   ]
+  },
+  {
+   "id": "C-T06",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "There are 10 children in a classroom, their DMF is as follows: 1, 4, 5, 6, 7, 3, 2, 4, 2 and 0. What is their mean DMF?",
+   "why": "34 ÷ 10.",
+   "variations": [],
+   "ref": "Introduction, slide 31",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Dental Caries",
+   "options": [
+    "34",
+    "3",
+    "10",
+    "3.4"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "D-T09",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Which of the following does not explain the increase in DMF in old age?",
+   "why": "DMF rises because it is cumulative.",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 19",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Natural deterioration of dentition"
+   ]
+  },
+  {
+   "id": "D-T10",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Which bacteria is responsible to initiate dental caries?",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Caries, slide 8",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Caries",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Mutans streptococci"
+   ]
+  },
+  {
+   "id": "P-T02",
+   "lec": "P",
+   "fmt": "MCQ",
+   "stem": "When there is severe gingival inflammation with spontaneous bleeding, the Gingival Index score is:",
+   "why": "Bleeding only on probing is score 2.",
+   "variations": [],
+   "ref": "Measuring Periodontal Diseases, slide 15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Periodontal Disease",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "P-T03",
+   "lec": "P",
+   "fmt": "MCQ",
+   "stem": "Partial mouth recording of upper right and lower left jaws. Which of the following is most affected by this measurement method?",
+   "why": "CAL and pocketing are site specific, so they are under-reported.",
+   "variations": [],
+   "ref": "Measuring Periodontal Diseases, slide 22",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Measuring Periodontal Disease",
+   "options": [
+    "Caries",
+    "Plaque",
+    "Gingivitis",
+    "Periodontitis"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "Q-T06",
+   "lec": "Q",
+   "fmt": "SAQ",
+   "stem": "There is little evidence to support a relationship between periodontitis and:",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slide 15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Race and ethnicity"
+   ]
+  },
+  {
+   "id": "Q-T07",
+   "lec": "Q",
+   "fmt": "SAQ",
+   "stem": "What type of relationship exists between poor oral hygiene and gingivitis?",
+   "why": "With periodontitis the relation is less straightforward.",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slide 17",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Cause and effect relationship"
+   ]
+  },
+  {
+   "id": "Q-T08",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "Which of the following has the strongest relationship with plaque?",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slide 17",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "Caries",
+    "Chronic periodontitis",
+    "Aggressive periodontitis",
+    "Gingivitis"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "Q-T09",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "Which of the following is a non-modifiable risk factor for periodontitis?",
+   "why": "",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slides 14–16",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "Genetic predisposition",
+    "Smoking",
+    "Life style behaviours",
+    "Nutritional deficiency"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "Q-T10",
+   "lec": "Q",
+   "fmt": "MCQ",
+   "stem": "CAL in the elderly is of bigger prevalence due to:",
+   "why": "Not necessarily due to age per se.",
+   "variations": [],
+   "ref": "Epidemiology of Periodontal Diseases, slide 14",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Oral Epidemiology",
+   "rotation": null,
+   "topic": "Epidemiology of Perio",
+   "options": [
+    "Older → high susceptibility",
+    "Younger → seek treatment",
+    "Periodontitis declines over time",
+    "It is a cumulative progression"
+   ],
+   "wrongWhy": {},
+   "answer": 3
   }
  ],
- "unresolved": 0,
+ "unresolved": 1,
  "mock": [
   [
    "A",
