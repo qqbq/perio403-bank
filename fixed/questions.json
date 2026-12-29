@@ -1845,6 +1845,398 @@
    }
   },
   {
+   "id": "C-016",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "A six-unit anterior metal framework does not seat, but each part fits after sectioning. What comes next?",
+   "why": "The parts fit alone, so only their relation is wrong. Index them in the mouth, then solder.",
+   "variations": [
+    "Correct soldering gap → narrow."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Cement the framework with heavy pressure",
+    "Index the parts and solder them",
+    "Fill the open margins with porcelain",
+    "Grind the abutments until it seats in one piece"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It hides the misfit.",
+    "2": "Porcelain does not correct a metal misfit.",
+    "3": "It damages teeth that were fine."
+   }
+  },
+  {
+   "id": "C-017",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which material is used to index the framework segments before soldering?",
+   "why": "A rigid material keeps the segments in their exact relation.",
+   "variations": [
+    "Wide gap → distortion during soldering."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Irreversible hydrocolloid",
+    "Light-body addition silicone",
+    "Zinc phosphate cement mix",
+    "Autopolymerizing resin"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is flexible and tears.",
+    "1": "It is flexible, so the parts can move.",
+    "2": "It is a luting cement."
+   }
+  },
+  {
+   "id": "C-018",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Where is inadequate reduction a common error for a metal-ceramic crown?",
+   "why": "There is little space there for metal, opaque and porcelain.",
+   "variations": [
+    "Result → overcontour, then periodontal disease."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Cervical third",
+    "Lingual concavity",
+    "Incisal edge area",
+    "Middle of the incisal third"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is not the area named in the lecture.",
+    "2": "It is not the area named in the lecture.",
+    "3": "It is not the area named in the lecture."
+   }
+  },
+  {
+   "id": "C-019",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The cervical reduction is not enough. What does an inexperienced technician tend to do?",
+   "why": "He adds bulk to hide the metal, and this harms the gingiva.",
+   "variations": [
+    "Long-term result → start or recurrence of periodontal disease."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Return the case to the dentist",
+    "Shorten the crown margin by 1 mm",
+    "Overcontour the crown",
+    "Leave the metal without porcelain"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "This is what should happen, but he avoids it.",
+    "1": "It is not described in the lecture.",
+    "3": "It is not described in the lecture."
+   }
+  },
+  {
+   "id": "C-020",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The substructure gives insufficient support for the porcelain veneer. What should be done?",
+   "why": "The design of the metal is wrong, so the prosthesis must be remade.",
+   "variations": [
+    "Cause named on the slide → unrealistic expectations by the technician."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Cement it and review after a month",
+    "Polish the metal and deliver it",
+    "Remake the prosthesis",
+    "Add more porcelain to the thin area"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The porcelain may fracture.",
+    "1": "The design fault remains.",
+    "3": "Unsupported porcelain is the problem itself."
+   }
+  },
+  {
+   "id": "C-021",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which is a responsibility of the dental technician?",
+   "why": "The technician fabricates the prosthesis, matches the shade and keeps the turnaround time.",
+   "variations": [
+    "Dentist → selection. Technician → matching."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 10–11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Shade matching",
+    "Written instructions",
+    "Accurate impressions",
+    "Shade selection"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The dentist writes them.",
+    "2": "The dentist makes them.",
+    "3": "The dentist does this."
+   }
+  },
+  {
+   "id": "C-022",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which task is shared by the dentist and the technician?",
+   "why": "It appears in both lists of the ADA guidelines.",
+   "variations": [
+    "Aim of infection control → prevention of disease transmission."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 10–11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Shade selection for the patient",
+    "Giving the written instructions",
+    "Fabrication of the prosthesis itself",
+    "Cleaning and disinfection"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is the dentist’s work.",
+    "1": "It is the dentist’s work.",
+    "2": "It is the technician’s work."
+   }
+  },
+  {
+   "id": "C-023",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which item belongs on the work authorization form?",
+   "why": "The form has type of restoration, date, shade, pontic design, connector design, occlusal scheme and material.",
+   "variations": [
+    "Two designs are on the form → pontic and connector."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Pocket probing depths",
+    "Connector design",
+    "Patient blood pressure",
+    "Canal working length"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It belongs in the periodontal chart.",
+    "2": "It belongs in the medical record.",
+    "3": "It belongs in the endodontic record."
+   }
+  },
+  {
+   "id": "C-024",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "In the survey, what is the second feature dentists look for in a laboratory?",
+   "why": "High quality work has 95%, then good communication 53%.",
+   "variations": [
+    "Lowest on the chart → educational programs, 3%."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 3",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Reasonable prices of the work",
+    "Good communication",
+    "Easy interpersonal relationship",
+    "Proximity of the lab to the office"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is third, at 52%.",
+    "2": "It is fourth, at 35%.",
+    "3": "It is only 18%."
+   }
+  },
+  {
+   "id": "C-025",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is used in the diluted rinse of outgoing laboratory items?",
+   "why": "Outgoing: clean and disinfect, rinse with diluted mouthwash, bag, label.",
+   "variations": [
+    "Incoming items are rinsed twice, before and after the disinfectant."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Hydrogen peroxide",
+    "Distilled water",
+    "Sodium hypochlorite",
+    "Mouthwash"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is not the one named in the lecture.",
+    "1": "It is not the one named in the lecture.",
+    "2": "It is not the one named in the lecture."
+   }
+  },
+  {
+   "id": "C-026",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Why is the interocclusal record trimmed through the buccal cusp tips?",
+   "why": "You can see directly that both casts sit fully and are stable in the record.",
+   "variations": [
+    "Who trims it → the dentist."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "To check that the casts are seated",
+    "To show the shade of the opposing teeth",
+    "To make the record lighter and easier to send",
+    "To help the record set faster on the cast"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The record has no role in shade.",
+    "2": "Weight has no effect on accuracy.",
+    "3": "It is already set when it is trimmed."
+   }
+  },
+  {
+   "id": "C-027",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The dentist’s infection control has PPE, aseptic techniques and:",
+   "why": "The three together prevent disease transmission.",
+   "variations": [
+    "Infection control is the first responsibility of the dentist."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Antibiotic prophylaxis",
+    "Single-visit treatment",
+    "Standard precautions",
+    "Yearly staff vaccination"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is given to some patients, not a lab step.",
+    "1": "It is not in the lecture.",
+    "3": "It is not in the lecture."
+   }
+  },
+  {
+   "id": "C-028",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is often difficult for the technician to appreciate?",
+   "why": "He works on a stone cast, so soft tissue contours and embrasure form are hard to judge.",
+   "variations": [
+    "Result → metal–porcelain junction too far facially."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "The number of missing teeth",
+    "The material written on the form",
+    "Soft tissue contours",
+    "The occlusal surface of the cast"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is clear on the cast.",
+    "1": "It is written on the form.",
+    "3": "It is clear on the cast."
+   }
+  },
+  {
+   "id": "C-029",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The metal–porcelain junction was placed too far facially. When should it be corrected?",
+   "why": "The metal framework is evaluated in the mouth before the prosthesis is finished.",
+   "variations": [
+    "If it is missed → metal is visible and the appearance suffers."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "At the clinical evaluation",
+    "During the next shade selection",
+    "After the final cementation visit",
+    "At the recall visit after one year"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "This is not the step for metal.",
+    "2": "It is too late to change the metal.",
+    "3": "The metal is already showing."
+   }
+  },
+  {
    "id": "C-013",
    "lec": "C",
    "fmt": "SAQ",
@@ -1915,6 +2307,52 @@
    "model": [
     "Incoming: rinse → disinfect → rinse again → add the annotated form",
     "Outgoing: clean and disinfect → rinse, dilute with mouthwash → place in plastic bag → label the bag"
+   ]
+  },
+  {
+   "id": "C-030",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "List four elements of a good dentist–technician relationship.",
+   "why": "They are the four parts of the circle on the slide.",
+   "variations": [
+    "Each side must also know the limits of the other."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [],
+   "model": [
+    "Good communication",
+    "Active participation",
+    "Respect of the clinical work",
+    "Respect of the lab work"
+   ]
+  },
+  {
+   "id": "C-031",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "The cervical third of a metal-ceramic preparation is under-reduced. Explain what happens in the lab and in the mouth.",
+   "why": "Write it as a chain: under-reduction → overcontour → periodontal disease.",
+   "variations": [
+    "Common MCQ → area of the error is the cervical third."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [],
+   "model": [
+    "No space for metal and porcelain in the cervical third",
+    "The inexperienced technician overcontours the crown",
+    "Periodontal disease starts or recurs",
+    "Prevention: adequate reduction by the dentist"
    ]
   },
   {
@@ -2674,6 +3112,314 @@
    }
   },
   {
+   "id": "F-042",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "The first premolar and first molar are missing, and the second premolar stands alone between them. Where does the non-rigid connector go?",
+   "why": "The second premolar is the pier. Mesial movement seats the key in the keyway.",
+   "variations": [
+    "Mesial placement → the key is unseated."
+   ],
+   "ref": "FPD Design Strategies, slide 33",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Mesial of the second premolar",
+    "Distal of the second premolar",
+    "Mesial of the canine retainer",
+    "Distal of the second molar retainer"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Mesial drift would unseat the key.",
+    "2": "The connector belongs at the pier.",
+    "3": "The connector belongs at the pier."
+   }
+  },
+  {
+   "id": "F-043",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "A maxillary canine is missing. Which bridge does the lecture list for this case?",
+   "why": "A missing canine is one of the cases that need splinted abutments.",
+   "variations": [
+    "Other cases → missing central and lateral, three teeth, or four teeth."
+   ],
+   "ref": "FPD Design Strategies, slide 40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Resin-bonded from the first premolar",
+    "Complex, with splinted abutments",
+    "Simple three-unit fixed-fixed bridge",
+    "Cantilever from the lateral incisor"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The canine takes heavy lateral forces.",
+    "2": "The stress is too high for one abutment on each side.",
+    "3": "The lateral incisor is a weak abutment."
+   }
+  },
+  {
+   "id": "F-044",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "An abutment has a crown-to-root ratio of 1:1, and the opposing arch is a removable denture. What is the decision?",
+   "why": "1:1 is the absolute minimum. A denture gives lighter forces, so the condition is favorable.",
+   "variations": [
+    "If natural teeth oppose it → heavy load, about 150 lbs."
+   ],
+   "ref": "FPD Design Strategies, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "It must be extracted at once",
+    "It is rejected in every case",
+    "It needs a ratio of at least 1:2",
+    "It can be accepted"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "1:1 is the minimum, not a reason to extract.",
+    "1": "Favorable conditions make it acceptable.",
+    "2": "The optimum in the lecture is 2:3."
+   }
+  },
+  {
+   "id": "F-045",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "The mandibular first molar is missing with no tooth behind it, and the opposing arch has an RPD. Which cantilever design is described?",
+   "why": "Splinting two premolars shares the lever force, and the RPD gives light load.",
+   "variations": [
+    "Maxillary first premolar → cantilever mesially from splinted second premolar and first molar."
+   ],
+   "ref": "FPD Design Strategies, slide 35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Distal pontic from two splinted premolars",
+    "Mesial pontic from the splinted second and third molars",
+    "Distal pontic from the canine alone",
+    "Distal pontic from the second premolar alone"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "There is no tooth behind the space.",
+    "2": "The canine is not next to the space.",
+    "3": "One abutment is too weak for this lever."
+   }
+  },
+  {
+   "id": "F-046",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "A mandibular incisor is missing. The abutments are caries free with long crowns and normal occlusion. Which is the conservative option?",
+   "why": "Sound enamel and long crowns are what bonding needs.",
+   "variations": [
+    "No provisional restoration is needed."
+   ],
+   "ref": "FPD Design Strategies, slide 68–69",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Telescopic crown bridge",
+    "Full-coverage PFM bridge",
+    "Resin-bonded bridge",
+    "Complex splinted bridge"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is used for tilted abutments.",
+    "1": "It removes much sound tooth structure.",
+    "3": "It needs several full abutments."
+   }
+  },
+  {
+   "id": "F-047",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "A patient with bruxism and a deep overbite is missing a lateral incisor. Which bridge is contraindicated?",
+   "why": "Parafunctional habits and deep overbite debond it.",
+   "variations": [
+    "Other contraindications → short crown, little enamel, long span."
+   ],
+   "ref": "FPD Design Strategies, slide 68",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Fixed-fixed all-metal bridge",
+    "Implant-supported bridge",
+    "Resin-bonded bridge",
+    "Conventional PFM bridge"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not listed under these contraindications.",
+    "1": "It is not listed under these contraindications.",
+    "3": "It is not listed under these contraindications."
+   }
+  },
+  {
+   "id": "F-048",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "All lower molars on one side are missing, with no distal abutment. Which bridge is indicated?",
+   "why": "Free-end distal extension is its first indication.",
+   "variations": [
+    "Other indications → long span and single tooth loss."
+   ],
+   "ref": "FPD Design Strategies, slide 61",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Implant-supported bridge",
+    "Resin-bonded bridge on the premolar",
+    "Fixed-fixed bridge on the premolars",
+    "Telescopic bridge on the last molar"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is contraindicated for long spans.",
+    "2": "It needs an abutment on both ends.",
+    "3": "There is no molar left."
+   }
+  },
+  {
+   "id": "F-049",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "A patient with severe bruxism needs an FPD. Which change suits the design?",
+   "why": "Parafunction needs rigid designs, extra abutments or broader occlusal tables.",
+   "variations": [
+    "Opposing denture → lower forces."
+   ],
+   "ref": "FPD Design Strategies, slide 24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Thinner connectors and lighter frame",
+    "Non-rigid design with fewer abutments",
+    "Longer pontic span with one abutment",
+    "Rigid design with extra abutments"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It fractures more easily.",
+    "1": "It gives less support.",
+    "2": "It increases the flexure."
+   }
+  },
+  {
+   "id": "F-050",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Front teeth are missing and the ridge shows minimal resorption. Which option may solve the esthetic problem?",
+   "why": "With a nearly normal ridge, the pontic can look natural on the gingiva.",
+   "variations": [
+    "Severe resorption → surgery or RPD."
+   ],
+   "ref": "FPD Design Strategies, slide 88",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Leaving the space without treatment",
+    "FPD with gum-fitted pontics",
+    "Surgical ridge reconstruction first",
+    "RPD with a full labial flange only"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It does not solve the problem.",
+    "2": "It is for severe resorption.",
+    "3": "It is for severe resorption."
+   }
+  },
+  {
+   "id": "F-051",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "All four maxillary incisors are missing. Which teeth should be the terminal abutments?",
+   "why": "The curved span creates torque, so it needs strong abutments beside it.",
+   "variations": [
+    "Four missing teeth → complex bridge."
+   ],
+   "ref": "FPD Design Strategies, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "First molars",
+    "Canines",
+    "Third molars",
+    "Second premolars"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They are far from the span.",
+    "2": "They are not next to the span.",
+    "3": "They are not next to the span."
+   }
+  },
+  {
+   "id": "F-052",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "A root-filled tooth is chosen as an FPD abutment. What must it have?",
+   "why": "It also needs no residual pathology and enough sound tooth structure.",
+   "variations": [
+    "Preferred abutment → sound vital tooth."
+   ],
+   "ref": "FPD Design Strategies, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "A single conical straight root",
+    "A metal post of any length",
+    "A crown-to-root ratio over 1:1",
+    "An excellent apical seal"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Conical roots resist leverage poorly.",
+    "1": "A post is used only when structure is lost.",
+    "2": "The crown part must not be longer than the root."
+   }
+  },
+  {
    "id": "F-028",
    "lec": "F",
    "fmt": "EMQ",
@@ -3072,6 +3818,29 @@
     "Reduces cost",
     "Disadvantage: less retentive and resistant",
     "Disadvantage: stress concentration and periodontal breakdown"
+   ]
+  },
+  {
+   "id": "F-053",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "A mandibular second molar is tilted mesially into the first molar space. List four ways to manage it as an abutment.",
+   "why": "Uprighting lets the load pass along the long axis of the tooth.",
+   "variations": [
+    "Tilted abutment is an indication → fixed-movable bridge."
+   ],
+   "ref": "FPD Design Strategies, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "model": [
+    "Orthodontic uprighting (the best option)",
+    "Non-rigid connector (fixed-movable bridge)",
+    "Telescopic bridge",
+    "Specialized preparation"
    ]
   },
   {
@@ -4931,22 +5700,22 @@
  "mock": [
   [
    "E",
-   11,
-   2
-  ],
-  [
-   "C",
-   4,
+   14,
    1
   ],
   [
    "F",
-   9,
-   2
+   6,
+   1
   ],
   [
    "T",
-   7,
+   10,
+   1
+  ],
+  [
+   "C",
+   8,
    1
   ]
  ],
