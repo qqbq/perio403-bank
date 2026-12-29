@@ -1,0 +1,4954 @@
+{
+ "course": "Fixed Prosthodontics",
+ "lectures": {
+  "E": {
+   "title": "Restoring RCT Teeth",
+   "lecturer": "Posts, cores, ferrule",
+   "art": "post"
+  },
+  "C": {
+   "title": "Dental Laboratory",
+   "lecturer": "Roles, margins, order form",
+   "art": "bell"
+  },
+  "F": {
+   "title": "FPD Design",
+   "lecturer": "Abutments, bridge types, retention",
+   "art": "bridge"
+  },
+  "T": {
+   "title": "Try-in",
+   "lecturer": "Sequence, margins, soldering",
+   "art": "probe"
+  }
+ },
+ "questions": [
+  {
+   "id": "E-001",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the main reason an endodontically treated tooth becomes weak?",
+   "why": "Caries, old fillings and the access cavity remove tooth. Less tooth means less resistance.",
+   "variations": [
+    "If asked why the patient bites harder → reduced proprioception.",
+    "If asked for the esthetic effect → darkness and discoloration."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 4; lecture 8 slides 4–5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Loss of the blood supply to the bone",
+    "Loss of moisture in the dentin",
+    "Loss of tooth structure",
+    "Shrinkage of the gutta-percha"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The bone keeps its own supply.",
+    "1": "It happens, but it is not the main reason.",
+    "3": "This affects the seal, not the strength."
+   }
+  },
+  {
+   "id": "E-002",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which lost part reduces the strength of a root-filled tooth the most?",
+   "why": "Lecture 8 ranks them: core, then marginal ridges, then missing cusps.",
+   "variations": [
+    "Losing the core alone does not mean the tooth needs a crown."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "The core (roof of the chamber)",
+    "The marginal ridges of the tooth",
+    "The buccal enamel surface",
+    "A single missing cusp only"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "They come second.",
+    "2": "It is not in the ranking.",
+    "3": "Missing cusps come third."
+   }
+  },
+  {
+   "id": "E-003",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "A root-filled tooth is tender to percussion. What does it indicate?",
+   "why": "Percussion pushes the tooth on the inflamed tissue around the root.",
+   "variations": [
+    "A negative percussion test does NOT rule out inflammation."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Loss of the coronal seal only",
+    "Generalized periodontitis",
+    "Spread to the mucoperiosteum",
+    "Peri-radicular inflammation"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "A lost seal alone gives no percussion pain.",
+    "1": "That shows as wide pocketing with plaque.",
+    "2": "That is shown by tenderness to palpation."
+   }
+  },
+  {
+   "id": "E-004",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "A healthy tooth with a prominent root is tender to palpation. What can explain it?",
+   "why": "The root may show through a hole in the thin buccal bone, so it is tender even when healthy.",
+   "variations": [
+    "CBCT helps to assess it."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Gutta-percha beyond the root apex",
+    "Fenestration of the buccal bone",
+    "Loss of proprioception",
+    "A deep periodontal pocket"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is related to the canal filling.",
+    "2": "That reduces feeling, not increases it.",
+    "3": "A pocket is found by probing."
+   }
+  },
+  {
+   "id": "E-005",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Probing finds one deep and narrow pocket beside a root-filled tooth. What should you suspect?",
+   "why": "Narrow and isolated means a crack or a draining endodontic lesion.",
+   "variations": [
+    "Circumferential pocket with plaque and calculus → periodontitis."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Normal sulcus after treatment",
+    "Root fracture or a pulpal lesion",
+    "Occlusal trauma in the whole arch",
+    "Generalized periodontitis"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "A normal sulcus is not deep.",
+    "2": "This is not a narrow local defect.",
+    "3": "It gives wide pockets around many teeth."
+   }
+  },
+  {
+   "id": "E-006",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "The root filling is short and the tooth needs a crown. What do you do first?",
+   "why": "Inadequate root fillings are re-treated before the prosthesis begins.",
+   "variations": [
+    "If doubt remains → observe for several months."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Extract the tooth immediately",
+    "Cement the crown and observe",
+    "Place a post to seal it",
+    "Re-treat the canal"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "The tooth can still be saved.",
+    "1": "The failure stays under the crown.",
+    "2": "A post makes later re-treatment harder."
+   }
+  },
+  {
+   "id": "E-007",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What minimal distance on a bite-wing is needed from bone to margin, including the ferrule?",
+   "why": "It covers the biologic width plus the ferrule.",
+   "variations": [
+    "If it is less → crown lengthening or orthodontic extrusion."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "4.5 mm",
+    "2.0 mm",
+    "1.5 mm",
+    "10 mm"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "This leaves no room for the ferrule.",
+    "2": "This is only the ferrule.",
+    "3": "This is far more than needed."
+   }
+  },
+  {
+   "id": "E-008",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Why do posterior root-filled teeth usually need cuspal coverage?",
+   "why": "Position, morphology and higher axial force make them split.",
+   "variations": [
+    "If asked for the exception → very small access with strong walls."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 26; lecture 8 slide 3",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Their gutta-percha dissolves faster",
+    "Their canals are always calcified",
+    "Cusps wedge apart under heavy load",
+    "They discolor more than anterior teeth"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Load does not dissolve it.",
+    "1": "It is not related to coverage.",
+    "3": "Color matters more in front."
+   }
+  },
+  {
+   "id": "E-009",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "A root-filled molar has an MO cavity and three sound walls. Is a post needed?",
+   "why": "Two or more walls hold the core without a post.",
+   "variations": [
+    "Two walls left (MOD) → Class III, also no post."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 28–30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Yes, this is Class IV",
+    "No, this is Class I",
+    "No, this is Class II",
+    "Yes, this is Class V"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Class IV has one wall left.",
+    "1": "Class I has all four walls.",
+    "3": "Class V has no walls."
+   }
+  },
+  {
+   "id": "E-010",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "How thick and high must a cavity wall be to count as present?",
+   "why": "If it is thinner or shorter, count it as missing.",
+   "variations": [
+    "This can change a Class III into a Class IV → post needed."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "1 mm thick and 2 mm high",
+    "2 mm thick and 1 mm high",
+    "0.5 mm thick and 4 mm high",
+    "3 mm thick and 5 mm high"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The two numbers are reversed.",
+    "2": "It is too thin to resist load.",
+    "3": "This is more than required."
+   }
+  },
+  {
+   "id": "E-011",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Only one axial wall is left on a root-filled incisor. Which post is preferred?",
+   "why": "Class IV needs a post. Fiber is preferred in anterior teeth.",
+   "variations": [
+    "In posterior teeth → fiber or metal can be used."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 32–33",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Titanium post",
+    "Threaded steel post",
+    "No post is needed",
+    "Fiber post"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Lecture 8 advises avoiding it.",
+    "1": "It stresses the root.",
+    "2": "One wall is Class IV, so a post is needed."
+   }
+  },
+  {
+   "id": "E-012",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the only purpose of a post?",
+   "why": "Placing a post removes dentin, so it is used only when the core has nothing to hold it.",
+   "variations": [
+    "If asked for the purpose of the core → retain the crown and seal coronally."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slides 8 and 39",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "To support the periodontium",
+    "To retain the core",
+    "To strengthen the root",
+    "To seal the apical third"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "A post is not related to it.",
+    "2": "A post does not reinforce the tooth.",
+    "3": "The gutta-percha does that."
+   }
+  },
+  {
+   "id": "E-013",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "When should the post and core be completed after root canal treatment?",
+   "why": "Delay risks coronal leakage and fracture.",
+   "variations": [
+    "If you must wait → keep a good temporary seal."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "After one full year",
+    "Within 3 weeks",
+    "Within 2 days only",
+    "After 6 months"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "This is far too late.",
+    "2": "The lecture gives a longer limit.",
+    "3": "Leakage or fracture can occur by then."
+   }
+  },
+  {
+   "id": "E-014",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which tooth is an indication for a post according to lecture 8?",
+   "why": "Other indications: canine rise, incisor guidance, borderline FPD abutment, severe bruxism.",
+   "variations": [
+    "Borderline tooth that will carry a bridge → place a post."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Any molar with treated canals",
+    "Small access with intact ridges",
+    "Discolored tooth with sound walls",
+    "Less than half the crown remains"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Most molars do not need a post.",
+    "1": "Composite is enough.",
+    "2": "Bleaching is the choice."
+   }
+  },
+  {
+   "id": "E-015",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What does 1 mm of ferrule do?",
+   "why": "The crown hugs sound tooth and stops it from opening.",
+   "variations": [
+    "Maximum benefit → 1.5–2 mm."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Doubles the fracture resistance",
+    "Removes the need for a crown",
+    "Increases the root length",
+    "Prevents gutta-percha shrinkage"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "A ferrule works only with a crown.",
+    "2": "It does not change the root.",
+    "3": "It has no effect on it."
+   }
+  },
+  {
+   "id": "E-016",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What happens to the crown length after orthodontic extrusion and preparation?",
+   "why": "Only the root in bone gets shorter, so the ratio stays more favorable.",
+   "variations": [
+    "Surgical crown lengthening → crown gets longer, ratio gets worse."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 44–45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "It increases by half",
+    "It becomes zero",
+    "It does not change",
+    "It decreases by half"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "This is what surgery does in part.",
+    "1": "This has no meaning here.",
+    "3": "The crown is not shortened."
+   }
+  },
+  {
+   "id": "E-017",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which gives resistance of the root against fracture?",
+   "why": "Strength comes from the periphery of the root, not from inside.",
+   "variations": [
+    "1.8 mm post with thin walls broke more easily than 1.3 mm post with thick walls."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 39",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Length of the clinical crown",
+    "Thickness of the metal post inside it",
+    "Thickness of the remaining dentin",
+    "Color of the core material"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "A longer crown adds leverage.",
+    "1": "A thick post leaves thin walls.",
+    "3": "Color has no effect on strength."
+   }
+  },
+  {
+   "id": "E-018",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the maximum post width?",
+   "why": "At least 1 mm of dentin should stay around the post.",
+   "variations": [
+    "Notes in lecture 8 ask for 2 mm of dentin."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 53 and 78; lecture 8 slide 56",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "One third of the root diameter",
+    "One half of the root diameter",
+    "Equal to the root diameter",
+    "Two thirds of the root diameter"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It leaves weak walls.",
+    "2": "No dentin would remain.",
+    "3": "The root would split."
+   }
+  },
+  {
+   "id": "E-019",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "In lower molars, where is perforation most likely during post preparation?",
+   "why": "The concavities between the roots make these walls thinnest.",
+   "variations": [
+    "The other weak wall → mesial wall of the distal root."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 56 and 79",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Buccal wall of the distal root",
+    "Mesial wall of the mesial root",
+    "Lingual wall of the distal root",
+    "Distal wall of the mesial root"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is not a furcation wall.",
+    "1": "It faces away from the furcation.",
+    "2": "It is not a furcation wall."
+   }
+  },
+  {
+   "id": "E-020",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "How far can a post extend into a molar canal?",
+   "why": "Molar roots are curved, so a long post can perforate.",
+   "variations": [
+    "Other teeth → leave 5 mm of gutta-percha and extend to that depth."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 55",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "No more than 2 mm",
+    "No more than 7 mm",
+    "At least 15 mm",
+    "Exactly to the apex"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It would give no retention.",
+    "2": "Molar roots are curved and thin.",
+    "3": "The apical seal would be lost."
+   }
+  },
+  {
+   "id": "E-021",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "The root is short. How do you compensate for the short post?",
+   "why": "Shape and cement add the retention that length cannot give.",
+   "variations": [
+    "Threaded posts still raise the risk of fracture."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Wide tapered post with zinc phosphate cement",
+    "Threaded parallel post with resin cement",
+    "Shorter gutta-percha of 1 mm",
+    "Titanium post without any cement"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Width weakens the root and taper lowers retention.",
+    "2": "The apical seal needs 3–5 mm.",
+    "3": "A post needs cement."
+   }
+  },
+  {
+   "id": "E-022",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which post shape causes a wedging effect?",
+   "why": "Its cone shape pushes the walls apart, with stress at the coronal part.",
+   "variations": [
+    "Its advantage → preserves dentin at the apex."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Passive fiber parallel",
+    "Parallel-sided",
+    "Parallel-tapered",
+    "Tapered"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is parallel, not tapered.",
+    "1": "It stresses the apex.",
+    "2": "It avoids most of the wedging."
+   }
+  },
+  {
+   "id": "E-023",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which post is the most retentive but the most stressful?",
+   "why": "It engages the dentin like a screw.",
+   "variations": [
+    "To relieve stress → back it off half a turn."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 49 and 60; lecture 8 slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Threaded (active)",
+    "Smooth-sided tapered",
+    "Parallel passive",
+    "Parallel-tapered"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is the least retentive.",
+    "2": "It is retained by cement only.",
+    "3": "It is a balanced design."
+   }
+  },
+  {
+   "id": "E-024",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which design keeps apical dentin and still has good retention?",
+   "why": "It is parallel along its length and tapered only at the end.",
+   "variations": [
+    "The student notes call it the best design."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Fully parallel",
+    "Fully threaded",
+    "Parallel-tapered",
+    "Tapered along all its length"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It removes more dentin at the apex.",
+    "1": "It stresses the root.",
+    "3": "Its retention is low."
+   }
+  },
+  {
+   "id": "E-025",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which post looks like gutta-percha on a radiograph and should be avoided?",
+   "why": "Titanium also has low fracture strength and is hard to remove.",
+   "variations": [
+    "Radiolucent post → fiber."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slides 37–38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Cast gold",
+    "Fiber",
+    "Titanium",
+    "Stainless steel"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is very radiopaque.",
+    "1": "It is radiolucent.",
+    "3": "It is clearly radiopaque."
+   }
+  },
+  {
+   "id": "E-026",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the monoblock theory?",
+   "why": "It needs a fiber post with a modulus like dentin, plus adhesive bonding.",
+   "variations": [
+    "Metal post with composite core → weak interface between them."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 87",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Tooth, post and core act as one unit",
+    "Two crowns are joined as one block",
+    "Metal core and post are cast together",
+    "One canal is filled with one cone"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is splinting.",
+    "2": "That is a cast post, not this theory.",
+    "3": "This is an obturation technique."
+   }
+  },
+  {
+   "id": "E-027",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which sealer component interferes with resin cement?",
+   "why": "Remove it with ethanol or by etching with 37% phosphoric acid.",
+   "variations": [
+    "If the sealer has eugenol and resin is planned → clean the canal first."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 88",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Silica",
+    "Fluoride",
+    "Calcium",
+    "Eugenol"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is a filler.",
+    "1": "It does not stop setting.",
+    "2": "It does not stop setting."
+   }
+  },
+  {
+   "id": "E-028",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which instrument is contraindicated when cementing a post with resin cement?",
+   "why": "Use injection inside the canal. Lentulo is for conventional cement.",
+   "variations": [
+    "To dry the canal → paper points."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 89–91",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Paper point",
+    "Lentulo spiral",
+    "Injection tip",
+    "Periodontal probe"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It dries the canal.",
+    "2": "It is the correct way to place resin.",
+    "3": "It measures the depth."
+   }
+  },
+  {
+   "id": "E-029",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which method of gutta-percha removal is preferred as conservative?",
+   "why": "A hot plugger removes no dentin and does not disturb the apical seal.",
+   "variations": [
+    "Its disadvantage → it takes more time."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 69–72",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Chemical alone",
+    "Thermal",
+    "Ultrasonic scaler",
+    "End-cutting twist drill"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Solvents are not used alone and cause leakage.",
+    "2": "It is used to loosen metal posts.",
+    "3": "It can perforate the root."
+   }
+  },
+  {
+   "id": "E-030",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which rotary instrument is safe for making post space?",
+   "why": "It has a safe tip that follows the gutta-percha.",
+   "variations": [
+    "Choose a size slightly narrower than the canal."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 74–75",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Flame diamond stone",
+    "End-cutting twist drill",
+    "Football diamond stone",
+    "Gates Glidden drill"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is for tooth preparation.",
+    "1": "It can leave the canal and perforate.",
+    "2": "It is for lingual reduction."
+   }
+  },
+  {
+   "id": "E-031",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "The canal holds a full-length silver point and needs a post. What do you do?",
+   "why": "Leakage results even if a small part is cut.",
+   "variations": [
+    "This applies to previously cemented silver points."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 67",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Remove it and refill with gutta-percha",
+    "Leave it and use a pin",
+    "Shorten it to 5 mm",
+    "Cement the thin post beside the silver point"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The problem stays in the canal.",
+    "2": "Shortening causes leakage.",
+    "3": "There is no room and no seal."
+   }
+  },
+  {
+   "id": "E-032",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What does the positive horizontal stop on the preparation prevent?",
+   "why": "The flat seat stops the post from being driven into the root.",
+   "variations": [
+    "Against rotation → vertical wall or anti-rotation groove."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 81–82",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Rotation of the post",
+    "Leakage at the apex",
+    "Wedging of the post",
+    "Discoloration of the crown"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "A vertical wall or groove prevents it.",
+    "1": "The gutta-percha prevents it.",
+    "3": "It is not related."
+   }
+  },
+  {
+   "id": "E-033",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which is the material of choice for a plastic core build-up?",
+   "why": "It bonds, is tooth colored and can be prepared at once.",
+   "variations": [
+    "Its disadvantages → low strength and microleakage."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 98",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Silver-reinforced glass ionomer",
+    "Zinc phosphate cement",
+    "Composite resin",
+    "Conventional glass ionomer"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not suitable as a core.",
+    "1": "It is a luting cement.",
+    "3": "It is too weak."
+   }
+  },
+  {
+   "id": "E-034",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the problem of a resin-modified glass ionomer core under a ceramic crown?",
+   "why": "It absorbs water and slowly expands.",
+   "variations": [
+    "A core material should be dimensionally stable."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 100",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "It expands and cracks the ceramic",
+    "It dissolves the gutta-percha below it",
+    "It never sets in the mouth",
+    "It corrodes and stains the root"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It has no such effect.",
+    "2": "It does set.",
+    "3": "That is amalgam."
+   }
+  },
+  {
+   "id": "E-035",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "In the Nayyar technique, how far is amalgam condensed into each canal?",
+   "why": "Amalgam in the canals and chamber undercuts holds the core without a post.",
+   "variations": [
+    "Useful when canals are narrow or curved."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 42",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "7–8 mm",
+    "0.5 mm",
+    "To the apex",
+    "2–4 mm"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is too deep.",
+    "1": "It gives no retention.",
+    "2": "The apical seal would be lost."
+   }
+  },
+  {
+   "id": "E-036",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "When is the indirect technique recommended for a custom post?",
+   "why": "An impression is taken and the lab makes the wax pattern.",
+   "variations": [
+    "Direct → resin pattern made in the mouth."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 107–108",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Class I cavity",
+    "Multiple canals",
+    "Single straight canal",
+    "Intact marginal ridges"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "No post is needed.",
+    "2": "Direct technique suits it.",
+    "3": "No post is needed."
+   }
+  },
+  {
+   "id": "E-037",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Why is the plastic dowel moved in and out before the resin sets?",
+   "why": "If it hardens in an undercut it cannot be removed.",
+   "variations": [
+    "Before inserting the resin → lubricate the canal."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 112",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "To improve the color match",
+    "To avoid locking in undercuts",
+    "To speed up the setting",
+    "To remove the smear layer from dentin"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Color is not important here.",
+    "2": "It has no effect on speed.",
+    "3": "That needs irrigation."
+   }
+  },
+  {
+   "id": "E-038",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the main advantage of a fiber post when the tooth is overloaded?",
+   "why": "Failure is less catastrophic, so the tooth can be repaired.",
+   "variations": [
+    "Metal post under overload → root fracture, extraction."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 61",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "The cement dissolves slowly",
+    "The canal becomes wider",
+    "The crown margin becomes shorter",
+    "The post breaks before the root"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is not related.",
+    "1": "This would weaken the tooth.",
+    "2": "It has no effect on the crown."
+   }
+  },
+  {
+   "id": "E-039",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Root-filled premolar with only the buccal wall left.",
+   "why": "One wall is left, so a post is needed.",
+   "variations": [
+    "Anterior → fiber post preferred."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 28–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the number of remaining walls to the class",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Class I",
+    "Class II",
+    "Class III",
+    "Class IV",
+    "Class V"
+   ],
+   "optionKeys": [
+    "4 walls, access only",
+    "3 walls",
+    "2 walls",
+    "1 wall",
+    "0 walls"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "E-040",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Molar with an MOD cavity.",
+   "why": "Buccal and lingual walls are left.",
+   "variations": [
+    "No post if both walls are thick enough."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 28–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the number of remaining walls to the class",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Class I",
+    "Class II",
+    "Class III",
+    "Class IV",
+    "Class V"
+   ],
+   "optionKeys": [
+    "4 walls, access only",
+    "3 walls",
+    "2 walls",
+    "1 wall",
+    "0 walls"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "E-041",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Decoronated canine.",
+   "why": "No wall is left. A post is a must, with a ferrule.",
+   "variations": [
+    "Consider a custom post."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 28–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the number of remaining walls to the class",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Class I",
+    "Class II",
+    "Class III",
+    "Class IV",
+    "Class V"
+   ],
+   "optionKeys": [
+    "4 walls, access only",
+    "3 walls",
+    "2 walls",
+    "1 wall",
+    "0 walls"
+   ],
+   "answer": 4
+  },
+  {
+   "id": "E-042",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Molar with a small access cavity only.",
+   "why": "All walls are present.",
+   "variations": [
+    "Filling material is enough."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 28–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the number of remaining walls to the class",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Class I",
+    "Class II",
+    "Class III",
+    "Class IV",
+    "Class V"
+   ],
+   "optionKeys": [
+    "4 walls, access only",
+    "3 walls",
+    "2 walls",
+    "1 wall",
+    "0 walls"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "E-043",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Premolar with a DO cavity.",
+   "why": "Only one wall is lost.",
+   "variations": [
+    "No post is needed."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 28–35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the number of remaining walls to the class",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Class I",
+    "Class II",
+    "Class III",
+    "Class IV",
+    "Class V"
+   ],
+   "optionKeys": [
+    "4 walls, access only",
+    "3 walls",
+    "2 walls",
+    "1 wall",
+    "0 walls"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "E-044",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Radiolucent and cemented with resin.",
+   "why": "It shows dark on the radiograph.",
+   "variations": [
+    "Its core partner → composite."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slides 33–38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the feature to the post material",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fiber",
+    "Titanium",
+    "Custom cast",
+    "Stainless steel"
+   ],
+   "optionKeys": [
+    "Modulus close to dentin",
+    "Low fracture strength",
+    "One piece post and core",
+    "Needs length and ferrule"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "E-045",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Looks like gutta-percha on x-ray.",
+   "why": "So it is hard to see and hard to remove.",
+   "variations": [
+    "Lecture 8 says avoid it."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slides 33–38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the feature to the post material",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fiber",
+    "Titanium",
+    "Custom cast",
+    "Stainless steel"
+   ],
+   "optionKeys": [
+    "Modulus close to dentin",
+    "Low fracture strength",
+    "One piece post and core",
+    "Needs length and ferrule"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "E-046",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Chosen when little coronal structure is left.",
+   "why": "Post and core do not separate.",
+   "variations": [
+    "Success above 90% after 5 years."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slides 33–38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the feature to the post material",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fiber",
+    "Titanium",
+    "Custom cast",
+    "Stainless steel"
+   ],
+   "optionKeys": [
+    "Modulus close to dentin",
+    "Low fracture strength",
+    "One piece post and core",
+    "Needs length and ferrule"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "E-047",
+   "lec": "E",
+   "fmt": "EMQ",
+   "stem": "Good for thin roots when length is above 8 mm.",
+   "why": "Example: maxillary premolars.",
+   "variations": [
+    "Resin cement increases its retention."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slides 33–38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "group": "E-G",
+   "theme": "Match the feature to the post material",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fiber",
+    "Titanium",
+    "Custom cast",
+    "Stainless steel"
+   ],
+   "optionKeys": [
+    "Modulus close to dentin",
+    "Low fracture strength",
+    "One piece post and core",
+    "Needs length and ferrule"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "E-048",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "List the six features of a successful post and core design.",
+   "why": "Think from the apex up: seal, width, length, stop, wall, margin.",
+   "variations": [
+    "If asked what prevents wedging → horizontal stop.",
+    "If asked what prevents rotation → vertical wall."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 82",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "model": [
+    "Adequate apical seal",
+    "Minimum canal enlargement, no undercuts",
+    "Adequate post length",
+    "Positive horizontal stop to minimize wedging",
+    "Vertical wall to prevent rotation",
+    "Margin of the final restoration on sound tooth"
+   ]
+  },
+  {
+   "id": "E-049",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Compare surgical crown lengthening with orthodontic extrusion.",
+   "why": "Surgery exposes more tooth, while extrusion pulls the root up.",
+   "variations": [
+    "If asked why they are done → to gain a ferrule."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slides 44–45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "model": [
+    "Both decrease the root length",
+    "Surgery increases the crown length; extrusion does not change it",
+    "Surgery: less favorable crown/root ratio, more leverage",
+    "Extrusion: more favorable ratio, so it is preferred"
+   ]
+  },
+  {
+   "id": "E-050",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "List five features of the ideal post system.",
+   "why": "The lecture lists eleven; any five are enough.",
+   "variations": [
+    "Closest to ideal → fiber post."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 43",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "model": [
+    "Physical properties similar to dentin",
+    "Maximum retention with little dentin removal",
+    "Even stress distribution along the root",
+    "Esthetic compatibility",
+    "Minimal stress during placement and cementation",
+    "Good core retention",
+    "Easy retrievability"
+   ]
+  },
+  {
+   "id": "E-051",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "List four indications for a post from lecture 8.",
+   "why": "They are either little tooth or high load.",
+   "variations": [
+    "The post is only to retain the core."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 8 slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "model": [
+    "Less than half of the coronal structure remains",
+    "Tooth supports a canine rise",
+    "Tooth supports most of the incisor guidance",
+    "Borderline tooth that serves in an FPD",
+    "Severe bruxism and clenching"
+   ]
+  },
+  {
+   "id": "E-052",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "List four requirements of a core material.",
+   "why": "The core replaces the lost crown shape and carries load.",
+   "variations": [
+    "Unstable core → crown does not seat."
+   ],
+   "ref": "Restoration of Endodontically Treated Teeth, lecture 4 slide 94",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "model": [
+    "High compressive and tensile strength",
+    "Dimensionally stable",
+    "Ability to bond to tooth structure",
+    "Quick setting and easy manipulation"
+   ]
+  },
+  {
+   "id": "C-001",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What do dentists look for most when choosing a laboratory?",
+   "why": "Quality leads with 95%, then good communication with 53%.",
+   "variations": [
+    "Second most important → good communication."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 3",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Reasonable prices",
+    "Fast turnaround time",
+    "High quality work",
+    "Nearby location"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is third, at 52%.",
+    "1": "It is lower, at 26%.",
+    "3": "It is only 18%."
+   }
+  },
+  {
+   "id": "C-002",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Who is responsible for shade selection?",
+   "why": "Dentist selects, technician matches.",
+   "variations": [
+    "Both share → cleaning and disinfection."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 10–11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "The dentist",
+    "The patient alone",
+    "The manufacturer",
+    "The technician"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The patient gives an opinion.",
+    "2": "It has no role in the case.",
+    "3": "The technician matches the shade."
+   }
+  },
+  {
+   "id": "C-003",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Who is responsible for proper articulation of opposing casts?",
+   "why": "The dentist also trims the interocclusal record.",
+   "variations": [
+    "If asked who mentions turnaround times → the technician."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "The lab manager",
+    "The technician",
+    "The dental assistant",
+    "The dentist"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is not a lab duty.",
+    "1": "The technician uses the articulated casts.",
+    "2": "It is not named in the lecture."
+   }
+  },
+  {
+   "id": "C-004",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Through which point should the interocclusal record be trimmed?",
+   "why": "Then you can see that both casts are fully seated and stable.",
+   "variations": [
+    "Only after trimming can you check stability."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Central fossae",
+    "Buccal cusp tips",
+    "Lingual cusp slopes",
+    "Gingival margins"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "You could not see the seating.",
+    "2": "You could not see the seating.",
+    "3": "This leaves too much record."
+   }
+  },
+  {
+   "id": "C-005",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What does the lab do right after rinsing an incoming impression?",
+   "why": "Rinse, disinfect, rinse again, add the annotated form.",
+   "variations": [
+    "Why the second rinse → to remove the disinfectant."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Label the bag",
+    "Disinfect it",
+    "Add the form",
+    "Pour it in stone"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Labeling is for outgoing items.",
+    "2": "This is the last step.",
+    "3": "Pouring comes after disinfection."
+   }
+  },
+  {
+   "id": "C-006",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is the final step for an item leaving the laboratory?",
+   "why": "Clean and disinfect, rinse with diluted mouthwash, bag, label.",
+   "variations": [
+    "Incoming items end with → the annotated form."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Rinse with water",
+    "Disinfect the surface",
+    "Add tray adhesive",
+    "Label the plastic bag"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It comes before bagging.",
+    "1": "It is the first step.",
+    "2": "It is not part of the process."
+   }
+  },
+  {
+   "id": "C-007",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "A technician finds an error halfway through the work. What should he do?",
+   "why": "The error must be corrected where it occurred.",
+   "variations": [
+    "If the substructure does not support porcelain → remake."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 15–16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Stop and return to the faulty step",
+    "Send it and wait for a complaint",
+    "Continue and correct it at the end",
+    "Hide it with extra porcelain"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "This wastes the visit.",
+    "2": "The error grows with each step.",
+    "3": "It leads to overcontour or weakness."
+   }
+  },
+  {
+   "id": "C-008",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What does \"If you can’t see it, you can’t wax it\" refer to?",
+   "why": "An unclear margin cannot be reproduced by the technician.",
+   "variations": [
+    "A clear margin needs → good preparation and accurate impression."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Centric occlusal contacts",
+    "Pontic design",
+    "Preparation margins",
+    "Shade tabs"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "They are checked with paper.",
+    "1": "It is written on the form.",
+    "3": "It is about color."
+   }
+  },
+  {
+   "id": "C-009",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The metal–porcelain junction of the framework is too far facially. What will happen?",
+   "why": "The metal is visible and spoils the appearance.",
+   "variations": [
+    "When to correct it → at clinical evaluation, before porcelain."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "The shade will be lighter",
+    "The pontic will fracture",
+    "Metal will show",
+    "The crown will be loose"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Metal makes it darker.",
+    "1": "It is not the direct result.",
+    "3": "Retention is not affected."
+   }
+  },
+  {
+   "id": "C-010",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is a work authorization form?",
+   "why": "It details the work and specifies the materials.",
+   "variations": [
+    "Who signs it → the dentist."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "A signed written order to the lab",
+    "A consent signed by the patient",
+    "A warranty from the technician",
+    "A receipt for the lab payment by the clinic"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is a different document.",
+    "2": "It comes from the dentist, not the lab.",
+    "3": "It is not a financial paper."
+   }
+  },
+  {
+   "id": "C-011",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Too wide a soldering gap leads to:",
+   "why": "Wide solder shrinks more and pulls the parts.",
+   "variations": [
+    "Correct gap → narrow."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Better solder flow",
+    "A lighter framework",
+    "A stronger and stiffer connector",
+    "Distortion during soldering"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Flow needs a narrow gap.",
+    "1": "Weight is not the issue.",
+    "2": "A wide gap is weaker."
+   }
+  },
+  {
+   "id": "C-012",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which records help the lab with tooth length, form and midline?",
+   "why": "The third helpful record is the provisional restoration.",
+   "variations": [
+    "Digital images also help with shade and incisal position."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Periodontal chart and probing",
+    "Diagnostic wax-up and photos",
+    "Medical history and blood tests",
+    "Panoramic radiograph only"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is about the gingiva.",
+    "2": "It is about general health.",
+    "3": "It shows bone and roots."
+   }
+  },
+  {
+   "id": "C-013",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "List six items on the work authorization form.",
+   "why": "There are seven in the figure; any six are enough.",
+   "variations": [
+    "Definition → signed written order from dentist to lab."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [],
+   "model": [
+    "Type of the restoration",
+    "Date",
+    "Shade",
+    "Pontic design",
+    "Connector design",
+    "Occlusal scheme",
+    "Material"
+   ]
+  },
+  {
+   "id": "C-014",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "List the responsibilities of the dentist and of the technician.",
+   "why": "Learn the pair selection and matching.",
+   "variations": [
+    "Articulation → dentist."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 10–11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [],
+   "model": [
+    "Dentist: written instructions",
+    "Dentist: accurate impressions, casts and crown margins",
+    "Dentist: shade selection",
+    "Technician: fabrication of the prosthesis",
+    "Technician: shade matching",
+    "Technician: turnaround times",
+    "Both: cleaning and disinfection"
+   ]
+  },
+  {
+   "id": "C-015",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Give the lab steps for incoming and outgoing items.",
+   "why": "Incoming ends with a form, outgoing ends with a label.",
+   "variations": [
+    "Aim → prevention of disease transmission."
+   ],
+   "ref": "Communication with the Dental Laboratory, slide 12–13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [],
+   "model": [
+    "Incoming: rinse → disinfect → rinse again → add the annotated form",
+    "Outgoing: clean and disinfect → rinse, dilute with mouthwash → place in plastic bag → label the bag"
+   ]
+  },
+  {
+   "id": "F-001",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is a long span FPD?",
+   "why": "Short = one tooth. Long = more than one.",
+   "variations": [
+    "Long span → more deflection."
+   ],
+   "ref": "FPD Design Strategies, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "A bridge that has only one abutment",
+    "One missing tooth only",
+    "More than one missing tooth",
+    "A bridge longer than 5 mm"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "This is a cantilever.",
+    "1": "This is a short span.",
+    "3": "The lecture counts teeth, not mm."
+   }
+  },
+  {
+   "id": "F-002",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "How many units has an FPD with two abutments and two pontics?",
+   "why": "Units = retainers + pontics.",
+   "variations": [
+    "Three-unit FPD → two retainers and one pontic."
+   ],
+   "ref": "FPD Design Strategies, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "4 units",
+    "6 units",
+    "3 units",
+    "2 units"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "This is too many.",
+    "2": "This is one pontic with two retainers.",
+    "3": "Only the pontics were counted."
+   }
+  },
+  {
+   "id": "F-003",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which pontic design is crossed out on the slide?",
+   "why": "It covers the ridge with a concave surface, so it cannot be cleaned.",
+   "variations": [
+    "Pontic with no ridge contact → hygienic (sanitary)."
+   ],
+   "ref": "FPD Design Strategies, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Ovate",
+    "Hygienic",
+    "Modified ridge lap",
+    "Saddle (ridge lap)"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is accepted.",
+    "1": "It is accepted.",
+    "2": "It is accepted."
+   }
+  },
+  {
+   "id": "F-004",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is the optimum crown-to-root ratio?",
+   "why": "The root should be longer than the crown.",
+   "variations": [
+    "Accept 1:1 when → opposing a removable denture."
+   ],
+   "ref": "FPD Design Strategies, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "3:2",
+    "2:3",
+    "2:1",
+    "1:1"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The crown is longer than the root.",
+    "2": "This is poor.",
+    "3": "This is the minimum."
+   }
+  },
+  {
+   "id": "F-005",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which root form gives the best support?",
+   "why": "Spread roots share the load over a wider area.",
+   "variations": [
+    "For anterior teeth → a curved root is better than a straight conical root."
+   ],
+   "ref": "FPD Design Strategies, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Convergent roots",
+    "Widely divergent multi-roots",
+    "Fused roots",
+    "Single straight conical root"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They resist leverage poorly.",
+    "2": "They resist leverage poorly.",
+    "3": "It gives poor support."
+   }
+  },
+  {
+   "id": "F-006",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Three pontics replace one pontic. How much does the deflection increase?",
+   "why": "3 × 3 × 3 = 27.",
+   "variations": [
+    "Two pontics → 8."
+   ],
+   "ref": "FPD Design Strategies, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "9 times",
+    "18 times",
+    "3 times",
+    "27 times"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "This is the square.",
+    "1": "This is for two pontics.",
+    "2": "Deflection is cubed, not direct."
+   }
+  },
+  {
+   "id": "F-007",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "When pontics flex in a long span, the secondary retainers are placed in:",
+   "why": "The middle goes down and the ends lift.",
+   "variations": [
+    "So the secondary retainer needs → strong retention."
+   ],
+   "ref": "FPD Design Strategies, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Tension",
+    "Compression",
+    "Rotation",
+    "Shear only"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is on the primary side.",
+    "2": "It is not what the slide states.",
+    "3": "It is not what the slide states."
+   }
+  },
+  {
+   "id": "F-008",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Why does replacing maxillary incisors create a torque problem?",
+   "why": "The curved arch makes the pontics act as a lever arm.",
+   "variations": [
+    "The solution → strong terminal abutments such as canines."
+   ],
+   "ref": "FPD Design Strategies, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "The canines erupt too early",
+    "Upper incisors have more than one root",
+    "Pontics lie outside the abutment axis",
+    "The palate has no bone support"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not related.",
+    "1": "They have one root.",
+    "3": "It is not the reason."
+   }
+  },
+  {
+   "id": "F-009",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is long centric?",
+   "why": "It averages 0.5–1 mm and lets the jaw close freely.",
+   "variations": [
+    "Another name → wide centric, freedom in centric."
+   ],
+   "ref": "FPD Design Strategies, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "A longer cusp on the working side in lateral movement",
+    "A deeper bite after the bridge",
+    "A flat area between CR and maximum intercuspation",
+    "A contact on the balancing side"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not about cusp length.",
+    "1": "The vertical dimension does not change.",
+    "3": "This is an interference."
+   }
+  },
+  {
+   "id": "F-010",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "About how much force do opposing natural teeth exert?",
+   "why": "Dentures give much less, so a borderline abutment may be accepted.",
+   "variations": [
+    "Bruxism → rigid design, extra abutments, broader tables."
+   ],
+   "ref": "FPD Design Strategies, slide 24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "150 lbs",
+    "1500 lbs",
+    "26 lbs",
+    "15 lbs"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is far too high.",
+    "2": "It is far too low.",
+    "3": "It is far too low."
+   }
+  },
+  {
+   "id": "F-011",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What does \"pink aesthetics\" mean?",
+   "why": "Pink is gingiva, white is the restoration.",
+   "variations": [
+    "Midline and smile line → macroesthetics."
+   ],
+   "ref": "FPD Design Strategies, slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "The shade of the ceramic crown",
+    "The metal collar",
+    "The color of the lips",
+    "The gingival architecture"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is white aesthetics.",
+    "1": "It should be hidden.",
+    "2": "It belongs to the face."
+   }
+  },
+  {
+   "id": "F-012",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which bridge has all connectors rigid?",
+   "why": "Stress is even and it is easy to make.",
+   "variations": [
+    "Its disadvantage → optimum retention is needed on both retainers."
+   ],
+   "ref": "FPD Design Strategies, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Cantilever only",
+    "Fixed-fixed",
+    "Fixed-movable",
+    "Telescopic"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is held from one end.",
+    "2": "It has one non-rigid joint.",
+    "3": "It has a two-part retainer."
+   }
+  },
+  {
+   "id": "F-013",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which case is an indication for a fixed-movable bridge?",
+   "why": "The other indication is a pier abutment.",
+   "variations": [
+    "Advantages → stress breaking, preserves the pulp."
+   ],
+   "ref": "FPD Design Strategies, slide 30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Doubtful periodontal support",
+    "Tilted abutment",
+    "Missing all four incisors",
+    "Heavy occlusal stress"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Fixed-fixed is indicated.",
+    "2": "This needs a complex bridge.",
+    "3": "It is not listed as a reason."
+   }
+  },
+  {
+   "id": "F-014",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Why is the non-rigid connector placed distal to the pier?",
+   "why": "The natural mesial movement pushes the key into the keyway.",
+   "variations": [
+    "If placed mesially → the key unseats."
+   ],
+   "ref": "FPD Design Strategies, slide 33–34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "It is easier to polish there",
+    "Distal drift opens the joint",
+    "It hides the metal from view",
+    "Mesial drift seats the key"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is not the reason.",
+    "1": "Teeth drift mesially.",
+    "2": "It is not the reason."
+   }
+  },
+  {
+   "id": "F-015",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which is a correct use of an anterior cantilever?",
+   "why": "The canine is strong and the lateral takes light load.",
+   "variations": [
+    "Posterior use → from splinted abutments."
+   ],
+   "ref": "FPD Design Strategies, slide 35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Lateral incisor from the canine",
+    "Canine from the central incisor",
+    "Canine from the lateral incisor",
+    "Two centrals from one lateral"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "The load on the canine is heavy.",
+    "2": "The lateral is too weak.",
+    "3": "One weak abutment for two teeth."
+   }
+  },
+  {
+   "id": "F-016",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What 10-year survival did cantilever FPDs show in the review?",
+   "why": "Survival means it is still in the mouth. Success means without complications.",
+   "variations": [
+    "Number of studies → 13."
+   ],
+   "ref": "FPD Design Strategies, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "63.0%",
+    "40.5%",
+    "81.8%",
+    "95.2%"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "This is the success rate.",
+    "1": "It is not in the slide.",
+    "3": "It is not in the slide."
+   }
+  },
+  {
+   "id": "F-017",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which bridge needs splinted abutments?",
+   "why": "Examples: missing canine, or central with lateral.",
+   "variations": [
+    "Two basic designs in one → compound."
+   ],
+   "ref": "FPD Design Strategies, slide 40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Resin-bonded",
+    "Simple fixed-fixed",
+    "Complex",
+    "Hybrid"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It uses little preparation.",
+    "1": "One abutment each side is enough.",
+    "3": "It joins FPD and RPD features."
+   }
+  },
+  {
+   "id": "F-018",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Why are double abutments not needed when mandibular incisors are missing?",
+   "why": "In the maxilla the lever arm is worse, so premolars are often added.",
+   "variations": [
+    "Maxilla with slight curve and large canines → premolars may be omitted."
+   ],
+   "ref": "FPD Design Strategies, slide 40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "The forces are less destructive",
+    "The incisors have long roots",
+    "The canine is always splinted to molars",
+    "The arch has no curvature"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "They are missing.",
+    "2": "It is not splinted here.",
+    "3": "The arch still curves."
+   }
+  },
+  {
+   "id": "F-019",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which Misch class replaces crown and soft tissue with a fixed prosthesis?",
+   "why": "FP3 has pink material for lost gingiva.",
+   "variations": [
+    "RP4 → implants only. RP5 → implants and soft tissue."
+   ],
+   "ref": "FPD Design Strategies, slide 43–45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "RP5",
+    "FP1",
+    "FP2",
+    "FP3"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is removable.",
+    "1": "Crown only.",
+    "2": "Crown and part of the root."
+   }
+  },
+  {
+   "id": "F-020",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What differs between All-on-4 and All-on-6?",
+   "why": "\"All\" is the whole prosthesis; the number is the implants.",
+   "variations": [
+    "X → decided by doctor and patient."
+   ],
+   "ref": "FPD Design Strategies, slide 46",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Material of the teeth",
+    "Number of implants",
+    "Age of the patient",
+    "Type of the opposing jaw"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is not in the name.",
+    "2": "It is not in the name.",
+    "3": "It is not in the name."
+   }
+  },
+  {
+   "id": "F-021",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is a telescopic bridge used for?",
+   "why": "The molar retainer is made in two parts to allow a common path.",
+   "variations": [
+    "Best option for tilted teeth → orthodontic uprighting."
+   ],
+   "ref": "FPD Design Strategies, slide 59",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Shallow palates",
+    "Tilted abutments",
+    "Deep caries only",
+    "Single missing incisors"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is not related.",
+    "2": "Caries is treated first.",
+    "3": "Resin-bonded is simpler."
+   }
+  },
+  {
+   "id": "F-022",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What ideal taper is given for cohesive preparations?",
+   "why": "Nearly parallel walls hold the crown by friction.",
+   "variations": [
+    "Ferrule in this preparation → 1.5–2 mm."
+   ],
+   "ref": "FPD Design Strategies, slide 65",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "30–40 degrees",
+    "0 degrees",
+    "16–25 degrees",
+    "6–10 degrees"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "There would be no retention.",
+    "1": "It would not seat.",
+    "2": "It reduces retention."
+   }
+  },
+  {
+   "id": "F-023",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which feature belongs to adhesive preparations?",
+   "why": "Sharp corners crack ceramic, and bonding needs enamel.",
+   "variations": [
+    "Examples → veneers, inlays, onlays, tabletops."
+   ],
+   "ref": "FPD Design Strategies, slide 66",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Rounded internal angles",
+    "Removal of all undercuts",
+    "Boxes and grooves",
+    "Long parallel walls"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Undercuts are blocked out with resin.",
+    "2": "They are cohesive features.",
+    "3": "They are cohesive features."
+   }
+  },
+  {
+   "id": "F-024",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which is a contraindication for a resin-bonded bridge?",
+   "why": "It needs enough enamel and crown height for bonding.",
+   "variations": [
+    "Others → thin teeth, long span, bruxism, deep overbite."
+   ],
+   "ref": "FPD Design Strategies, slide 68",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Periodontal splinting",
+    "Caries-free abutment",
+    "Short clinical crown",
+    "Single missing incisor"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is an indication.",
+    "1": "It is a requirement.",
+    "3": "It is an indication."
+   }
+  },
+  {
+   "id": "F-025",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is a disadvantage of the resin-bonded bridge?",
+   "why": "It may debond, but it can be rebonded.",
+   "variations": [
+    "Another one → no alignment or space correction."
+   ],
+   "ref": "FPD Design Strategies, slide 69",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Pulp exposure",
+    "Longer chair time needed",
+    "Uncertain longevity",
+    "Deep margins"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Preparation stays in enamel.",
+    "1": "Time is reduced.",
+    "3": "Margins are supragingival."
+   }
+  },
+  {
+   "id": "F-026",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which resin-bonded design has perforations in the metal?",
+   "why": "The slide drawing shows holes in the Rochette wings.",
+   "variations": [
+    "Both are types by technique of making the framework."
+   ],
+   "ref": "FPD Design Strategies, slide 71",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Rochette",
+    "Virginia",
+    "Maryland",
+    "Tin plating"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is a different surface design.",
+    "2": "It is etched, without holes.",
+    "3": "It uses a plated layer."
+   }
+  },
+  {
+   "id": "F-027",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "The ridge is severely resorbed in the front. Which option is acceptable?",
+   "why": "Lost tissue must be rebuilt or replaced with pink base.",
+   "variations": [
+    "Minimal resorption → FPD with gum-fitted pontics."
+   ],
+   "ref": "FPD Design Strategies, slide 88",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Cantilever from one lateral",
+    "Conventional three-unit FPD only",
+    "Resin-bonded bridge",
+    "RPD or surgical reconstruction"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is weak and leaves the defect.",
+    "1": "It cannot replace lost tissue.",
+    "2": "It cannot replace lost tissue."
+   }
+  },
+  {
+   "id": "F-028",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "The pontic is rigidly connected from one end only.",
+   "why": "Also called free-end or suspended.",
+   "variations": [
+    "Contraindicated with weak abutments."
+   ],
+   "ref": "FPD Design Strategies, slide 30–41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the bridge to its definition",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fixed-movable",
+    "Cantilever",
+    "Compound",
+    "Hybrid",
+    "Complex"
+   ],
+   "optionKeys": [
+    "Non-rigid joint",
+    "One end",
+    "Two basic designs",
+    "FPD and RPD",
+    "Splinted abutments"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "F-029",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Allows limited movement at one joint.",
+   "why": "It breaks the stress.",
+   "variations": [
+    "Used with pier and tilted abutments."
+   ],
+   "ref": "FPD Design Strategies, slide 30–41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the bridge to its definition",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fixed-movable",
+    "Cantilever",
+    "Compound",
+    "Hybrid",
+    "Complex"
+   ],
+   "optionKeys": [
+    "Non-rigid joint",
+    "One end",
+    "Two basic designs",
+    "FPD and RPD",
+    "Splinted abutments"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "F-030",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Combines two or more features of basic designs.",
+   "why": "Example: fixed-fixed and cantilever.",
+   "variations": [
+    "Advantage: replace only the failed part."
+   ],
+   "ref": "FPD Design Strategies, slide 30–41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the bridge to its definition",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fixed-movable",
+    "Cantilever",
+    "Compound",
+    "Hybrid",
+    "Complex"
+   ],
+   "optionKeys": [
+    "Non-rigid joint",
+    "One end",
+    "Two basic designs",
+    "FPD and RPD",
+    "Splinted abutments"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "F-031",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Combines elements of fixed and removable designs.",
+   "why": "It replaces teeth and lost tissue.",
+   "variations": [
+    "Zarb described the first one in 1985."
+   ],
+   "ref": "FPD Design Strategies, slide 30–41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the bridge to its definition",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fixed-movable",
+    "Cantilever",
+    "Compound",
+    "Hybrid",
+    "Complex"
+   ],
+   "optionKeys": [
+    "Non-rigid joint",
+    "One end",
+    "Two basic designs",
+    "FPD and RPD",
+    "Splinted abutments"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "F-032",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Needs splinted abutments to restore the space.",
+   "why": "Example: missing canine.",
+   "variations": [
+    "It is about abutments, not joints."
+   ],
+   "ref": "FPD Design Strategies, slide 30–41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the bridge to its definition",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Fixed-movable",
+    "Cantilever",
+    "Compound",
+    "Hybrid",
+    "Complex"
+   ],
+   "optionKeys": [
+    "Non-rigid joint",
+    "One end",
+    "Two basic designs",
+    "FPD and RPD",
+    "Splinted abutments"
+   ],
+   "answer": 4
+  },
+  {
+   "id": "F-033",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Grooves cut to block rotation.",
+   "why": "Mechanical retention.",
+   "variations": [
+    "Example: PFM crown."
+   ],
+   "ref": "FPD Design Strategies, slide 65–66",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the feature to the type of preparation",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cohesive",
+    "Adhesive"
+   ],
+   "optionKeys": [
+    "Shape holds it",
+    "Bond holds it"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "F-034",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Margins follow the defect to save enamel.",
+   "why": "Enamel gives the best bond.",
+   "variations": [
+    "Example: onlay."
+   ],
+   "ref": "FPD Design Strategies, slide 65–66",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the feature to the type of preparation",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cohesive",
+    "Adhesive"
+   ],
+   "optionKeys": [
+    "Shape holds it",
+    "Bond holds it"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "F-035",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Undercuts blocked out with flowable composite.",
+   "why": "No need to cut more tooth.",
+   "variations": [
+    "It is minimally invasive."
+   ],
+   "ref": "FPD Design Strategies, slide 65–66",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the feature to the type of preparation",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cohesive",
+    "Adhesive"
+   ],
+   "optionKeys": [
+    "Shape holds it",
+    "Bond holds it"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "F-036",
+   "lec": "F",
+   "fmt": "EMQ",
+   "stem": "Heavy chamfer or shoulder with long walls.",
+   "why": "The crown sits flat on a ledge.",
+   "variations": [
+    "Example: all-metal crown."
+   ],
+   "ref": "FPD Design Strategies, slide 65–66",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "group": "F-G",
+   "theme": "Match the feature to the type of preparation",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Cohesive",
+    "Adhesive"
+   ],
+   "optionKeys": [
+    "Shape holds it",
+    "Bond holds it"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "F-037",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Give the definition, two indications and two advantages of the fixed-movable bridge.",
+   "why": "Also called non-rigid FPD.",
+   "variations": [
+    "Connector position → distal to the pier."
+   ],
+   "ref": "FPD Design Strategies, slide 30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "model": [
+    "Allows limited movement at one joint between pontic and retainer",
+    "Indications: tilted abutments, pier abutments",
+    "Advantages: stress breaking, preserves the pulp of the tilted abutment"
+   ]
+  },
+  {
+   "id": "F-038",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "List four indications or conditions for a resin-bonded bridge and three contraindications.",
+   "why": "It depends on enamel and low force.",
+   "variations": [
+    "Advantage → no provisional is needed."
+   ],
+   "ref": "FPD Design Strategies, slide 68–69",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "model": [
+    "Maxillary or mandibular incisor replacement",
+    "Single posterior tooth",
+    "Periodontal splint",
+    "Caries-free abutment with significant crown length",
+    "Contraindicated: insufficient enamel or short crown",
+    "Contraindicated: long span",
+    "Contraindicated: parafunction or deep overbite"
+   ]
+  },
+  {
+   "id": "F-039",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Compare cohesive and adhesive preparations.",
+   "why": "One is held by shape, the other by bond.",
+   "variations": [
+    "Foundation of minimally invasive dentistry → adhesive."
+   ],
+   "ref": "FPD Design Strategies, slide 65–66",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "model": [
+    "Cohesive: relies on mechanical shape; 6–10° taper, long walls, grooves, definite finish line",
+    "Example: PFM and all-metal crowns",
+    "Adhesive: relies on bonding; defect-driven, maximum enamel, rounded angles, block-out",
+    "Example: veneers, inlays, onlays, tabletops"
+   ]
+  },
+  {
+   "id": "F-040",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "List five factors for a successful FPD design.",
+   "why": "They protect the tooth, the gingiva and the material.",
+   "variations": [
+    "Do not mix them with the factors of abutment selection."
+   ],
+   "ref": "FPD Design Strategies, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "model": [
+    "Biologic considerations",
+    "Retention and resistance form",
+    "Structural durability",
+    "Marginal integrity",
+    "Preservation of the periodontium"
+   ]
+  },
+  {
+   "id": "F-041",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "List three advantages and two disadvantages of the cantilever bridge.",
+   "why": "One end means less cutting but more leverage.",
+   "variations": [
+    "Contraindications → heavy stress, weak abutments."
+   ],
+   "ref": "FPD Design Strategies, slide 35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "model": [
+    "Excellent esthetics",
+    "Conservative",
+    "Reduces cost",
+    "Disadvantage: less retentive and resistant",
+    "Disadvantage: stress concentration and periodontal breakdown"
+   ]
+  },
+  {
+   "id": "T-001",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What is the first thing evaluated at clinical try-in?",
+   "why": "A tight contact stops seating and makes everything else look wrong.",
+   "variations": [
+    "Second → marginal integrity and internal fit."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Centric occlusion",
+    "Shade matching",
+    "Proximal contacts",
+    "Surface glazing"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is fourth.",
+    "1": "It is near the end.",
+    "3": "It is the last step."
+   }
+  },
+  {
+   "id": "T-002",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What is checked in the framework stage but not in the bisque stage?",
+   "why": "Cutback is the space left in the metal for porcelain.",
+   "variations": [
+    "Also at this stage → interocclusal clearance."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 2–3",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Amount of cutback",
+    "Occlusal contacts in porcelain",
+    "Pontic tissue contact",
+    "Shade and texture"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It needs porcelain.",
+    "2": "It is listed for the bisque stage.",
+    "3": "It needs porcelain."
+   }
+  },
+  {
+   "id": "T-003",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "When should the preclinical try-in be done?",
+   "why": "You check the work on the cast against your prescription.",
+   "variations": [
+    "Look inside for → voids and nodules."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "After the final glazing",
+    "One hour after the impression",
+    "During the final cementation visit itself",
+    "At least one day before the visit"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is too late to add porcelain.",
+    "1": "There is no restoration yet.",
+    "2": "It is too late to correct."
+   }
+  },
+  {
+   "id": "T-004",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "A PFM crown with contact in metal has an open proximal contact. How is it corrected?",
+   "why": "Metal contact is corrected with solder.",
+   "variations": [
+    "Ceramic contact → add porcelain."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Add cement",
+    "Add solder",
+    "Add wax",
+    "Add composite"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It does not build contact.",
+    "2": "It is only a pattern material.",
+    "3": "It will not last on metal."
+   }
+  },
+  {
+   "id": "T-005",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Which material shows internal binding points?",
+   "why": "Where the film is thin, the casting touches.",
+   "variations": [
+    "Others → disclosing wax, powdered spray, rouge."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Shimstock foil between teeth",
+    "Elastomeric fit checker",
+    "Shade tab",
+    "Unwaxed floss"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It checks occlusal contacts.",
+    "2": "It checks color.",
+    "3": "It checks proximal contacts."
+   }
+  },
+  {
+   "id": "T-006",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "The explorer catches in one direction only and the margin is overextended. What is done?",
+   "why": "It is a positive defect, so it can be reduced.",
+   "variations": [
+    "If the margin is damaged → remake."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Add solder to the margin and polish",
+    "Cement and polish later",
+    "Remake at once",
+    "Adjust with a stone at slow speed"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Nothing is missing here.",
+    "1": "The defect would stay.",
+    "2": "This is for open margins."
+   }
+  },
+  {
+   "id": "T-007",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "The margin is short and open. What is done?",
+   "why": "It is a negative defect; nothing can be added.",
+   "variations": [
+    "It needs → an additional visit."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Remake with a new impression",
+    "Burnish the metal margin",
+    "Reduce it with a rubber wheel",
+    "Fill the gap with cement"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It cannot close a true gap.",
+    "2": "It makes the gap larger.",
+    "3": "Cement dissolves."
+   }
+  },
+  {
+   "id": "T-008",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Which can keep a good crown from seating fully?",
+   "why": "Other causes: tissue on the margin, tight contact, thick tissue under a pontic.",
+   "variations": [
+    "First thing to do → clean the preparation."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "A narrow embrasure",
+    "Tripoded occlusal contacts",
+    "Remaining temporary cement",
+    "A smooth intaglio"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It affects cleaning.",
+    "1": "It is an occlusal goal.",
+    "3": "It helps seating."
+   }
+  },
+  {
+   "id": "T-009",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "A framework rocks and a nodule is found inside. What is done?",
+   "why": "Correct the cause first.",
+   "variations": [
+    "If the inter-abutment relation changed → section and solder."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 14–15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Remake at once",
+    "Add solder",
+    "Grind the nodule",
+    "Section the framework"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The cause is simple to remove.",
+    "1": "Nothing is missing.",
+    "3": "It is for a changed abutment relation."
+   }
+  },
+  {
+   "id": "T-010",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Where should the FPD be sectioned?",
+   "why": "It gives strong, equal surfaces for the solder.",
+   "variations": [
+    "Choose the connector by → location, size and access."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 15–16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Through the center of the connector",
+    "Through the middle part of the pontic",
+    "Close to the retainer margin",
+    "At the thinnest retainer wall"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It destroys the pontic.",
+    "2": "It may damage the margin.",
+    "3": "It destroys the retainer."
+   }
+  },
+  {
+   "id": "T-011",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What happens if the solder gap surfaces are not parallel?",
+   "why": "Uneven solder shrinks unevenly.",
+   "variations": [
+    "Too small gap → internal void. Too large → weak connector."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Stronger joint",
+    "Better flow",
+    "Lighter color",
+    "Distortion"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "The joint is uneven.",
+    "1": "Flow needs an even gap.",
+    "2": "It is not related."
+   }
+  },
+  {
+   "id": "T-012",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Which is true about pre-porcelain solder?",
+   "why": "Porcelain is fired after soldering, so the joint must survive the heat.",
+   "variations": [
+    "Three needs → high fusion, sag resistance, bonding."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "It should prevent porcelain bonding",
+    "It fuses above the porcelain temperature",
+    "It should sag in the furnace",
+    "It fuses below the porcelain temperature"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It must allow bonding.",
+    "2": "It must be sag resistant.",
+    "3": "It would melt during firing."
+   }
+  },
+  {
+   "id": "T-013",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "A zirconia FPD rocks and adjustment does not help. What is done?",
+   "why": "Section and solder is only for metal.",
+   "variations": [
+    "This is a common trap with metal FPDs."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Section and solder it",
+    "Remake it",
+    "Bend it to fit",
+    "Reline it with resin"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It can not be cut and reconnected.",
+    "2": "Zirconia does not bend.",
+    "3": "It is not in the lecture."
+   }
+  },
+  {
+   "id": "T-014",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "A full metal crown is under occlusion. What is done?",
+   "why": "You cannot add metal to the occlusal surface.",
+   "variations": [
+    "Porcelain in bisque stage → add porcelain."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Grind the opposing tooth",
+    "Glaze it again",
+    "Add porcelain",
+    "Remake it"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It makes the gap larger.",
+    "1": "Glaze does not add height.",
+    "2": "It has no porcelain."
+   }
+  },
+  {
+   "id": "T-015",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Where should centric contacts not be placed in a PFM crown?",
+   "why": "The junction is weak, so evaluate the contacts in relation to it.",
+   "variations": [
+    "Ideal contacts → tripoded."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 26 and 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "On the metal–porcelain junction",
+    "On the marginal ridge",
+    "On the metal surface",
+    "On the porcelain occlusal surface"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Cusp to ridge is accepted.",
+    "2": "It is accepted.",
+    "3": "It is accepted."
+   }
+  },
+  {
+   "id": "T-016",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "How do occlusal contacts show on sandblasted metal?",
+   "why": "The contact polishes the matte surface; grind the mark.",
+   "variations": [
+    "Extensive adjustment needed → remount."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "As white powder",
+    "As deep cracks",
+    "As shiny marks",
+    "As black dots"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is spray.",
+    "1": "Cracks mean damage.",
+    "3": "It is articulating paper."
+   }
+  },
+  {
+   "id": "T-017",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What does an overcontoured gingival third cause?",
+   "why": "The bulge traps plaque near the gingiva.",
+   "variations": [
+    "What to do → reshape and re-polish."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Lighter shade",
+    "Short incisal edge",
+    "Periodontal disease",
+    "Open proximal contact"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not related.",
+    "1": "It is an incisal problem.",
+    "3": "It is a proximal problem."
+   }
+  },
+  {
+   "id": "T-018",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "Which is correct about glazing?",
+   "why": "After glazing, polish the metal collar.",
+   "variations": [
+    "Who applies the stain → dentist or technician."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Do not glaze under vacuum",
+    "Glaze before adding stains",
+    "Glaze the metal collar only",
+    "Glaze before the bisque try-in"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Stains are applied before glazing.",
+    "2": "The collar is polished.",
+    "3": "Glazing is the final firing."
+   }
+  },
+  {
+   "id": "T-019",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What is the last step before final cementation?",
+   "why": "Recheck contacts, fit, stability, occlusion and shade, then the patient agrees.",
+   "variations": [
+    "After cementation a change means → remake."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Section one of the connectors",
+    "Take a new impression",
+    "Add more stain",
+    "Confirm with the patient"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is for a rocking FPD.",
+    "1": "It is only for a remake.",
+    "2": "Staining is before glazing."
+   }
+  },
+  {
+   "id": "T-020",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "What does metal try-in for implant FPDs depend on?",
+   "why": "Single or multiple, screw or cement retained.",
+   "variations": [
+    "The same sequence of checks still applies."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Age and sex of the patient",
+    "Number of units and type of retention",
+    "Type of the impression tray",
+    "Shade, texture and glaze of the crown"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They are not in the slide.",
+    "2": "It is an earlier step.",
+    "3": "They come later."
+   }
+  },
+  {
+   "id": "T-021",
+   "lec": "T",
+   "fmt": "EMQ",
+   "stem": "High contact on bisque porcelain.",
+   "why": "Supra-occlusion is reduced.",
+   "variations": [
+    "Easy to correct before glazing."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 7, 12, 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "group": "T-G",
+   "theme": "Match the problem to its correction",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Adjust by grinding",
+    "Add porcelain",
+    "Add solder",
+    "Remake"
+   ],
+   "optionKeys": [
+    "Something extra",
+    "Bisque stage",
+    "Metal contact",
+    "Cannot be added"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "T-022",
+   "lec": "T",
+   "fmt": "EMQ",
+   "stem": "Bisque crown out of occlusion.",
+   "why": "Porcelain can still be added.",
+   "variations": [
+    "After glazing it is harder."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 7, 12, 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "group": "T-G",
+   "theme": "Match the problem to its correction",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Adjust by grinding",
+    "Add porcelain",
+    "Add solder",
+    "Remake"
+   ],
+   "optionKeys": [
+    "Something extra",
+    "Bisque stage",
+    "Metal contact",
+    "Cannot be added"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "T-023",
+   "lec": "T",
+   "fmt": "EMQ",
+   "stem": "Open proximal contact in metal.",
+   "why": "Metal is built with solder.",
+   "variations": [
+    "In porcelain → add porcelain."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 7, 12, 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "group": "T-G",
+   "theme": "Match the problem to its correction",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Adjust by grinding",
+    "Add porcelain",
+    "Add solder",
+    "Remake"
+   ],
+   "optionKeys": [
+    "Something extra",
+    "Bisque stage",
+    "Metal contact",
+    "Cannot be added"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "T-024",
+   "lec": "T",
+   "fmt": "EMQ",
+   "stem": "Open margin on a cast crown.",
+   "why": "A negative defect cannot be filled.",
+   "variations": [
+    "Take a new impression."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 7, 12, 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "group": "T-G",
+   "theme": "Match the problem to its correction",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Adjust by grinding",
+    "Add porcelain",
+    "Add solder",
+    "Remake"
+   ],
+   "optionKeys": [
+    "Something extra",
+    "Bisque stage",
+    "Metal contact",
+    "Cannot be added"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "T-025",
+   "lec": "T",
+   "fmt": "EMQ",
+   "stem": "Full metal crown under occlusion.",
+   "why": "Metal cannot be added to the occlusal surface.",
+   "variations": [
+    "High metal → adjust."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 7, 12, 25 and 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "group": "T-G",
+   "theme": "Match the problem to its correction",
+   "lead": "Choose the best match for each description. Each option may be used once, more than once, or not at all.",
+   "options": [
+    "Adjust by grinding",
+    "Add porcelain",
+    "Add solder",
+    "Remake"
+   ],
+   "optionKeys": [
+    "Something extra",
+    "Bisque stage",
+    "Metal contact",
+    "Cannot be added"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "T-026",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Write the clinical try-in sequence in order.",
+   "why": "Seat it, check it holds, then adjust the bite, then make it beautiful.",
+   "variations": [
+    "Why proximal first → a tight contact prevents seating."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "model": [
+    "1. Proximal contacts",
+    "2. Marginal integrity and internal fit",
+    "3. Stability",
+    "4. Occlusion",
+    "5. Surface texture and contour",
+    "6. Characterization and glazing"
+   ]
+  },
+  {
+   "id": "T-027",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "List four causes of open margins at try-in.",
+   "why": "Most of them stop seating, and are not a true gap.",
+   "variations": [
+    "True negative defect → remake."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "model": [
+    "Remaining cement",
+    "Soft tissue lying on the margin",
+    "Thick tissue under the pontic, or pontic pressing on tissue",
+    "Tight proximal contact",
+    "Laboratory error or poor impression technique"
+   ]
+  },
+  {
+   "id": "T-028",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "List four causes of a rocking framework.",
+   "why": "Find the cause before you cut.",
+   "variations": [
+    "Changed relation in metal → section and solder. Zirconia → remake."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "model": [
+    "Tight proximal contacts",
+    "Error in the intaglio surface or sharp preparation",
+    "Inter-abutment relationship changed",
+    "Too much cement spacer"
+   ]
+  },
+  {
+   "id": "T-029",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Compare positive and negative margin defects.",
+   "why": "You can remove, but you cannot add.",
+   "variations": [
+    "Extra visit is needed for → the negative defect."
+   ],
+   "ref": "Try-in of Fixed Prosthesis, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "model": [
+    "Positive: overextension, one-way catch",
+    "Adjust with stone or rubber wheel at slow speed; remake if damaged",
+    "Negative: short or open, one or two-way catch",
+    "Remake with a new impression"
+   ]
+  },
+  {
+   "id": "E-T01",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "The proper way to restore an anterior tooth which has been endodontically treated with a minimal access opening and intact marginal ridges is:",
+   "why": "The front tooth takes less force and its ridges are intact, so a filling is enough.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 23–24",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Routine composite restoration",
+    "Cast post and core with a complete veneer crown",
+    "Fiber-reinforced post, composite core and all-ceramic crown",
+    "Prefabricated post and complete restoration of the access opening"
+   ],
+   "wrongWhy": {},
+   "answer": 0,
+   "note": "Also asked as: Sound endodontically treated tooth is ideally treated with: Composite"
+  },
+  {
+   "id": "E-T02",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Patient with broken anterior tooth endodontically treated, should be restored with:",
+   "why": "A broken front tooth needs full coverage, and metal-ceramic gives the color.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 23–24",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Ceramo-metal full coverage crown",
+    "Full coverage metal crown",
+    "Porcelain veneers",
+    "¾ partial coverage"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "E-T03",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Treatment options to restore endodontically treated teeth",
+   "why": "The choice depends on how much tooth is left.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slide 5",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Coronal filling without extra-coronal full coverage",
+    "Extra-coronal coverage (crown or endocrown)",
+    "Post and core build up plus extra-coronal full coverage",
+    "Non-vital bleaching, as an adjunct for a discolored tooth with intact axial walls"
+   ]
+  },
+  {
+   "id": "E-T04",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Criteria for proper root canal obturation before dowel core placement are:",
+   "why": "Signs, radiograph and root must all be sound before a post is placed.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slide 7",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Good coronal and apical seal",
+    "No sensitivity to pressure",
+    "No fistula",
+    "No apical sensitivity and no active inflammation",
+    "Intact root without vertical fracture"
+   ]
+  },
+  {
+   "id": "E-T05",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Violation of the biological width will be presented clinically:",
+   "why": "The gingiva stays inflamed, or bone resorbs to create space.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 17–18",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Tooth sensitivity",
+    "Decreased retention",
+    "Over contoured restoration cervically",
+    "Persistent inflammation of the gingiva"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "E-T06",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Ferrule effect and its significance",
+   "why": "The crown hugs sound tooth and stops the root from splitting.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 42–43; Restoration of Root Canal Treated Teeth, slides 23–25",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Ferrule: a 1.5–2.5 mm vertical axial wall of sound tooth that surrounds the tooth cervically, under the core material",
+    "Encircles the tooth and prevents its fracture",
+    "Increases resistance to root fracture and lateral forces",
+    "Helps distribute occlusal forces"
+   ],
+   "note": "Lecture 4 gives 1.5–2.5 mm; lecture 8 gives 1.5–2 mm."
+  },
+  {
+   "id": "E-T07",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Intra-radicular restoration is placed in endodontically treated tooth to provide:",
+   "why": "A post only retains the core; it does not reinforce the tooth.",
+   "variations": [],
+   "ref": "Restoration of Root Canal Treated Teeth, slides 8 and 10",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Retention"
+   ],
+   "note": "Also asked as: Intraradicular restoration: Post and core"
+  },
+  {
+   "id": "E-T08",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Type of post used when the crown is short:",
+   "why": "A cast post and core is one piece, so it works when little crown is left.",
+   "variations": [],
+   "ref": "Restoration of Root Canal Treated Teeth, slide 33",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Custom post and core",
+    "Indicated when there is minimal coronal tooth structure"
+   ]
+  },
+  {
+   "id": "E-T09",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Type of post indicated for maxillary central incisor and first maxillary premolar:",
+   "why": "A nearly circular canal accepts a parallel prefabricated post.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 47–49",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Parallel post"
+   ],
+   "note": "The slides confirm the central incisor only."
+  },
+  {
+   "id": "E-T10",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Type of post that its damage is untreatable:",
+   "why": "Stress gathers at the apex with this shape.",
+   "variations": [],
+   "ref": "Restoration of Root Canal Treated Teeth, slides 28–29",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Parallel post"
+   ],
+   "note": "The slides link root fracture mostly with threaded posts. Think of threaded first if it is a choice."
+  },
+  {
+   "id": "E-T11",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Type of post with similar modulus of elasticity to the tooth:",
+   "why": "It bends with the tooth, so stress is shared.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 61 and 87; Restoration of Root Canal Treated Teeth, slide 38",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Glass fiber post"
+   ]
+  },
+  {
+   "id": "E-T12",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "2 disadvantages of tapered post",
+   "why": "The cone shape pushes the walls apart and pulls out more easily.",
+   "variations": [],
+   "ref": "Restoration of Root Canal Treated Teeth, slide 28; Restoration of Endodontically Treated Tooth, slides 49 and 58",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Wedging effect, with stress concentration at the coronal portion",
+    "Lower retentive strength"
+   ]
+  },
+  {
+   "id": "E-T13",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which of the listed guidelines would you follow when determining how long the dowel should be?",
+   "why": "Length gives retention, but the apical seal must stay.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 50 and 68; Restoration of Root Canal Treated Teeth, slide 12",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Equal to ½ of the root length",
+    "Equal to ⅔ of the root length",
+    "½ the length of the root contained in bone",
+    "As long as possible with 3–5 mm of undisturbed apical seal"
+   ],
+   "wrongWhy": {},
+   "answer": 3,
+   "note": "Also asked as: As long as possible with 4–5 mm of undisturbed apical seal"
+  },
+  {
+   "id": "E-T14",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Retention of a post is least affected by:",
+   "why": "Width adds little retention and weakens the root.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 49–54",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [
+    "Preparation geometry",
+    "Post length",
+    "Luting agent",
+    "Post diameter"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "E-T15",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "For cementation of cast post restoration in endodontically prepared tooth, the selected cement should be:",
+   "why": "A thin cement flows out, so the post seats fully.",
+   "variations": [],
+   "ref": "Restoration of Endodontically Treated Tooth, slides 59 and 85",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Restoring RCT Teeth",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Low viscosity"
+   ]
+  },
+  {
+   "id": "C-T01",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "A common consequence of inadequate axial reduction is:",
+   "why": "The technician builds the missing space outward, which leads to periodontal disease.",
+   "variations": [],
+   "ref": "Communication with the Dental Laboratory, slide 14",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Dental Laboratory",
+   "options": [
+    "Traumatic occlusion",
+    "Under contoured restoration",
+    "Tooth mobility",
+    "Over contoured restoration"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "F-T01",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "1 pontic → 2 pontics, what will happen?",
+   "why": "Deflection rises with the cube of the span: 2³ = 8.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 20",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Flexing or bending (deflection) increases 8 times"
+   ],
+   "note": "Also asked as: If we increase pontic 1 to 2: deflection increases by 8"
+  },
+  {
+   "id": "F-T02",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "The least accepted crown root ratio in fixed prosthodontics:",
+   "why": "The optimum is 2:3, and 1:1 is the minimum in favorable conditions.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 16",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "1:1"
+   ]
+  },
+  {
+   "id": "F-T03",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "What is Ante's law?",
+   "why": "The abutments must carry the load of the missing teeth.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 16",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "The combined root surface (periodontal ligament) area of the abutment teeth must be equal to or greater than that of the teeth being replaced"
+   ]
+  },
+  {
+   "id": "F-T04",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "List 4 things affecting the abutment choosing",
+   "why": "The slide lists five groups; any four are enough.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Biomechanical and structural factors (crown–root ratio, Ante’s law, root form)",
+    "Clinical and biological conditions (periodontal, pulpal, remaining tooth)",
+    "Anatomical and spatial configurations (span length, arch curvature, alignment)",
+    "Occlusal dynamics",
+    "Esthetic considerations"
+   ]
+  },
+  {
+   "id": "F-T05",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Lateral excursive contacts on the balancing side, in either group function or mutually protected occlusion, is considered:",
+   "why": "Posterior teeth should separate in lateral movement.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 21 and 24",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Desirable",
+    "Undesirable",
+    "Necessary",
+    "Haphazard"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "F-T06",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Define mutual protective occlusion",
+   "why": "Each group of teeth protects the other.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 21",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Posterior teeth bear the heavy vertical forces and protect the anterior teeth during biting",
+    "Anterior teeth guide the jaw and separate (disocclude) the posterior teeth during side-to-side movements"
+   ]
+  },
+  {
+   "id": "F-T07",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "It combines two or more of the features of the simple FPD design?",
+   "why": "It joins two basic designs in one bridge.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 38",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Compound FPD"
+   ]
+  },
+  {
+   "id": "F-T08",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Mention 2 types of compound FPD",
+   "why": "All start with fixed-fixed; any two are enough.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 38",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Fixed-fixed and fixed-movable",
+    "Fixed-fixed and spring",
+    "Fixed-fixed and cantilever"
+   ]
+  },
+  {
+   "id": "F-T09",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Mention 2 contraindications of cantilever FPD",
+   "why": "It is held from one end, so leverage is high.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 35",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Areas of heavy occlusal stresses",
+    "Weak abutments"
+   ]
+  },
+  {
+   "id": "F-T10",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Missing maxillary 1st molar and premolar, 2nd premolar will be … to distribute the forces we use …",
+   "why": "The tooth stands between two spaces, so a rigid bridge would act as a seesaw.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 30–34",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Pier abutment; precision (non-rigid) attachment"
+   ]
+  },
+  {
+   "id": "F-T11",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "In case of loss of #7 or #8 with diastema, what connector is used?",
+   "why": "It passes on the palate and keeps the space open.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 29",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Palatal loop connector"
+   ]
+  },
+  {
+   "id": "F-T12",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Match: pier abutment; tilted molar; median diastema",
+   "why": "Key and keyway is the non-rigid connector.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 29–31",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Pier abutment: key and keyway",
+    "Tilted molar: key and keyway",
+    "Median diastema: palatal loop"
+   ]
+  },
+  {
+   "id": "F-T13",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Define: hybrid FPD, compound FPD, spring FPD, fixed-movable FPD",
+   "why": "The lecture gives three definitions; spring is only marked obsolete.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 30, 37, 38 and 41",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Hybrid: combines elements of the traditional FPD design with those of the RPD design",
+    "Compound: combines two or more features of the basic bridge designs",
+    "Fixed-movable: allows limited movement at one of the joints between pontic and retainer (non-rigid FPD)",
+    "Spring: a tooth-supported design, now marked obsolete"
+   ],
+   "note": "The slides do not define the spring FPD."
+  },
+  {
+   "id": "F-T14",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Missing anterior and patient wants the diastema?",
+   "why": "The pontic does not join its neighbors, so the space stays.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 29 and 37",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Spring FPD"
+   ]
+  },
+  {
+   "id": "F-T15",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "If the space for a pontic is reduced because of tilting of adjacent abutment teeth, the treatment of choice is:",
+   "why": "Uprighting returns the load to the long axis and regains the space.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 19 and 59",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Repositioning of the teeth orthodontically",
+    "Modification of the abutment teeth with full coverage retainers",
+    "Modification of the retainers to eliminate the need for pontic",
+    "Accommodation of the pontic in the available space"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "F-T16",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Mention five factors that affect retention",
+   "why": "The list is on slide 67, word for word.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 67",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Magnitude of dislodging forces",
+    "Geometry of the tooth preparation",
+    "Roughness of the fitting surface of the restoration",
+    "Restorative material being cemented (metal, porcelain, etc.)",
+    "Type of the luting agent (glass ionomer, zinc phosphate, resin cement)"
+   ]
+  },
+  {
+   "id": "F-T17",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "In a full metal crown preparation, increasing the occlusogingival height and decreasing the degree of occlusal convergence will:",
+   "why": "Long and nearly parallel walls resist pulling and tipping.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 65",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Increase retention and resistance",
+    "Decrease retention and resistance",
+    "It will not affect both",
+    "Increase retention and decrease resistance"
+   ],
+   "wrongWhy": {},
+   "answer": 0,
+   "note": "Also asked as: Retention of a preparation for a retainer is increased by: making the vertical walls parallel"
+  },
+  {
+   "id": "F-T18",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "To increase retention and resistance:",
+   "why": "A groove blocks rotation.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 65",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Adding grooves",
+    "Chamfer finish line"
+   ],
+   "wrongWhy": {},
+   "answer": 0,
+   "note": "Also asked as: Adding pins or grooves in the preparation will result in: increase both"
+  },
+  {
+   "id": "F-T19",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Which of the following opposes the tipping of the casting in a horizontal direction:",
+   "why": "Resistance acts against angled forces.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 65",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Resistance"
+   ]
+  },
+  {
+   "id": "F-T20",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Retention is defined as the ability of the preparation to prevent dislodgment of the restoration in a:",
+   "why": "Retention acts against vertical pull, along the path of insertion.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 65",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Coronal direction",
+    "Lateral direction",
+    "Oblique direction",
+    "Horizontal direction"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "F-T21",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Types of retention in fixed prosthodontics are:",
+   "why": "The slide lists these three.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slide 63",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Conventional cement retained",
+    "Composite resin cement retained",
+    "Screw retained"
+   ]
+  },
+  {
+   "id": "F-T22",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "No need for provisional restoration in?",
+   "why": "Preparation stays in enamel, so no temporary is needed.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 69–70",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Maryland FPD (resin-bonded)"
+   ],
+   "note": "Also asked as: Which of the following doesn’t have temp crown: Resin"
+  },
+  {
+   "id": "F-T23",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Rochette FPD is absolutely contraindicated in:",
+   "why": "It is held by bond only, and heavy habits debond it.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 68 and 70",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Young patient",
+    "Habitual parafunctional",
+    "Caries free"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "F-T24",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "For which retainer is the tooth preparation most conservative?",
+   "why": "It depends on bonding, not on cutting.",
+   "variations": [],
+   "ref": "Design Strategies for FPD, slides 68–69",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "FPD Design",
+   "options": [
+    "Resin bonded retainer",
+    "Pin ledge retainer",
+    "Telescopic retainer",
+    "¾ retainer"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "T-T01",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "During try-in stage, proximal contacts are evaluated 1st because excessive contact will prevent the restoration from seating, leading to a marginal discrepancy. Moreover, if restoration is not seated completely; assessing stability and sectioning or adjusting the occlusion is contraindicated.",
+   "why": "The crown must seat before anything else is judged.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slides 5 and 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Both statements are true",
+    "Both statements are false",
+    "First statement is true, second statement is false",
+    "First statement is false, second statement is true"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "T-T02",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "You just received from your dental laboratory an FPD that was cast in one piece. After try-in you realized that it is rocking. It is a good practice to do the following:",
+   "why": "The abutment relation has changed; section, seat, index and solder. This is for metal only.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slides 14–15 and 24",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Adjust the abutment teeth by selective tooth reduction",
+    "Section the FPD, properly seat the units, reassemble, and then solder",
+    "Grind the intaglio retainer’s surface",
+    "Relining of the fitting surface with composite resin"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "T-T03",
+   "lec": "T",
+   "fmt": "MCQ",
+   "stem": "You just received from the dental laboratory a FPD that was cast in one piece. After try-in you realize that it is rocking. It is a good practice to do everything EXCEPT:",
+   "why": "The bridge was made to fit the teeth, so do not cut them now.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slides 14–15",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [
+    "Section the FPD, make a solder relationship and try-in again",
+    "Adjust the abutment teeth",
+    "Check the retainers",
+    "Adjust the FPD"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "T-T04",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Narrow soldering lead to:",
+   "why": "The solder cannot enter a gap that is too small.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slide 20; Communication with the Dental Laboratory, slide 5",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "No bonding: the solder does not flow, leaving an internal void"
+   ]
+  },
+  {
+   "id": "T-T05",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Criteria for judging an accurate metal try-in stage in FPD are:",
+   "why": "Porcelain is not there yet, so check fit, space and design.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slide 2",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Marginal integrity",
+    "Stability",
+    "Occlusion: interocclusal clearance",
+    "Design",
+    "Amount of cutback"
+   ]
+  },
+  {
+   "id": "T-T06",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Laboratory errors during pre-operative try-in for fixed prosthodontics are:",
+   "why": "Check these on the cast at least one day before the visit.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slide 4",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Finish line type, location and integrity",
+    "Occlusal scheme",
+    "Pontic design",
+    "Stability",
+    "Fitting surface (voids, nodules)",
+    "Size and shape of embrasure"
+   ]
+  },
+  {
+   "id": "T-T07",
+   "lec": "T",
+   "fmt": "SAQ",
+   "stem": "Supra-occlusion and infra-occlusion adjustment in bisque stage",
+   "why": "Before glazing, porcelain can be ground or added.",
+   "variations": [],
+   "ref": "Try-in of Fixed Prosthesis, slides 25 and 27",
+   "source": "Past paper",
+   "pastSource": "",
+   "dupOf": null,
+   "block": "Fixed Prosthodontics",
+   "rotation": null,
+   "topic": "Try-in",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Supra-occlusion (high): adjust, by grinding the high contacts",
+    "Infra-occlusion (under-occlusion): add porcelain"
+   ]
+  }
+ ],
+ "unresolved": 0,
+ "mock": [
+  [
+   "E",
+   11,
+   2
+  ],
+  [
+   "C",
+   4,
+   1
+  ],
+  [
+   "F",
+   9,
+   2
+  ],
+  [
+   "T",
+   7,
+   1
+  ]
+ ],
+ "soon": []
+}
