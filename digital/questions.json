@@ -1,0 +1,4584 @@
+{
+ "course": "Digital Dentistry",
+ "lectures": {
+  "A": {
+   "title": "3D Printing",
+   "lecturer": "Steps, technologies, applications",
+   "art": "printer"
+  },
+  "B": {
+   "title": "Digital Perio",
+   "lecturer": "Probes, CBCT, guides, AI",
+   "art": "probe"
+  },
+  "C": {
+   "title": "Restoration Design",
+   "lecturer": "Scan, STL, margins, thickness",
+   "art": "cavity"
+  },
+  "D": {
+   "title": "CBCT",
+   "lecturer": "Routine, artifacts, landmarks",
+   "art": "globe"
+  },
+  "E": {
+   "title": "Digital RPD",
+   "lecturer": "Design tools, SLM, hybrid",
+   "art": "bridge"
+  },
+  "F": {
+   "title": "Digital Ortho",
+   "lecturer": "Scans, aligners, AI",
+   "art": "crowd"
+  }
+ },
+ "questions": [
+  {
+   "id": "A-001",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "3D printing is which type of CAD-CAM manufacturing?",
+   "why": "It builds the object layer by layer.",
+   "variations": [
+    "Milling → subtractive."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 2",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Compressive",
+    "Subtractive",
+    "Additive",
+    "Castable only"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not a CAD-CAM type.",
+    "1": "That is milling.",
+    "3": "Casting is a separate step."
+   }
+  },
+  {
+   "id": "A-002",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "What does the software do to the CAD model before printing?",
+   "why": "Each slice becomes one printed layer.",
+   "variations": [
+    "Slice thickness → about 0.1 mm."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Slices it into thin layers",
+    "Mills it from a solid block",
+    "Scans it with a laser beam",
+    "Casts it in molten metal alloy"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is subtractive work.",
+    "2": "Scanning comes before design.",
+    "3": "Casting is a laboratory step."
+   }
+  },
+  {
+   "id": "A-003",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "About how thick is each layer in the principle of additive manufacturing?",
+   "why": "The slide gives about 0.1 mm for each slice.",
+   "variations": [
+    "In resin printing the pictures show 20, 50 and 100 µm."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "0.001 mm",
+    "5 mm",
+    "1 mm",
+    "0.1 mm"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Thinner than the slide states.",
+    "1": "Far too thick.",
+    "2": "Too thick to give detail."
+   }
+  },
+  {
+   "id": "A-004",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which file format is the CAD model converted to before slicing?",
+   "why": "Step 2 of rapid prototyping converts the design to STL.",
+   "variations": [
+    "CBCT data → DICOM."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "DICOM",
+    "STL",
+    "MP4",
+    "JPEG"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is for radiographs.",
+    "2": "That is a video.",
+    "3": "That is a photograph."
+   }
+  },
+  {
+   "id": "A-005",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "What is the last step of rapid prototyping?",
+   "why": "Printing is followed by cleaning and finishing.",
+   "variations": [
+    "First step → create a CAD model."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Slice the file into layers",
+    "Clean and finish the model",
+    "Create the CAD model",
+    "Convert the design to STL"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "This is step 3.",
+    "2": "This is step 1.",
+    "3": "This is step 2."
+   }
+  },
+  {
+   "id": "A-006",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which technology uses metal powder?",
+   "why": "A laser melts the powder layer by layer.",
+   "variations": [
+    "RPD framework in Co-Cr → SLM."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "DLP",
+    "FDM",
+    "SLA",
+    "SLM"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It uses liquid resin.",
+    "1": "It uses thermoplastic filament.",
+    "2": "It uses liquid photopolymer."
+   }
+  },
+  {
+   "id": "A-007",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which material does stereolithography (SLA) use?",
+   "why": "SLA cures a light-sensitive liquid.",
+   "variations": [
+    "Thermoplastic pellets → FDM."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Liquid photopolymer",
+    "Thermoplastic filament",
+    "Cobalt-chromium powder",
+    "A solid zirconia block"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "That is FDM.",
+    "2": "That is SLM.",
+    "3": "That is for milling."
+   }
+  },
+  {
+   "id": "A-008",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "A printer melts plastic filament to build a model. Which technology is it?",
+   "why": "FDM works with thermoplastic filaments or pellets.",
+   "variations": [
+    "Inkjet heads → material jetting."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Polyjet",
+    "SLA",
+    "FDM",
+    "SLM"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It jets liquid resin.",
+    "1": "It cures a liquid.",
+    "3": "It melts metal powder."
+   }
+  },
+  {
+   "id": "A-009",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "How much material can 3D printing save compared with milling?",
+   "why": "Unused resin and powder can be recycled.",
+   "variations": [
+    "Milling waste → often not reusable."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Up to 10–15%",
+    "None at all",
+    "Up to 95–98%",
+    "About 50% only"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Far below the reported saving.",
+    "1": "Printing wastes much less.",
+    "3": "Lower than the reported saving."
+   }
+  },
+  {
+   "id": "A-010",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Why is milling less suitable than printing for customized shapes?",
+   "why": "Printing gives high customization at minimal extra cost.",
+   "variations": [
+    "Lower environmental impact → 3D printing."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Its customization is limited",
+    "It cannot use any ceramic block",
+    "It needs no digital design file",
+    "It always takes less time"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Milling uses ceramic blocks.",
+    "2": "It also needs a CAD design.",
+    "3": "Milling is slower for complex shapes."
+   }
+  },
+  {
+   "id": "A-011",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "How many restorations can be printed in one session according to the lecture?",
+   "why": "This is why printing saves time.",
+   "variations": [
+    "Cost → up to 8–10 times cheaper than milled materials."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Up to 3",
+    "Only 1",
+    "Over 200",
+    "Up to 20"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Lower than stated.",
+    "1": "Printing makes many at once.",
+    "2": "Higher than stated."
+   }
+  },
+  {
+   "id": "A-012",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which group of techniques cures liquid resin in a vat with UV light?",
+   "why": "SLA, DLP, mSLA and CLIP belong to it.",
+   "variations": [
+    "Polyjet and Multijet → material jetting."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Fused deposition modeling",
+    "Vat photopolymerization",
+    "Material jetting",
+    "Selective laser melting"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It melts plastic.",
+    "2": "It jets drops onto the platform.",
+    "3": "It melts metal."
+   }
+  },
+  {
+   "id": "A-013",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which part belongs to a DLP printer and not to SLA?",
+   "why": "DLP projects light; SLA moves a laser.",
+   "variations": [
+    "Laser with galvanometers → SLA."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Resin tank",
+    "Projector",
+    "Galvanometers",
+    "Laser"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Both printers have one.",
+    "2": "They steer the laser in SLA.",
+    "3": "It is the SLA light source."
+   }
+  },
+  {
+   "id": "A-014",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Build orientation and layer thickness belong to which group of factors?",
+   "why": "They are set while the object is printed.",
+   "variations": [
+    "Rinsing solution → post-printing."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Clinical factors",
+    "Pre-printing factors",
+    "Post-printing factors",
+    "Printing factors"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Not a group in the lecture.",
+    "1": "These concern the resin type.",
+    "2": "These concern rinsing and curing."
+   }
+  },
+  {
+   "id": "A-015",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which of these is a post-printing factor?",
+   "why": "Rinsing and post-curing come after printing.",
+   "variations": [
+    "Nanoparticles in the resin → pre-printing."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Rinsing time",
+    "Type of resin",
+    "Support density",
+    "Layer thickness"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is pre-printing.",
+    "2": "It is a printing factor.",
+    "3": "It is a printing factor."
+   }
+  },
+  {
+   "id": "A-016",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which data are combined to design a 3D-printed surgical guide?",
+   "why": "CBCT shows bone; the scan shows teeth and gingiva.",
+   "variations": [
+    "Guide in implants → controls angulation, depth and position."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 51",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Panoramic view and shade tab",
+    "Photographs only",
+    "CBCT and intraoral scan",
+    "Bitewing and alginate cast"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Neither gives 3D bone and teeth.",
+    "1": "They show no bone.",
+    "3": "They do not give 3D bone."
+   }
+  },
+  {
+   "id": "A-017",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "A patient receives a denture right after extraction. How is it planned digitally?",
+   "why": "The teeth are removed on the software first, then the denture is designed.",
+   "variations": [
+    "Trial denture gum color → pink composite."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Micro-CT of the extracted roots",
+    "Direct milling of a cobalt-chromium disc",
+    "Virtual extraction and alveoloplasty",
+    "Printing of a dentin replica"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is for research.",
+    "1": "That makes a framework.",
+    "3": "That is a training model."
+   }
+  },
+  {
+   "id": "A-018",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "What is used to characterize the gingiva of a printed trial denture?",
+   "why": "Printed dentures come in one color, so pink composite is added.",
+   "variations": [
+    "Same idea is used for the immediate denture."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Pink composite",
+    "Gutta-percha",
+    "Dental amalgam",
+    "Glass ionomer"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is an endodontic material.",
+    "2": "It is a metal filling.",
+    "3": "It is a cement."
+   }
+  },
+  {
+   "id": "A-019",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "In printed jaw training models, which material represents cortical bone?",
+   "why": "The hard outer bone needs a rigid material.",
+   "variations": [
+    "Bone marrow → support material."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 58",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Pink composite",
+    "Soft support material",
+    "Bone wax",
+    "ABS-like material"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is for gingiva.",
+    "1": "It represents the marrow.",
+    "2": "Not mentioned in the lecture."
+   }
+  },
+  {
+   "id": "A-020",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which pediatric appliance is printed from cobalt-chromium powder?",
+   "why": "It must resist chewing forces.",
+   "variations": [
+    "Master model → SLA."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 78",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Sodium fluoride film",
+    "Space maintainer",
+    "Study cast",
+    "Master model"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is a sodium fluoride film.",
+    "2": "It needs no metal.",
+    "3": "It is made by SLA."
+   }
+  },
+  {
+   "id": "A-021",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "What is the fourth dimension in 4D printing?",
+   "why": "The printed object changes after printing.",
+   "variations": [
+    "3D is static; 4D is dynamic."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 84",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Color",
+    "Time",
+    "Weight",
+    "Texture"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is a file property.",
+    "2": "Not a dimension here.",
+    "3": "It is a file property."
+   }
+  },
+  {
+   "id": "A-022",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "Which of these can trigger a 4D-printed object to change?",
+   "why": "The triggers are heat, water, light and pH.",
+   "variations": [
+    "Materials used → bio-smart materials."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 84",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Milling",
+    "STL export",
+    "Slicing",
+    "Heat"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is another technique.",
+    "1": "It is a file step.",
+    "2": "It is done before printing."
+   }
+  },
+  {
+   "id": "A-023",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "What is the current status of 4D printing in dentistry?",
+   "why": "The slide says it is still in research and development.",
+   "variations": [
+    "Expected benefit → less surgical and recovery time."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 85",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Under research",
+    "Routine clinical use",
+    "Replaced by milling",
+    "Banned for patients"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is not routine yet.",
+    "2": "It is a newer idea.",
+    "3": "The lecture does not say so."
+   }
+  },
+  {
+   "id": "A-024",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the basic five steps of rapid prototyping.",
+   "why": "Design, convert, slice, build, finish.",
+   "variations": [
+    "Four sequential steps → scanning, virtual design, fabrication, post-processing."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Create a CAD model",
+    "Convert it to STL format",
+    "Slice the STL into thin cross-sectional layers",
+    "Construct the model layer on layer",
+    "Clean and finish the model"
+   ]
+  },
+  {
+   "id": "A-025",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the technologies of additive manufacturing with the material of each.",
+   "why": "Match each name with metal, liquid or plastic.",
+   "variations": [
+    "Resin techniques → vat photopolymerization and material jetting."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Selective Laser Melting (SLM): metal powders",
+    "Stereolithography (SLA): liquid photopolymer",
+    "Fused Deposition Modeling (FDM): thermoplastic filaments or pellets"
+   ]
+  },
+  {
+   "id": "A-026",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the applications of 3D printing in fixed prosthodontics.",
+   "why": "Write what the question asks for; five is a safe number.",
+   "variations": [
+    "Two of them made in the laboratory → working models, castable patterns."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Crowns and bridges",
+    "Provisional restorations",
+    "Digital wax-ups",
+    "Castable patterns",
+    "Implant-supported prostheses",
+    "Working models and dies",
+    "Veneer mock-ups",
+    "Custom trays"
+   ]
+  },
+  {
+   "id": "A-027",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the applications of 3D printing in removable prosthodontics.",
+   "why": "Think of the denture steps from tray to final denture.",
+   "variations": [
+    "RPD framework routes → direct SLM, or resin pattern then casting."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Complete dentures",
+    "Trial dentures",
+    "Removable partial dentures",
+    "Immediate dentures",
+    "Custom trays",
+    "Occlusal rims and record bases",
+    "Duplicated dentures",
+    "Template-aided guiding plane preparation"
+   ]
+  },
+  {
+   "id": "A-028",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the applications of 3D printing in maxillofacial prosthodontics.",
+   "why": "The obturator closes a palatal defect.",
+   "variations": [
+    "Facial prosthesis → printed as a mold or as the final piece."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 47",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Facial prostheses (ear, nose, orbit)",
+    "Surgical guides",
+    "Obturators",
+    "Custom trays and impression devices",
+    "Diagnostic models",
+    "Training and simulation models"
+   ]
+  },
+  {
+   "id": "A-029",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the applications of 3D printing in conservative dentistry and endodontics.",
+   "why": "Access guides help in calcified canals.",
+   "variations": [
+    "Replicas are made from CBCT data."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 59",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Custom tooth models",
+    "Guides for minimally invasive preparations",
+    "Tooth replicas for training",
+    "Restorative templates",
+    "Surgical guides for apicoectomy",
+    "Access cavity guides",
+    "Endodontic instrument testing"
+   ]
+  },
+  {
+   "id": "A-030",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the applications of 3D printing in periodontics.",
+   "why": "Scaffolds and membranes support regeneration.",
+   "variations": [
+    "Scaffold material → bioresorbable."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 75",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Surgical guides",
+    "Bone graft scaffolds",
+    "GTR membranes",
+    "Models for defect analysis",
+    "Custom trays for drug delivery",
+    "Training models",
+    "Provisional splints"
+   ]
+  },
+  {
+   "id": "A-031",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the applications of 3D printing in pediatric dentistry.",
+   "why": "Any four or five are enough unless a number is given.",
+   "variations": [
+    "Customized fluoride → NaF film on the labial surface."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 76",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Master and educational models",
+    "Space maintainers",
+    "Prosthetic restorations",
+    "Surgical guides and obturators",
+    "Splints and fracture treatment",
+    "Fluoride application",
+    "Autogenous dental transplantation",
+    "Restoration of anterior teeth",
+    "Pediatric endodontics"
+   ]
+  },
+  {
+   "id": "A-032",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the factors affecting the properties of 3D-printed objects.",
+   "why": "Before, during and after printing.",
+   "variations": [
+    "Support factors → design, position, density."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Pre-printing: type of resin and resin modification",
+    "Printing: technology, orientation, layer thickness, supports",
+    "Post-printing: rinsing solution and time, post-curing unit, time and conditions"
+   ]
+  },
+  {
+   "id": "A-033",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the uses of 3D-printed surgical guides.",
+   "why": "They transfer the digital plan to the mouth.",
+   "variations": [
+    "In periodontal surgery → flapless surgery, GBR, crown lengthening."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 51",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Implant placement",
+    "Periodontal surgery",
+    "Endodontic surgery",
+    "Orthognathic and jaw surgeries",
+    "Maxillofacial prosthetics"
+   ]
+  },
+  {
+   "id": "A-034",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Compare 3D printing with milling in four points.",
+   "why": "The table is a picture on slide 9.",
+   "variations": [
+    "Fifth point → lower environmental impact with printing."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Waste: minimal in printing, significant in milling",
+    "Time: printing is faster for complex designs",
+    "Cost: printing is cheaper",
+    "Customization: high in printing, limited in milling"
+   ]
+  },
+  {
+   "id": "A-035",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "What is 4D printing, and what are its triggers?",
+   "why": "It moves from a static to a dynamic object.",
+   "variations": [
+    "Materials → bio-smart materials."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 84",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "A 3D-printed object changes its shape, properties and functions over time",
+    "The fourth dimension is time",
+    "Triggers: heat, water, light, pH"
+   ]
+  },
+  {
+   "id": "A-036",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Enumerate the benefits of 3D printing in dental education.",
+   "why": "It supplements conventional teaching; it does not replace it.",
+   "variations": [
+    "Training on canals → tooth replicas."
+   ],
+   "ref": "Dental Applications of 3D Printing, slide 81",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "model": [
+    "Patient-specific and accurate models",
+    "Better quality of training",
+    "More student self-confidence",
+    "Greater clinical success with less stress"
+   ]
+  },
+  {
+   "id": "B-001",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "What does digital subtraction radiography compare?",
+   "why": "The unchanged structures are removed, so density changes stand out.",
+   "variations": [
+    "It is highly sensitive to osseous lesions."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "A cast and a scan",
+    "Two probing charts",
+    "Two aligned radiographs",
+    "A radiograph and a photograph"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It does not use casts.",
+    "1": "It does not use charts.",
+    "3": "Only radiographs are compared."
+   }
+  },
+  {
+   "id": "B-002",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which probe generation gives controlled force and automatic recording?",
+   "why": "Computer capture reduces examiner bias.",
+   "variations": [
+    "Example → Florida probe."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Third",
+    "Second only",
+    "Fourth",
+    "First"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It does not record automatically.",
+    "2": "It is ultrasonographic.",
+    "3": "It is not an automated probe."
+   }
+  },
+  {
+   "id": "B-003",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which of these is a third-generation probe?",
+   "why": "Toronto, Interprobe and Foster-Miller are in the same group.",
+   "variations": [
+    "Purpose → less examiner bias."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Intraoral scanner",
+    "T-Scan system",
+    "Ultrasonographic probe",
+    "Florida probe"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It captures surfaces.",
+    "1": "It measures occlusion.",
+    "2": "It is fourth generation."
+   }
+  },
+  {
+   "id": "B-004",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "How does the fourth-generation probe map the attachment?",
+   "why": "It maps the periodontal ligament boundaries in 3D.",
+   "variations": [
+    "Controlled force probe → third generation."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "By X-ray beam",
+    "By ultrasound",
+    "By visible light",
+    "By manual force"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is radiography.",
+    "2": "That is optical scanning.",
+    "3": "It is non-invasive."
+   }
+  },
+  {
+   "id": "B-005",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "In which site is CBCT especially useful to detect furcation defects?",
+   "why": "The roots overlap on 2D films there.",
+   "variations": [
+    "Grades detected better → II and III."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Mandibular incisors",
+    "Maxillary molars",
+    "Mandibular canines",
+    "Maxillary incisors"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They have no furcation.",
+    "2": "They usually have one root.",
+    "3": "They have no furcation."
+   }
+  },
+  {
+   "id": "B-006",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which file type comes from an intraoral scanner?",
+   "why": "STL or PLY store the surface mesh.",
+   "variations": [
+    "CBCT → DICOM."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "DICOM",
+    "EHR",
+    "PDF",
+    "STL"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It comes from CBCT.",
+    "1": "It is a patient record.",
+    "2": "It is a document."
+   }
+  },
+  {
+   "id": "B-007",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "What is an advantage of intraoral scanning over CBCT?",
+   "why": "It is an optical impression.",
+   "variations": [
+    "Soft tissue shape → recorded without compression."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "It uses no radiation",
+    "It shows the alveolar bone",
+    "It shows root morphology",
+    "It locates the nerve"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Only CBCT shows bone.",
+    "2": "Only CBCT shows roots.",
+    "3": "Only CBCT shows the nerve."
+   }
+  },
+  {
+   "id": "B-008",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Why are DICOM and STL files merged?",
+   "why": "Each file shows only part of the picture.",
+   "variations": [
+    "The relation measured → supracrestal tissue attachment."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "To replace the clinical exam",
+    "To reduce the size of the files",
+    "To relate gingiva, CEJ and bone",
+    "To add color to the enamel"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The exam is still needed.",
+    "1": "Size is not the aim.",
+    "3": "Color is not the aim."
+   }
+  },
+  {
+   "id": "B-009",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which implant navigation uses a prefabricated 3D-printed guide?",
+   "why": "The path is fixed before surgery.",
+   "variations": [
+    "Real-time screen feedback → dynamic."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Dynamic",
+    "Robotic",
+    "Static",
+    "Freehand"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It uses motion tracking.",
+    "1": "It uses robotic arms.",
+    "3": "It uses no guide."
+   }
+  },
+  {
+   "id": "B-010",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Real-time drill position appears on a screen during surgery. Which modality is this?",
+   "why": "Optical motion tracking follows the drill.",
+   "variations": [
+    "Autonomous arm → robotic surgery."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Dynamic navigation",
+    "Bioprinting",
+    "Teledentistry",
+    "Static guided surgery"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It makes scaffolds.",
+    "2": "It is remote care.",
+    "3": "It uses a fixed guide."
+   }
+  },
+  {
+   "id": "B-011",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "In the double crown-lengthening guide, what does the inner edge show?",
+   "why": "Inner edge for soft tissue, outer edge for bone.",
+   "variations": [
+    "Outer edge → bone crest."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "The planned bone crest level",
+    "The occlusal plane",
+    "The implant position",
+    "The new gingival margin"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is shown by the outer edge.",
+    "1": "Not part of this guide.",
+    "2": "It is another guide."
+   }
+  },
+  {
+   "id": "B-012",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "What decides the distance between the two edges of the double guide?",
+   "why": "Tissue thickness changes the space needed.",
+   "variations": [
+    "Guide material → biocompatible resin, sterilized."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Type of printer",
+    "Periodontal phenotype",
+    "Shade of the front teeth",
+    "Patient age only"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It has no effect here.",
+    "2": "It has no effect.",
+    "3": "It is not the factor given."
+   }
+  },
+  {
+   "id": "B-013",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Backward planning in implant surgery starts with which item?",
+   "why": "The crown position decides where the implant goes.",
+   "variations": [
+    "Next → implant position and axis."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 33",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "The bone graft",
+    "The final restoration",
+    "The size of the implant",
+    "The drill sleeve"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is not the first step.",
+    "2": "It is chosen later.",
+    "3": "It is part of the guide."
+   }
+  },
+  {
+   "id": "B-014",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "What is the reported mean deviation at the apex in guided surgery?",
+   "why": "The error grows with depth.",
+   "variations": [
+    "At entry → 0.93 mm."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "0.10 mm",
+    "0.93 mm",
+    "3.50 mm",
+    "1.29 mm"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Lower than reported.",
+    "1": "It is the deviation at entry.",
+    "2": "Higher than reported."
+   }
+  },
+  {
+   "id": "B-015",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which step in guided implant planning is called safety-critical?",
+   "why": "A wrong match can lead to a misplaced implant.",
+   "variations": [
+    "Check it in sectional views and colour maps."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 32",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Data matching",
+    "Glazing",
+    "Bite adjustment",
+    "Shade taking"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is a laboratory step.",
+    "2": "It comes much later.",
+    "3": "It affects color only."
+   }
+  },
+  {
+   "id": "B-016",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Which system measures the timing and force of the bite?",
+   "why": "It gives dynamic occlusal force analysis.",
+   "variations": [
+    "Remote consultations → teledentistry."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 43",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "CBCT",
+    "DSR",
+    "T-Scan",
+    "Florida probe"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It shows bone.",
+    "1": "It shows density changes.",
+    "3": "It measures pockets."
+   }
+  },
+  {
+   "id": "B-017",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "Where is the evidence for artificial intelligence strongest?",
+   "why": "CNNs detect bone loss as well as experienced clinicians.",
+   "variations": [
+    "mHealth → promising, not proven."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 47",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Voice charting",
+    "Gamification",
+    "Dental radiographs",
+    "Mobile health apps"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It saves time, but this is another point.",
+    "1": "Promising, not proven.",
+    "3": "Promising, not proven."
+   }
+  },
+  {
+   "id": "B-018",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "A general dentist and a specialist review shared records online. What is this?",
+   "why": "Consultation between dentists is its first form.",
+   "variations": [
+    "Collecting data from home → remote monitoring."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "Teledentistry",
+    "Bioprinting",
+    "Static navigation",
+    "Digital subtraction"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It makes scaffolds.",
+    "2": "It guides implants.",
+    "3": "It compares radiographs."
+   }
+  },
+  {
+   "id": "B-019",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Enumerate the digital applications in periodontology.",
+   "why": "Diagnose, image, plan, assist.",
+   "variations": [
+    "CAD/CAM planning → surgery, crown lengthening, implants."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 2",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Computer-aided diagnostics",
+    "3D imaging (CBCT and intraoral scans)",
+    "CAD/CAM treatment planning",
+    "Artificial intelligence integration"
+   ]
+  },
+  {
+   "id": "B-020",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Enumerate the clinical applications of CBCT in periodontology.",
+   "why": "All of them need the third dimension.",
+   "variations": [
+    "Bone architecture → fenestration, dehiscence, buccal thickness."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 10–13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Furcation involvement",
+    "Infrabony defects",
+    "Alveolar bone architecture",
+    "Implant planning"
+   ]
+  },
+  {
+   "id": "B-021",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Enumerate the clinical applications of intraoral scanning in periodontology.",
+   "why": "The scanner sees surfaces, not bone.",
+   "variations": [
+    "Recession is followed by superimposing serial STL scans."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Gingival recession and soft-tissue monitoring",
+    "Periodontal phenotype assessment",
+    "Digital smile design and crown lengthening"
+   ]
+  },
+  {
+   "id": "B-022",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Enumerate the three modalities of computer-assisted implant surgery.",
+   "why": "A guide, a screen, or a robot.",
+   "variations": [
+    "Fixed path → static."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Static navigation: 3D-printed guide",
+    "Dynamic navigation: real-time motion tracking",
+    "Robotic surgery: robotic arm"
+   ]
+  },
+  {
+   "id": "B-023",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Enumerate the uses of 3D bioprinting and scaffolding.",
+   "why": "The first three regenerate tissue.",
+   "variations": [
+    "Socket preservation → bioresorbable constructs."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Multiphasic scaffolds",
+    "Socket preservation",
+    "Enhanced bony fill",
+    "Surgical guides"
+   ]
+  },
+  {
+   "id": "B-024",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Enumerate the three primary ways of using teledentistry.",
+   "why": "Dentist to dentist, dentist to patient, and monitoring.",
+   "variations": [
+    "Key advantage → expanded access to care."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 41",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Consultation between dentists",
+    "Real-time videoconference with the patient",
+    "Remote patient monitoring"
+   ]
+  },
+  {
+   "id": "B-025",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "List the steps of the AI-supported clinical workflow.",
+   "why": "Examine, analyse, classify, treat.",
+   "variations": [
+    "Models used → CNN and YOLOv8."
+   ],
+   "ref": "Digital Technologies in Periodontology, slide 45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "model": [
+    "Examination with voice charting",
+    "Image analysis for bone loss",
+    "Classification: staging and grading",
+    "Individualised treatment plan"
+   ]
+  },
+  {
+   "id": "C-001",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What does an STL file describe?",
+   "why": "It has no color, texture or other CAD attributes.",
+   "variations": [
+    "Most common handoff file for crown CAM → STL."
+   ],
+   "ref": "Digital Restoration Design, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Bone density values",
+    "Patient history",
+    "Surface geometry only",
+    "Geometry with full color"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is DICOM data.",
+    "1": "That is a record.",
+    "3": "That is PLY."
+   }
+  },
+  {
+   "id": "C-002",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which file format carries geometry and color and is used for visual reference?",
+   "why": "PLY is versatile and detailed, but large.",
+   "variations": [
+    "Geometry with texture files → OBJ."
+   ],
+   "ref": "Digital Restoration Design, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "PLY",
+    "DICOM",
+    "TXT",
+    "STL"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is for radiographs.",
+    "2": "It is plain text.",
+    "3": "It has no color."
+   }
+  },
+  {
+   "id": "C-003",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which is a disadvantage of the OBJ format?",
+   "why": "It is also large in size.",
+   "variations": [
+    "Drawbacks of STL → no color, limited metadata."
+   ],
+   "ref": "Digital Restoration Design, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "No color information",
+    "No texture information",
+    "No 3D support",
+    "Complexity"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "That is a drawback of STL.",
+    "1": "OBJ carries texture.",
+    "2": "It is a 3D format."
+   }
+  },
+  {
+   "id": "C-004",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "A scan shows a stitch error. What should you do?",
+   "why": "Stop first, then rescan the area.",
+   "variations": [
+    "Reflective area → air dry and change the angle."
+   ],
+   "ref": "Digital Restoration Design, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Change the crown material",
+    "Rescan a short continuous region",
+    "Smooth the mesh and design on it",
+    "Powder the whole arch again"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The material is not the cause.",
+    "2": "Do not design over unreadable data.",
+    "3": "Powder is for reflective areas."
+   }
+  },
+  {
+   "id": "C-005",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The finish line is missing in the scan. What is the correct fix?",
+   "why": "The scanner must see the line clearly.",
+   "variations": [
+    "Open contacts in the bite → repeat the buccal bite scan."
+   ],
+   "ref": "Digital Restoration Design, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Repeat only the bite scan",
+    "Improve retraction and rescan",
+    "Export and tell the lab",
+    "Draw the missing part by guessing"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That fixes a bite error.",
+    "2": "The error stays in the design.",
+    "3": "Never accept a margin you cannot explain."
+   }
+  },
+  {
+   "id": "C-006",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which surface is scanned first in the single-crown strategy?",
+   "why": "Follow the central groove slowly.",
+   "variations": [
+    "Last step → bite registration."
+   ],
+   "ref": "Digital Restoration Design, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Lingual",
+    "Buccal",
+    "Cervical",
+    "Occlusal"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It comes in the second step.",
+    "1": "It comes in the second step.",
+    "2": "It is captured in the rolls."
+   }
+  },
+  {
+   "id": "C-007",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which item is part of the CAD order form?",
+   "why": "It also has tooth number, restoration type, material and files.",
+   "variations": [
+    "Wrong prescription → wrong design."
+   ],
+   "ref": "Digital Restoration Design, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Manufacturing route",
+    "Probing depth",
+    "Radiation dose",
+    "Occlusal splint type"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is a periodontal record.",
+    "2": "Not part of the form.",
+    "3": "Not part of the form."
+   }
+  },
+  {
+   "id": "C-008",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "The preparation has a true undercut. What is the best action?",
+   "why": "Clinical correction comes before CAD correction.",
+   "variations": [
+    "Tool to find it → undercut map."
+   ],
+   "ref": "Digital Restoration Design, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Smooth the STL file strongly",
+    "Add more cement space",
+    "Correct the preparation clinically",
+    "Increase the thickness of the crown"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It can round the margin.",
+    "1": "It reduces retention.",
+    "3": "Thickness does not remove it."
+   }
+  },
+  {
+   "id": "C-009",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is automatic margin detection in the software?",
+   "why": "Refine each segment, mainly subgingival areas.",
+   "variations": [
+    "Margin must have → no gaps, jumps or shortcuts."
+   ],
+   "ref": "Digital Restoration Design, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "A check for occlusion",
+    "A way to skip retraction",
+    "A starting point to refine",
+    "The final, accepted margin"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It does not check contacts.",
+    "1": "Retraction is still needed.",
+    "3": "It must be checked manually."
+   }
+  },
+  {
+   "id": "C-010",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "From where does the insertion path start?",
+   "why": "Then it is adjusted to reduce undercuts.",
+   "variations": [
+    "It influences → internal relief and thickness."
+   ],
+   "ref": "Digital Restoration Design, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Long axis of the preparation",
+    "The adjacent root",
+    "The plane of the opposing arch",
+    "The buccal cusp tip"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It does not guide the crown.",
+    "2": "Not the reference used.",
+    "3": "It is not a path."
+   }
+  },
+  {
+   "id": "C-011",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is the usual global cement space?",
+   "why": "The space is reduced near the margin.",
+   "variations": [
+    "At the margin → minimal or no spacer."
+   ],
+   "ref": "Digital Restoration Design, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "1–2 mm",
+    "500–700 µm",
+    "5–7 µm",
+    "50–70 µm"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Far too thick.",
+    "1": "Too thick.",
+    "2": "Too tight to seat."
+   }
+  },
+  {
+   "id": "C-012",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What happens with excessive internal relief?",
+   "why": "It also creates a thick cement film.",
+   "variations": [
+    "Extra relief at line angles → milling tool limits."
+   ],
+   "ref": "Digital Restoration Design, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "The crown gains strength",
+    "Retention is reduced",
+    "The margin gets color",
+    "The contact becomes tight"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Thick cement does not add strength.",
+    "2": "It is unrelated.",
+    "3": "It is not a contact problem."
+   }
+  },
+  {
+   "id": "C-013",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is the occlusal thickness for monolithic zirconia?",
+   "why": "Zirconia is strong, so it needs less than lithium disilicate.",
+   "variations": [
+    "Axial zirconia → 0.8–1.0 mm."
+   ],
+   "ref": "Digital Restoration Design, slide 40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "0.5–0.7 mm",
+    "1.0–1.5 mm",
+    "3.0–4.0 mm",
+    "0.1–0.3 mm"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "This is for lithium disilicate veneers.",
+    "2": "More than needed.",
+    "3": "Too thin."
+   }
+  },
+  {
+   "id": "C-014",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is the occlusal thickness for monolithic lithium disilicate?",
+   "why": "It is esthetic but needs more room.",
+   "variations": [
+    "Do not copy one thickness rule to all materials."
+   ],
+   "ref": "Digital Restoration Design, slide 40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "4.0–5.0 mm",
+    "0.5–0.7 mm",
+    "0.2–0.4 mm",
+    "1.5–2.0 mm"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Too thick.",
+    "1": "This is for veneers.",
+    "2": "Too thin."
+   }
+  },
+  {
+   "id": "C-015",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "About how much does zirconia shrink during sintering?",
+   "why": "The software enlarges the design to compensate.",
+   "variations": [
+    "Lithium disilicate after milling → crystallization."
+   ],
+   "ref": "Digital Restoration Design, slide 40",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "20%",
+    "50%",
+    "80%",
+    "2%"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Too high.",
+    "2": "Far too high.",
+    "3": "Too low."
+   }
+  },
+  {
+   "id": "C-016",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which tool copies the original tooth shape from a pre-op scan?",
+   "why": "It transfers contours, contacts and occlusion.",
+   "variations": [
+    "Do not copy → fractures, wear facets, poor contacts."
+   ],
+   "ref": "Digital Restoration Design, slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Undercut map",
+    "Thickness map",
+    "Biocopy",
+    "Spacer"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It shows undercuts.",
+    "1": "It shows thin areas.",
+    "3": "It sets cement space."
+   }
+  },
+  {
+   "id": "C-017",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "What is the result of an over-tight proximal contact?",
+   "why": "Aim for light to medium contact.",
+   "variations": [
+    "Open contact → food impaction."
+   ],
+   "ref": "Digital Restoration Design, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "The crown becomes thin",
+    "Food packs between teeth",
+    "The crown may not seat",
+    "The margin becomes open to view"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Contact does not set thickness.",
+    "1": "This is from an open contact.",
+    "3": "Not a direct effect."
+   }
+  },
+  {
+   "id": "C-018",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "High occlusion appears in the design. What is adjusted first?",
+   "why": "Preserve the cusp morphology.",
+   "variations": [
+    "Also verify → the bite record."
+   ],
+   "ref": "Digital Restoration Design, slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Grooves and fossae",
+    "The tips of all cusps",
+    "The margin line",
+    "The cement space"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Flattening cusps loses anatomy.",
+    "2": "It is not related.",
+    "3": "It does not fix contacts."
+   }
+  },
+  {
+   "id": "C-019",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Which check is done before export?",
+   "why": "The others are undercut, collision and margin continuity.",
+   "variations": [
+    "After every major edit → re-run the checks."
+   ],
+   "ref": "Digital Restoration Design, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Sinus view",
+    "Pocket depth",
+    "Shade photograph",
+    "Thickness map"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is a radiograph.",
+    "1": "It is periodontal.",
+    "2": "It is not one of the four checks."
+   }
+  },
+  {
+   "id": "C-020",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "A thin cusp warning appears. What is the correct fix?",
+   "why": "Thin areas fracture after milling.",
+   "variations": [
+    "Tight contact → reduce locally, then recompute the map."
+   ],
+   "ref": "Digital Restoration Design, slide 42",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Ignore the warning and export the file",
+    "Inflate the area or revise anatomy",
+    "Remove the opposing tooth",
+    "Smooth the margin heavily"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Do not accept warnings.",
+    "2": "This is not a design fix.",
+    "3": "Smoothing can round the margin."
+   }
+  },
+  {
+   "id": "C-021",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "List the four stages of the digital restoration workflow.",
+   "why": "Every one of the eleven steps fits in one of them.",
+   "variations": [
+    "Last step → export."
+   ],
+   "ref": "Digital Restoration Design, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "Data",
+    "Design",
+    "Verification",
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "C-022",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Compare STL, PLY and OBJ files.",
+   "why": "Ask whether the file has color.",
+   "variations": [
+    "Common drawback of PLY and OBJ → large size."
+   ],
+   "ref": "Digital Restoration Design, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "STL: surface geometry only, widest compatibility",
+    "PLY: geometry with color",
+    "OBJ: geometry with texture files"
+   ]
+  },
+  {
+   "id": "C-023",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "List the four steps of the scan strategy for a single crown.",
+   "why": "Top, sides, detail, bite.",
+   "variations": [
+    "It reduces → stitching and bite errors."
+   ],
+   "ref": "Digital Restoration Design, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "Occlusal sweep",
+    "Buccal and lingual rolls",
+    "Preparation detail scan",
+    "Bite registration"
+   ]
+  },
+  {
+   "id": "C-024",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Enumerate four common scan errors and the fix of each.",
+   "why": "Do not design over unreadable data.",
+   "variations": [
+    "Tissue over the finish line → missing margin."
+   ],
+   "ref": "Digital Restoration Design, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "Stitch error: stop and rescan a short region",
+    "Reflective area: air dry, powder if indicated, change angle",
+    "Missing margin: improve retraction and rescan slowly",
+    "Bite error: repeat the buccal bite scan"
+   ]
+  },
+  {
+   "id": "C-025",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "What information does the CAD order form contain?",
+   "why": "It turns the prescription into design rules.",
+   "variations": [
+    "Required files → prepared arch, antagonist, bite."
+   ],
+   "ref": "Digital Restoration Design, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "Tooth number and restoration type",
+    "Material",
+    "Manufacturing route",
+    "Required files"
+   ]
+  },
+  {
+   "id": "C-026",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Enumerate the quality checks before export.",
+   "why": "They prevent remakes.",
+   "variations": [
+    "Repeat them after every major edit."
+   ],
+   "ref": "Digital Restoration Design, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "Thickness map",
+    "Undercut check",
+    "Collision or contact map",
+    "Margin continuity"
+   ]
+  },
+  {
+   "id": "C-027",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Enumerate four problems seen in preparation analysis.",
+   "why": "A crown design cannot fix a bad preparation.",
+   "variations": [
+    "Correct them → in the mouth first."
+   ],
+   "ref": "Digital Restoration Design, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "model": [
+    "Undercuts",
+    "Sharp internal angles",
+    "Short walls",
+    "Inadequate clearance"
+   ]
+  },
+  {
+   "id": "D-001",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Who must interpret the whole CBCT volume according to the AAOMR?",
+   "why": "All regions are read, not only the tooth of interest.",
+   "variations": [
+    "ADA adds → a CBCT report should accompany the scan."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "The scanner company",
+    "The technician who positions the patient",
+    "The clinician who orders or performs it",
+    "The dental assistant"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It only supplies the device.",
+    "1": "The technician only takes the scan.",
+    "3": "It is not part of the role."
+   }
+  },
+  {
+   "id": "D-002",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which body states that CBCT scans are read by a qualified, trained dentist?",
+   "why": "It is the Saudi accreditation body, standard PC.15.5.",
+   "variations": [
+    "ADA → training and a report."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "CBAHI",
+    "AAOMR",
+    "FDI",
+    "WHO"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It speaks about the entire volume.",
+    "2": "Not mentioned in the lecture.",
+    "3": "Not mentioned in the lecture."
+   }
+  },
+  {
+   "id": "D-003",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "What is the first step of the CBCT routine?",
+   "why": "Know the planes and sides before reading.",
+   "variations": [
+    "Step 3 → adjustments."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Panoramic view",
+    "Align the scan",
+    "Specialized views",
+    "Orient yourself"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is step 4.",
+    "1": "It is step 2.",
+    "2": "It is the last step."
+   }
+  },
+  {
+   "id": "D-004",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which steps form the preparation part of the CBCT routine?",
+   "why": "Orient, align, adjust.",
+   "variations": [
+    "Panoramic view starts → the evaluation."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 42",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Step 8 only",
+    "Steps 1 to 3",
+    "Steps 4 to 8",
+    "Steps 5 to 7"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is an evaluation step.",
+    "2": "They are the evaluation.",
+    "3": "They are inside the evaluation."
+   }
+  },
+  {
+   "id": "D-005",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "From which position is the axial view seen?",
+   "why": "So the right side of the patient appears on your left.",
+   "variations": [
+    "Letters on the axial view → R and L."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 12",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "From above, at the head",
+    "From below, at the feet",
+    "From behind the patient",
+    "From the right side"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "The convention is the opposite.",
+    "2": "That is not the convention.",
+    "3": "That suits a sagittal view."
+   }
+  },
+  {
+   "id": "D-006",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Two sagittal slices look the same. How do you know the right side?",
+   "why": "Sagittal images show anterior and posterior, not right and left.",
+   "variations": [
+    "Letters on sagittal → A and P."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Increase the slice thickness",
+    "Compare the brightness of the slices",
+    "Change the window level",
+    "Check the position on the axial view"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It only adds blur.",
+    "1": "Brightness does not show the side.",
+    "2": "It changes the display only."
+   }
+  },
+  {
+   "id": "D-007",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "In the coronal view, which structure should be parallel to the floor?",
+   "why": "The same guide is used in the sagittal view.",
+   "variations": [
+    "Axial guide → a midline structure."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Hard palate",
+    "Mandibular ramus",
+    "Nasal septum",
+    "Zygomatic arch"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is a vertical structure.",
+    "2": "It is vertical.",
+    "3": "Not the guideline given."
+   }
+  },
+  {
+   "id": "D-008",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which structure helps to align the axial view?",
+   "why": "It is a midline landmark.",
+   "variations": [
+    "Sagittal alignment → hard palate."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 32",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Third molar",
+    "Right mental foramen",
+    "Anterior nasal spine",
+    "Mandibular condyle"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is a lateral tooth.",
+    "1": "It is not in the midline.",
+    "3": "It is a paired lateral structure."
+   }
+  },
+  {
+   "id": "D-009",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "What do WW and WL adjust?",
+   "why": "Window width and level change contrast and brightness.",
+   "variations": [
+    "They are step 3 of the routine."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "The voxel size",
+    "The field of view",
+    "The display of the structures",
+    "The radiation dose of the scan"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is an acquisition setting.",
+    "1": "It is an acquisition setting.",
+    "3": "It is fixed during the scan."
+   }
+  },
+  {
+   "id": "D-010",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which of these is an image acquisition parameter?",
+   "why": "FOV, voxel size, kVp and mA are set before the scan.",
+   "variations": [
+    "Multiplanar reconstruction → display."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Voxel size",
+    "Slice thickness",
+    "Window level",
+    "Image noise"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is a display factor.",
+    "2": "It is a display factor.",
+    "3": "It is image quality."
+   }
+  },
+  {
+   "id": "D-011",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Streaks and dark bands appear beside metal crowns. What is the cause?",
+   "why": "Metal changes the beam and creates artifacts.",
+   "variations": [
+    "Other main artifact → patient motion."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Low monitor quality",
+    "Patient motion",
+    "A small field of view",
+    "Beam hardening"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It affects all images equally.",
+    "1": "It gives double or blurred outlines.",
+    "2": "It does not make streaks."
+   }
+  },
+  {
+   "id": "D-012",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Double contours are seen along the bone. Which artifact is most likely?",
+   "why": "The patient moved during the scan.",
+   "variations": [
+    "Streaks near fillings → metal artifact."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Metal scatter",
+    "Patient motion",
+    "Beam hardening",
+    "Cupping artifact"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is related to metal.",
+    "2": "It is seen near metal.",
+    "3": "It is related to metal."
+   }
+  },
+  {
+   "id": "D-013",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which of these is a viewing condition that affects interpretation?",
+   "why": "The others are monitor settings, monitor quality and glare.",
+   "variations": [
+    "They apply to all imaging modalities."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Field of view",
+    "Ambient lighting",
+    "Size of the voxel",
+    "Tube current"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is an acquisition parameter.",
+    "2": "It is an acquisition parameter.",
+    "3": "It is an exposure parameter."
+   }
+  },
+  {
+   "id": "D-014",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which landmark matters most in sinus augmentation planning?",
+   "why": "Septa are important variations inside the sinus.",
+   "variations": [
+    "Vessel in lateral sinus procedures → posterior superior alveolar canal."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 59",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Glenoid fossa",
+    "Mandibular mylohyoid ridge",
+    "Lingual foramen",
+    "Maxillary sinus septa"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It belongs to the TMJ.",
+    "1": "It is in the mandible.",
+    "2": "It is in the anterior mandible."
+   }
+  },
+  {
+   "id": "D-015",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which canal is checked before an implant in the anterior mandible?",
+   "why": "It continues in front of the mental foramen area.",
+   "variations": [
+    "Critical canal in the anterior maxilla → nasopalatine."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 56",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Mandibular incisive canal",
+    "Infraorbital canal",
+    "Nasopalatine canal",
+    "Posterior superior alveolar canal"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is in the midface.",
+    "2": "It is in the anterior maxilla.",
+    "3": "It is in the lateral sinus wall."
+   }
+  },
+  {
+   "id": "D-016",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which landmark is evaluated for fenestration and dehiscence?",
+   "why": "These defects are losses of cortical bone over the root.",
+   "variations": [
+    "Mylohyoid ridge → posterior lingual anatomy."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 56",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Mandibular condyle",
+    "Septa of the maxillary sinus",
+    "Buccal and lingual plates",
+    "Nasal floor"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is for the TMJ.",
+    "1": "It is for sinus augmentation.",
+    "3": "It is for anterior implants."
+   }
+  },
+  {
+   "id": "D-017",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which of these is a specialized view?",
+   "why": "The others are volume rendering, cross-sectional and airway analysis.",
+   "variations": [
+    "Best to see bone width at an implant site → cross-sectional."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 73",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "Axial view",
+    "Coronal view",
+    "TMJ view",
+    "Sagittal view"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is step 5.",
+    "1": "It is step 6.",
+    "3": "It is step 7."
+   }
+  },
+  {
+   "id": "D-018",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Enumerate the eight steps of the CBCT routine.",
+   "why": "The first three prepare the image; the rest evaluate it.",
+   "variations": [
+    "Preparation → steps 1 to 3."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "model": [
+    "Orient yourself",
+    "Align scan",
+    "Adjustments",
+    "Panoramic view",
+    "Axial",
+    "Coronal",
+    "Sagittal",
+    "Specialized views"
+   ]
+  },
+  {
+   "id": "D-019",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Enumerate the factors affecting CBCT interpretation.",
+   "why": "Six groups, from the machine to the reader.",
+   "variations": [
+    "Interpreter → anatomical knowledge and systematic interpretation."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "model": [
+    "Image acquisition parameters",
+    "Image quality",
+    "Artifacts",
+    "Image display and manipulation",
+    "Patient and clinical factors",
+    "Interpreter-related factors"
+   ]
+  },
+  {
+   "id": "D-020",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Enumerate the image acquisition parameters of CBCT.",
+   "why": "They are chosen before the scan.",
+   "variations": [
+    "Image quality → spatial resolution, contrast resolution, noise."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "model": [
+    "Field of view (FOV)",
+    "Voxel size",
+    "Exposure parameters (kVp, mA)"
+   ]
+  },
+  {
+   "id": "D-021",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Enumerate four viewing conditions that affect interpretation.",
+   "why": "They apply to all imaging modalities.",
+   "variations": [
+    "Fix for glare → control the room light."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "model": [
+    "Monitor settings",
+    "Monitor quality",
+    "Ambient lighting",
+    "Glare on the monitor"
+   ]
+  },
+  {
+   "id": "D-022",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "State the alignment guideline for each CBCT view.",
+   "why": "Correct alignment allows a fair symmetry check.",
+   "variations": [
+    "It is step 2 of the routine."
+   ],
+   "ref": "CBCT Interpretation, Part 1, slides 30–33",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "model": [
+    "Coronal: hard palate parallel to the floor",
+    "Axial: use a midline structure such as the anterior nasal spine",
+    "Sagittal: hard palate parallel to the floor"
+   ]
+  },
+  {
+   "id": "D-023",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "Mention four anatomical landmarks and their clinical relevance.",
+   "why": "Any four from the two tables are accepted.",
+   "variations": [
+    "Lateral sinus vessel → posterior superior alveolar canal."
+   ],
+   "ref": "CBCT Interpretation, Part 2, slides 56 and 59",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "model": [
+    "Mandibular incisive canal: anterior mandibular implants",
+    "Maxillary sinus septa: sinus augmentation",
+    "Nasopalatine canal: critical structure in the anterior maxilla",
+    "Condyle and glenoid fossa: TMJ abnormalities"
+   ]
+  },
+  {
+   "id": "E-001",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What are the three stages of the digital RPD workflow?",
+   "why": "STL files move the data between the stages.",
+   "variations": [
+    "Acquisition → intraoral or lab scanner."
+   ],
+   "ref": "Digital Workflows for RPD, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Waxing, investing, burnout",
+    "Survey, try-in, relining",
+    "Acquisition, designing, manufacturing",
+    "Casting, finishing, then final delivery"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "They are casting steps.",
+    "1": "They skip the scan and design.",
+    "3": "They are conventional steps."
+   }
+  },
+  {
+   "id": "E-002",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which of these is a challenge in digital RPD fabrication?",
+   "why": "Metal, resin and teeth must be joined.",
+   "variations": [
+    "Other challenges → bonding of components, high initial cost."
+   ],
+   "ref": "Digital Workflows for RPD, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Multi-material structure",
+    "More material waste",
+    "High manual error",
+    "Much longer fabrication time"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Material efficiency is better.",
+    "2": "It is reduced.",
+    "3": "Digital work saves time."
+   }
+  },
+  {
+   "id": "E-003",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What does digital surveying determine?",
+   "why": "It also shows undercuts and draws the survey line.",
+   "variations": [
+    "Undesirable undercuts → digital block-out."
+   ],
+   "ref": "Digital Workflows for RPD, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Type of cement",
+    "Vertical dimension",
+    "Shade of the teeth",
+    "Path of insertion"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Not related to RPD survey.",
+    "1": "It is a jaw relation.",
+    "2": "It is an esthetic step."
+   }
+  },
+  {
+   "id": "E-004",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is the first tool used in the framework design software?",
+   "why": "Relief wax for mesh or lattice is set first.",
+   "variations": [
+    "Last tool → finishing line."
+   ],
+   "ref": "Digital Workflows for RPD, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Major connectors",
+    "Retention grids",
+    "Sculpt",
+    "Clasps"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is second.",
+    "2": "It is fourth.",
+    "3": "It is third."
+   }
+  },
+  {
+   "id": "E-005",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which design tool is also used for minor connectors and rests?",
+   "why": "They are designed in step three.",
+   "variations": [
+    "Thicken, thin, smooth and blend → sculpt."
+   ],
+   "ref": "Digital Workflows for RPD, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Finishing line",
+    "Clasps",
+    "Retention grids",
+    "Sculpt"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It places external lines.",
+    "2": "It designs the denture base mesh.",
+    "3": "It thickens or smooths."
+   }
+  },
+  {
+   "id": "E-006",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What does the “finishing line” tool place?",
+   "why": "The slide calls the name misleading.",
+   "variations": [
+    "Internal finish lines → step one."
+   ],
+   "ref": "Digital Workflows for RPD, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "The survey line",
+    "Internal finish lines only",
+    "Both finish lines together",
+    "External finish lines only"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is drawn in surveying.",
+    "1": "They are set with the retention grids.",
+    "2": "The name is misleading."
+   }
+  },
+  {
+   "id": "E-007",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which process prints the metal framework directly?",
+   "why": "A laser melts Co-Cr powder layer by layer.",
+   "variations": [
+    "After printing → heat treatment."
+   ],
+   "ref": "Digital Workflows for RPD, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "SLM",
+    "Milling",
+    "DLP",
+    "Lost-wax casting"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It cuts a disc.",
+    "2": "It prints a resin pattern.",
+    "3": "It is a casting method."
+   }
+  },
+  {
+   "id": "E-008",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Why are SLM frameworks heat-treated after printing?",
+   "why": "It also optimizes the mechanical properties.",
+   "variations": [
+    "It is done while still attached to the supports."
+   ],
+   "ref": "Digital Workflows for RPD, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "To remove undercuts",
+    "To bond the teeth",
+    "To release stress",
+    "To add color"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Undercuts are handled in design.",
+    "1": "Teeth are bonded later.",
+    "3": "It does not change color."
+   }
+  },
+  {
+   "id": "E-009",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "A resin framework pattern is printed. What is done next?",
+   "why": "The pattern is turned into cobalt-chromium.",
+   "variations": [
+    "This is called → the combination method."
+   ],
+   "ref": "Digital Workflows for RPD, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Bond the teeth to it",
+    "Mill it in metal",
+    "Invest and cast",
+    "Deliver it to the patient"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "Teeth join the metal framework.",
+    "1": "Milling is another method.",
+    "3": "It is only a sacrificial pattern."
+   }
+  },
+  {
+   "id": "E-010",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Why was CAM slow to be adopted for metal RPD frameworks?",
+   "why": "Milling an intricate framework from a metal puck is not practical.",
+   "variations": [
+    "Solution → rapid prototyping."
+   ],
+   "ref": "Digital Workflows for RPD, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Early systems were only subtractive",
+    "Cobalt-chromium cannot be cast",
+    "Scanners could not record any teeth",
+    "Patients refused digital scans"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is cast routinely.",
+    "2": "Scanning was possible.",
+    "3": "Not stated in the lecture."
+   }
+  },
+  {
+   "id": "E-011",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which technique is best for complex geometries?",
+   "why": "Printing builds any shape in layers.",
+   "variations": [
+    "High precision but limited for undercuts → milling."
+   ],
+   "ref": "Digital Workflows for RPD, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "Conventional casting",
+    "Manual waxing",
+    "Subtractive",
+    "Additive"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is not the digital answer.",
+    "1": "It is technician-dependent.",
+    "2": "It is limited for undercuts."
+   }
+  },
+  {
+   "id": "E-012",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "Which method showed the highest precision?",
+   "why": "It combines additive and subtractive advantages.",
+   "variations": [
+    "Superior fit for rests and connectors → PEEK."
+   ],
+   "ref": "Digital Workflows for RPD, slide 26",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "SLM alone",
+    "Hybrid",
+    "Hand waxing",
+    "Manual casting"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Its fit is variable.",
+    "2": "It is technician-dependent.",
+    "3": "It is the comparison group."
+   }
+  },
+  {
+   "id": "E-013",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "How do SLM frameworks compare with cast frameworks?",
+   "why": "Rough, but strong.",
+   "variations": [
+    "Fit of SLM → variable."
+   ],
+   "ref": "Digital Workflows for RPD, slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "They need more manual work",
+    "They have a rougher surface",
+    "They cannot be polished",
+    "They have lower yield strength"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "They reduce manual work.",
+    "2": "Not stated in the lecture.",
+    "3": "Their yield strength is higher."
+   }
+  },
+  {
+   "id": "E-014",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is an advantage of CAD/CAM PMMA over heat-cured PMMA?",
+   "why": "Smooth surfaces hold less Candida.",
+   "variations": [
+    "Also better → flexural modulus and color stability."
+   ],
+   "ref": "Digital Workflows for RPD, slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "More color change",
+    "Rougher surface",
+    "Weaker flexural modulus",
+    "Lower Candida adhesion"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Its color is more stable.",
+    "1": "It is smoother.",
+    "2": "It is better."
+   }
+  },
+  {
+   "id": "E-015",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "How short of the vestibule should the tray on the framework be?",
+   "why": "It leaves room to mold the border.",
+   "variations": [
+    "Tray material → light-curing acrylic resin."
+   ],
+   "ref": "Digital Workflows for RPD, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "1–2 mm",
+    "0 mm",
+    "10 mm",
+    "5–6 mm"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It must be slightly short.",
+    "2": "Far too short.",
+    "3": "Too short."
+   }
+  },
+  {
+   "id": "E-016",
+   "lec": "E",
+   "fmt": "MCQ",
+   "stem": "What is a “fused cast” in the digital RPD workflow?",
+   "why": "It shows teeth and full mucosa with the bite.",
+   "variations": [
+    "It is uploaded to → exocad."
+   ],
+   "ref": "Digital Workflows for RPD, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [
+    "A printed copy of the old denture",
+    "A metal cast of the framework",
+    "Scan and final impression data combined",
+    "Two gypsum casts glued together by the lab"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is not a duplicate denture.",
+    "1": "It is not a metal piece.",
+    "3": "It is a digital file."
+   }
+  },
+  {
+   "id": "E-017",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Enumerate the advantages of digital techniques in RPD fabrication.",
+   "why": "Five are enough unless a number is given.",
+   "variations": [
+    "Conventional drawback → technician-dependent."
+   ],
+   "ref": "Digital Workflows for RPD, slide 6",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [],
+   "model": [
+    "Time-efficient",
+    "Better accuracy and fit",
+    "Reduced manual error",
+    "Better material efficiency",
+    "Easier communication and less technique sensitivity",
+    "Allows newer materials"
+   ]
+  },
+  {
+   "id": "E-018",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Enumerate the challenges in digital RPD fabrication.",
+   "why": "Metal, resin and teeth must work together.",
+   "variations": [
+    "Do not mix them with the four limitations on slide 25."
+   ],
+   "ref": "Digital Workflows for RPD, slide 7",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [],
+   "model": [
+    "Complex multi-material structure",
+    "Integration and bonding of components",
+    "Technique sensitivity and high initial cost"
+   ]
+  },
+  {
+   "id": "E-019",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Enumerate the limitations of digital RPD.",
+   "why": "Money, skill, software and evidence.",
+   "variations": [
+    "Evidence gap → long-term studies."
+   ],
+   "ref": "Digital Workflows for RPD, slide 25",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [],
+   "model": [
+    "Equipment and material cost",
+    "Technique sensitivity and calibration",
+    "Multiple software integrations",
+    "Need for long-term clinical validation"
+   ]
+  },
+  {
+   "id": "E-020",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "List the design and fabrication steps of a digital RPD.",
+   "why": "The order follows the conventional RPD.",
+   "variations": [
+    "Bonding method → one-piece."
+   ],
+   "ref": "Digital Workflows for RPD, slide 8–23",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [],
+   "model": [
+    "Digital scanning",
+    "Digital surveying and block-out",
+    "Framework design and fabrication",
+    "Metal try-in and final impression",
+    "Design of denture base and teeth",
+    "Fabrication and assembly"
+   ]
+  },
+  {
+   "id": "E-021",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "List the five steps of the RPD design software.",
+   "why": "Mesh, connector, clasp, shape, finish.",
+   "variations": [
+    "Sculpt → thicken, thin, smooth, blend."
+   ],
+   "ref": "Digital Workflows for RPD, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [],
+   "model": [
+    "Retention grids",
+    "Major connectors",
+    "Clasps",
+    "Sculpt",
+    "Finishing line"
+   ]
+  },
+  {
+   "id": "E-022",
+   "lec": "E",
+   "fmt": "SAQ",
+   "stem": "Compare additive, subtractive and hybrid RPD techniques.",
+   "why": "Hybrid is the best balance now.",
+   "variations": [
+    "Highest precision → hybrid."
+   ],
+   "ref": "Digital Workflows for RPD, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital RPD",
+   "options": [],
+   "model": [
+    "Additive: best for complex geometries, fast but costly",
+    "Subtractive: high precision, limited for undercuts",
+    "Hybrid: combines both with optimal accuracy"
+   ]
+  },
+  {
+   "id": "F-001",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What does trueness of a scan mean?",
+   "why": "A scan can be precise but still not true.",
+   "variations": [
+    "Same result every time → precision."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Repeatability across scans",
+    "Size of the file",
+    "Closeness to the reference",
+    "Speed of scanning"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "That is precision.",
+    "1": "Not an accuracy term.",
+    "3": "Not an accuracy term."
+   }
+  },
+  {
+   "id": "F-002",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What can an intraoral scan NOT show?",
+   "why": "It captures surfaces only, so roots need radiographs.",
+   "variations": [
+    "Roots and bone → radiographic evaluation."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 11",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Root anatomy",
+    "Arch form",
+    "Occlusal contacts",
+    "Crown shape"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is captured.",
+    "2": "The bite scan records them.",
+    "3": "It is captured."
+   }
+  },
+  {
+   "id": "F-003",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which image can assist skeletal assessment in Class II and III?",
+   "why": "It shows the jaw relation from the side.",
+   "variations": [
+    "Eruption overview → panoramic."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Full periapical series",
+    "Intraoral photo",
+    "Bitewing",
+    "Lateral cephalogram"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is for teeth and roots.",
+    "1": "It shows no skeleton.",
+    "2": "It is for caries and crest."
+   }
+  },
+  {
+   "id": "F-004",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which image is best for targeted assessment of root resorption?",
+   "why": "It gives detail of one area with low dose.",
+   "variations": [
+    "Complex asymmetry → low-dose CBCT."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 17",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Panoramic",
+    "Periapical",
+    "Facial scan",
+    "Lateral cephalogram"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is for initial overview.",
+    "2": "It shows soft tissue.",
+    "3": "It is for the skeleton."
+   }
+  },
+  {
+   "id": "F-005",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is the recommendation about CBCT in orthodontics?",
+   "why": "It should answer a specific clinical question.",
+   "variations": [
+    "Indication → complex impaction."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Use the largest field of view",
+    "Avoid routine 3D screening",
+    "Take it for every new patient",
+    "Read only the area of interest"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Use an appropriate limited FOV.",
+    "2": "It must be justified.",
+    "3": "The full volume must be interpreted."
+   }
+  },
+  {
+   "id": "F-006",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which file format stores radiographic volumes?",
+   "why": "It also stores metadata.",
+   "variations": [
+    "Aligner staging and attachments → proprietary plan."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 15",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "PLY",
+    "STL mesh",
+    "OBJ",
+    "DICOM"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is a mesh with color.",
+    "1": "It is a surface mesh.",
+    "2": "It is a mesh with texture."
+   }
+  },
+  {
+   "id": "F-007",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which AI application is relatively developed today?",
+   "why": "Segmentation and image analysis are in the same group.",
+   "variations": [
+    "Planning assistance → promising."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Automated landmarks",
+    "Autonomous diagnosis",
+    "Unsupervised treatment design",
+    "Guaranteed prognosis"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It needs caution.",
+    "2": "It needs caution.",
+    "3": "It needs caution."
+   }
+  },
+  {
+   "id": "F-008",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "How should AI cephalometric landmarks be treated?",
+   "why": "They speed up tracing but need review.",
+   "variations": [
+    "Responsible person → the orthodontist."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "As a replacement for the exam",
+    "As legal proof of the plan",
+    "As editable estimates",
+    "As the final diagnosis"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "The exam is still needed.",
+    "1": "Not stated in the lecture.",
+    "3": "The orthodontist makes it."
+   }
+  },
+  {
+   "id": "F-009",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is a virtual treatment setup?",
+   "why": "Biology and compliance decide the achieved result.",
+   "variations": [
+    "Simulation is not prediction."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 24",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "A measure of patient compliance",
+    "A record of root position",
+    "A plan, not a guarantee",
+    "A guarantee of the result"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It cannot ensure compliance.",
+    "1": "It uses crown geometry.",
+    "3": "It cannot ensure outcomes."
+   }
+  },
+  {
+   "id": "F-010",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "Which aligner movement may under-express?",
+   "why": "Intrusion, extrusion, rotation and bodily expansion are also challenging.",
+   "variations": [
+    "Response → auxiliaries, overcorrection, refinement."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Root torque",
+    "Any movement equally",
+    "No movement at all",
+    "Selected planned translations"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It varies by movement.",
+    "2": "Some do under-express.",
+    "3": "They are more consistent in selected cases."
+   }
+  },
+  {
+   "id": "F-011",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "An aligner is not tracking. What should be done first?",
+   "why": "Then rescan, superimpose and replan.",
+   "variations": [
+    "Compare → target versus actual position."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 29",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Blame poor patient compliance",
+    "Stop all treatment",
+    "Move to the next tray",
+    "Assess the cause clinically"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "Do not assume it.",
+    "1": "Assessment comes first.",
+    "2": "The problem would grow."
+   }
+  },
+  {
+   "id": "F-012",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What transfers virtual bracket positions to the mouth?",
+   "why": "The tray is printed or thermoformed.",
+   "variations": [
+    "Its accuracy depends on setup, material, printing and seating."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Clear thermoformed retainer",
+    "Indirect bonding tray",
+    "Facial scan",
+    "Study model"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It holds teeth after treatment.",
+    "2": "It is a record.",
+    "3": "It is documentation."
+   }
+  },
+  {
+   "id": "F-013",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What stage does direct printing of aligners remove?",
+   "why": "The aligner itself is printed.",
+   "variations": [
+    "Clinical superiority → not established."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 39",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "The treatment plan",
+    "The thermoforming model",
+    "The initial intraoral scan",
+    "The curing step"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is still needed.",
+    "2": "It is still needed.",
+    "3": "Curing is still critical."
+   }
+  },
+  {
+   "id": "F-014",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "What is remote monitoring good for?",
+   "why": "It finds patients who need an in-person review.",
+   "variations": [
+    "Must be checked → image quality, alerts, privacy."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 45",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Taking radiographs",
+    "Replacing all visits",
+    "Diagnosing root resorption",
+    "Triage between visits"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It uses photographs.",
+    "1": "It is not a substitute.",
+    "2": "This needs a radiograph."
+   }
+  },
+  {
+   "id": "F-015",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "“Garbage in, garbage out” refers to which idea?",
+   "why": "The model is only as good as the source data.",
+   "variations": [
+    "Control → inspect coverage, repeat noisy segments."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 8",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Poor data gives a poor plan",
+    "Old trays must be discarded",
+    "Resin waste must be recycled",
+    "Cheap scanners are useless"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Not the meaning.",
+    "2": "Not the meaning.",
+    "3": "Not stated in the lecture."
+   }
+  },
+  {
+   "id": "F-016",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "A printed appliance shows distortion and poor seating. What is the response?",
+   "why": "Every failure needs a sign and a recovery pathway.",
+   "variations": [
+    "Distorted scan → immediate re-scan."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 54",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Press the appliance until it seats",
+    "Accept it for a short time",
+    "Audit the process and remake",
+    "Change the bracket type"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It may harm the teeth.",
+    "1": "The error remains.",
+    "3": "It is not related."
+   }
+  },
+  {
+   "id": "F-017",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Enumerate the six domains of digital orthodontic practice.",
+   "why": "They follow the patient journey.",
+   "variations": [
+    "Virtual setup belongs to → plan."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [],
+   "model": [
+    "Capture",
+    "Diagnose",
+    "Plan",
+    "Produce",
+    "Deliver",
+    "Monitor"
+   ]
+  },
+  {
+   "id": "F-018",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Enumerate what can be manufactured digitally in orthodontics.",
+   "why": "Models, trays, guides and appliances.",
+   "variations": [
+    "Tray for brackets → indirect bonding."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [],
+   "model": [
+    "Study models",
+    "Bonding trays",
+    "Retainers",
+    "Aligner models",
+    "Surgical guides",
+    "Splints and expanders"
+   ]
+  },
+  {
+   "id": "F-019",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Enumerate the potential indications of CBCT in orthodontics.",
+   "why": "It must answer a clinical question.",
+   "variations": [
+    "Safeguard → review existing images first."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [],
+   "model": [
+    "Complex impaction",
+    "Craniofacial asymmetry",
+    "Selected skeletal anchorage planning",
+    "Anatomic assessment affecting surgery"
+   ]
+  },
+  {
+   "id": "F-020",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Differentiate trueness from precision.",
+   "why": "Both together make accuracy.",
+   "variations": [
+    "Good surface fit does not mean predictable tooth movement."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [],
+   "model": [
+    "Trueness: closeness to the reference geometry",
+    "Precision: repeatability across repeated scans"
+   ]
+  },
+  {
+   "id": "F-021",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Mention the advantages and limitations of digital impressions.",
+   "why": "Answer in two short groups.",
+   "variations": [
+    "STL fidelity does not guarantee bite accuracy."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [],
+   "model": [
+    "Advantages: no impression material, rapid visualization, easy re-scanning, comfort",
+    "Limitations: full-arch accuracy varies, blood and saliva affect capture, upfront cost and training"
+   ]
+  },
+  {
+   "id": "F-022",
+   "lec": "F",
+   "fmt": "SAQ",
+   "stem": "Enumerate the high-impact decisions in aligner planning.",
+   "why": "The clinician prescribes the mechanics.",
+   "variations": [
+    "End point → overcorrection, refinement, retention."
+   ],
+   "ref": "Digital Dentistry in Orthodontics, slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [],
+   "model": [
+    "Staging",
+    "Attachments",
+    "IPR",
+    "Auxiliaries",
+    "Anchorage",
+    "End point"
+   ]
+  },
+  {
+   "id": "A-T01",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "Mention 3 uses of 3D printing?",
+   "why": "Any three uses from the application slides are accepted. Take one use from three different specialties.",
+   "variations": [],
+   "ref": "Dental Applications of 3D Printing, slides 7 and 17–83",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Crowns, bridges and provisional restorations",
+    "Surgical guides",
+    "Dentures and RPD frameworks",
+    "Working models and dies",
+    "Custom trays",
+    "Obturators and facial prostheses"
+   ],
+   "note": "The question asks for three. The list gives extra choices."
+  },
+  {
+   "id": "A-T02",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "3D printing is used for",
+   "why": "",
+   "variations": [],
+   "ref": "Dental Applications of 3D Printing, slide 17",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "Short term provisional restoration",
+    "Long term provisional restoration",
+    "Short term definitive restoration",
+    "Long term definitive restoration"
+   ],
+   "wrongWhy": {},
+   "unresolved": true,
+   "unresolvedNote": "The exam copy has no marked answer. The lecture lists provisional restorations, and also crowns that are temporary or permanent, without separating short term from long term. The answer is one of the two provisional options; ask the lecturer."
+  },
+  {
+   "id": "A-T03",
+   "lec": "A",
+   "fmt": "MCQ",
+   "stem": "What is the type of procedure of fabricating dental models in the image?",
+   "why": "Printing makes a physical model. Scanning and smile design give only digital data.",
+   "variations": [],
+   "ref": "Dental Applications of 3D Printing, slides 7 and 17",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [
+    "3D printing",
+    "Extraoral scanning",
+    "Intraoral scanning",
+    "Digital Smile design"
+   ],
+   "wrongWhy": {},
+   "answer": 0,
+   "note": "The original exam showed a picture that is not in our copy."
+  },
+  {
+   "id": "A-T04",
+   "lec": "A",
+   "fmt": "SAQ",
+   "stem": "What is the most recent method in processing of ceramic",
+   "why": "The lecture adds ceramics printing as the recent item in the production range.",
+   "variations": [],
+   "ref": "Dental Applications of 3D Printing, slide 7",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Old exam, year not written",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "3D Printing",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "3D printing"
+   ]
+  },
+  {
+   "id": "B-T01",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Advantages of digital smile design",
+   "why": "The patient sees the result before treatment, so acceptance increases.",
+   "variations": [],
+   "ref": "Digital Technologies in Periodontology, slide 22",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Old exam, year not written",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Pre-visualization of the aesthetic outcome",
+    "Interdisciplinary team communication",
+    "Medico-legal documentation and consent",
+    "Better patient acceptance of the treatment plan"
+   ]
+  },
+  {
+   "id": "B-T02",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Radiographic method to assess the activity of the caries on long period?",
+   "why": "It compares two aligned radiographs taken at different times and shows only the change. The lecture uses it for bone.",
+   "variations": [],
+   "ref": "Digital Technologies in Periodontology, slide 5",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 222",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Digital subtraction radiography"
+   ]
+  },
+  {
+   "id": "B-T03",
+   "lec": "B",
+   "fmt": "SAQ",
+   "stem": "Limitations of PA for implant planning",
+   "why": "The periapical film is 2D. CBCT adds the third dimension.",
+   "variations": [],
+   "ref": "Digital Technologies in Periodontology, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Inability to give buccal-lingual dimensions"
+   ]
+  },
+  {
+   "id": "B-T04",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "What is the name of the machine in the image?",
+   "why": "T-Scan gives dynamic occlusal force analysis: the timing and load of the bite.",
+   "variations": [],
+   "ref": "Digital Technologies in Periodontology, slide 43",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "S-scan occlusal analysis",
+    "C-scan occlusal analysis",
+    "B-scan occlusal analysis",
+    "T-scan occlusal analysis"
+   ],
+   "wrongWhy": {},
+   "answer": 3,
+   "note": "The original exam showed a picture that is not in our copy."
+  },
+  {
+   "id": "B-T05",
+   "lec": "B",
+   "fmt": "MCQ",
+   "stem": "T-scan occlusal analysis can be useful in: 1- determine cusps inclination, 2- determine premature contact, 3- locating condyle angle, 4- maintain occlusion record",
+   "why": "",
+   "variations": [],
+   "ref": "Digital Technologies in Periodontology, slide 43",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Perio",
+   "options": [
+    "2 only",
+    "1, 2, 4",
+    "1, 3 only",
+    "2, 4 only"
+   ],
+   "wrongWhy": {},
+   "unresolved": true,
+   "unresolvedNote": "The exam copy has no marked answer. The lecture says T-Scan quantifies timing and bite load, so premature contact (2) is right. It does not say whether the occlusion record (4) counts, so the answer is “2 only” or “2, 4 only”."
+  },
+  {
+   "id": "C-T01",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Polyether impression is removed in CAD/CAM due to the use of:",
+   "why": "The scanner makes a digital impression, so no impression material is needed.",
+   "variations": [],
+   "ref": "Digital Restoration Design, slides 4 and 8",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Intraoral scanner"
+   ]
+  },
+  {
+   "id": "C-T02",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "New technology where digital impression can be taken",
+   "why": "It records the teeth and soft tissue as a 3D surface.",
+   "variations": [],
+   "ref": "Digital Restoration Design, slide 8",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Intra-oral scanning"
+   ]
+  },
+  {
+   "id": "C-T03",
+   "lec": "C",
+   "fmt": "MCQ",
+   "stem": "Soft machining of CAD/CAM restoration out of partially sintered ceramic block requires:",
+   "why": "Zirconia shrinks about 20% during sintering, so it is milled larger than the final size.",
+   "variations": [],
+   "ref": "Digital Restoration Design, slide 40",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [
+    "Machining an accurate sized restoration",
+    "Milling of enlarged restoration",
+    "Heat pressing for final adaptation",
+    "Glass infiltration for strengthening"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "D-T01",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "CBCT concept?",
+   "why": "One scan is viewed in the axial, coronal and sagittal planes (MPR).",
+   "variations": [],
+   "ref": "CBCT Interpretation, Part 2, slide 36",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Multiplanar"
+   ]
+  },
+  {
+   "id": "D-T02",
+   "lec": "D",
+   "fmt": "MCQ",
+   "stem": "Which of the following imaging modalities offers an optimal contrast between bone and soft tissue?",
+   "why": "Medical CT has better contrast resolution than CBCT. The marked answer in the exam is CT.",
+   "variations": [],
+   "ref": "CBCT Interpretation, Part 2, slide 23",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [
+    "CBCT",
+    "CT",
+    "MRI",
+    "Ultrasound"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "D-T03",
+   "lec": "D",
+   "fmt": "SAQ",
+   "stem": "How to reduce exposure in CBCT",
+   "why": "The dose should be justified and limited to the area of interest.",
+   "variations": [],
+   "ref": "Digital Dentistry in Orthodontics, slide 18",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "CBCT",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Use the smallest field of view that answers the question",
+    "Use a low-dose protocol",
+    "Review the existing images first",
+    "Avoid routine 3D screening"
+   ]
+  },
+  {
+   "id": "F-T01",
+   "lec": "F",
+   "fmt": "MCQ",
+   "stem": "In which of the following scenarios is CBCT not suitable to be used?",
+   "why": "CBCT needs a specific clinical question. It is not for routine or baseline records.",
+   "variations": [],
+   "ref": "Digital Dentistry in Orthodontics, slide 18",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Digital Ortho",
+   "options": [
+    "Implant placement",
+    "Pathologic conditions",
+    "Baseline data assessment",
+    "Preoperative assessment of orthognathic surgery"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  }
+ ],
+ "unresolved": 2,
+ "mock": [
+  [
+   "A",
+   6,
+   2
+  ],
+  [
+   "B",
+   7,
+   1
+  ],
+  [
+   "C",
+   8,
+   1
+  ],
+  [
+   "D",
+   4,
+   0
+  ],
+  [
+   "E",
+   7,
+   1
+  ],
+  [
+   "F",
+   4,
+   1
+  ]
+ ],
+ "soon": []
+}
