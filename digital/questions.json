@@ -16,6 +16,11 @@
    "lecturer": "Scan, STL, margins, thickness",
    "art": "cavity"
   },
+  "G": {
+   "title": "Provisional, Definitive",
+   "lecturer": "Milled, printed, ceramics, zirconia",
+   "art": "rooted"
+  },
   "D": {
    "title": "CBCT",
    "lecturer": "Routine, artifacts, landmarks",
@@ -2379,6 +2384,966 @@
    ]
   },
   {
+   "id": "G-001",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which file type comes from clinical photographs in the digital patient?",
+   "why": "Photos give JPEG, scans give STL and CBCT gives DICOM.",
+   "variations": [
+    "All three merged → digital smile design."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 2",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "PLY mesh",
+    "STL",
+    "JPEG",
+    "DICOM"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is a scan mesh.",
+    "1": "It comes from the intraoral scan.",
+    "3": "It comes from CBCT."
+   }
+  },
+  {
+   "id": "G-002",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which program is used for designing the restoration?",
+   "why": "Exocad and 3Shape are the designing examples.",
+   "variations": [
+    "Slicing software → RayWare, Photon Workshop."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 4",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Exocad",
+    "Photon Workshop",
+    "RayWare",
+    "SprintRay"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is slicing software.",
+    "2": "It is slicing software.",
+    "3": "It is a printer company."
+   }
+  },
+  {
+   "id": "G-003",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What is the purpose of slicing software?",
+   "why": "It cuts the design into layers for the printer.",
+   "variations": [
+    "Milling or printing → CAM."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 5",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "To select the final shade",
+    "To scan the prepared tooth in the mouth",
+    "To merge the CBCT with photographs",
+    "To prepare the design for printing"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "This is a clinical step.",
+    "1": "This is the scanner.",
+    "2": "This is done in planning."
+   }
+  },
+  {
+   "id": "G-004",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What does same-day CAD/CAM do to the need for provisionals?",
+   "why": "Staged cases and healing sites still need provisionals.",
+   "variations": [
+    "Changed vertical dimension → provisional still required."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 9",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Eliminates it",
+    "Reduces it",
+    "Increases it",
+    "Doubles it"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "Some cases still need them.",
+    "2": "It shortens the waiting time.",
+    "3": "It shortens the waiting time."
+   }
+  },
+  {
+   "id": "G-005",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Protecting the pulp from thermal irritation is which type of requirement?",
+   "why": "Pulp, gingiva and occlusal stability are biologic.",
+   "variations": [
+    "Resisting fracture → mechanical."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Esthetic",
+    "Biologic",
+    "Economic",
+    "Mechanical"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It concerns shape and color.",
+    "2": "It is not one of the three.",
+    "3": "It concerns strength."
+   }
+  },
+  {
+   "id": "G-006",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "In a digital provisional, where does the external surface come from?",
+   "why": "The outer shape is the desired final contour.",
+   "variations": [
+    "Internal surface → 3D image of the prepared tooth."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 14",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "The opposing arch scan",
+    "The scan of the prepared tooth only",
+    "The CBCT volume",
+    "A pre-operative scan or wax-up"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It gives the occlusion.",
+    "1": "It gives the internal surface.",
+    "2": "It gives bone data."
+   }
+  },
+  {
+   "id": "G-007",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which technique exposes the pulp to heat and monomer?",
+   "why": "The resin sets on the prepared tooth.",
+   "variations": [
+    "Its advantage → quick, no cast."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Direct",
+    "Printed CAD/CAM",
+    "Indirect",
+    "Milled CAD/CAM"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is cured outside the mouth.",
+    "2": "It is made on a cast.",
+    "3": "It is made from a cured block."
+   }
+  },
+  {
+   "id": "G-008",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What is the disadvantage of the indirect technique?",
+   "why": "It needs an impression and a cast of the preparation.",
+   "variations": [
+    "Shell then reline → indirect/direct."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "It needs no impression",
+    "It has poor marginal accuracy",
+    "It is time-consuming",
+    "It heats the pulp"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It requires an impression.",
+    "1": "Its accuracy is good.",
+    "3": "That is the direct technique."
+   }
+  },
+  {
+   "id": "G-009",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "CAD/CAM provisionals are fabricated by which approach?",
+   "why": "They are made outside the mouth.",
+   "variations": [
+    "Two routes → milling and printing."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 38",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "By free-hand carving",
+    "Directly in the mouth",
+    "Indirectly",
+    "By intraoral reline"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "They are made by machine.",
+    "1": "Nothing sets in the mouth.",
+    "3": "That is the combination technique."
+   }
+  },
+  {
+   "id": "G-010",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "About how much residual monomer is in PMMA blanks?",
+   "why": "Industrial curing leaves almost no free monomer, so they are biocompatible.",
+   "variations": [
+    "Result → less chemical irritation."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "1%",
+    "50%",
+    "25%",
+    "10%"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Far too high.",
+    "2": "Far too high.",
+    "3": "Too high."
+   }
+  },
+  {
+   "id": "G-011",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which provisional material has the highest flexural strength?",
+   "why": "It is about 120–130 MPa.",
+   "variations": [
+    "Best for → long-term provisionals."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "3D-printed resin",
+    "Auto-polymerized resin",
+    "Conventional PMMA",
+    "Milled PMMA"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is about 80–110 MPa.",
+    "1": "It is the conventional type.",
+    "2": "It is about 80–90 MPa."
+   }
+  },
+  {
+   "id": "G-012",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Why is milled PMMA the strongest provisional material?",
+   "why": "Industrial polymerization gives a dense material.",
+   "variations": [
+    "Conventional PMMA is weaker → porosity."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "It is cured by light in the mouth",
+    "It is cured with heat and pressure",
+    "It contains zirconia fillers inside it",
+    "It is printed vertically"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is cured in industry.",
+    "2": "It is a resin.",
+    "3": "It is milled, not printed."
+   }
+  },
+  {
+   "id": "G-013",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which printing orientation is the most common clinical setup?",
+   "why": "It balances accuracy and strength.",
+   "variations": [
+    "Best marginal fit → 0°."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "90°",
+    "45°",
+    "180°",
+    "0°"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is strongest but rougher.",
+    "2": "Not mentioned in the lecture.",
+    "3": "It gives the best fit but less strength."
+   }
+  },
+  {
+   "id": "G-014",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which printing orientation gives the highest flexural strength?",
+   "why": "Its surface is rougher.",
+   "variations": [
+    "Lower strength but best fit → 0°."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "0°",
+    "30°",
+    "45°",
+    "90°"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It gives lower strength.",
+    "1": "Not mentioned in the lecture.",
+    "2": "It is balanced."
+   }
+  },
+  {
+   "id": "G-015",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What are 3D-printed provisionals made of?",
+   "why": "Inorganic fillers may be added for strength.",
+   "variations": [
+    "They are cured by → light."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 18",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Methacrylate-based photopolymer",
+    "Partially sintered zirconia powder",
+    "Cobalt-chromium",
+    "Lithium disilicate glass"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It is for definitive restorations.",
+    "2": "It is a metal.",
+    "3": "It is a glass ceramic."
+   }
+  },
+  {
+   "id": "G-016",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What is done after washing and support removal of a printed provisional?",
+   "why": "Then the surface is finished and polished.",
+   "variations": [
+    "Four steps → wash, remove supports, post-cure, polish."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Sintering",
+    "File slicing",
+    "Post-curing",
+    "Scanning"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is for zirconia.",
+    "1": "It is done before printing.",
+    "3": "It is the first stage."
+   }
+  },
+  {
+   "id": "G-017",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What must be done to all milled or printed surfaces before cementation?",
+   "why": "Smooth surfaces help plaque control.",
+   "variations": [
+    "Layered PMMA blank → enhanced esthetics."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 21",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Staining",
+    "Sintering",
+    "Polishing",
+    "Slicing"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is optional.",
+    "1": "It is for zirconia only.",
+    "3": "It is a software step."
+   }
+  },
+  {
+   "id": "G-018",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Lithium disilicate belongs to which ceramic family?",
+   "why": "It contains a glass phase with crystals.",
+   "variations": [
+    "Zirconia → oxide ceramics."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Glass matrix",
+    "Oxide",
+    "Metal",
+    "Resin matrix"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "It includes zirconia.",
+    "2": "It is not a ceramic family.",
+    "3": "It includes nano-ceramic and PICN."
+   }
+  },
+  {
+   "id": "G-019",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What happens to the blue lithium disilicate block in the oven?",
+   "why": "Crystallization also gives the chosen shade.",
+   "variations": [
+    "Blue stage strength → about 130 MPa."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 28",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "It becomes a resin",
+    "It shrinks by half",
+    "Its strength falls to 130 MPa",
+    "Its strength rises to 360 MPa"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It stays a ceramic.",
+    "1": "Not stated in the lecture.",
+    "2": "130 MPa is the strength before firing."
+   }
+  },
+  {
+   "id": "G-020",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which material needs no crystallization or sintering after milling?",
+   "why": "It needs only hand polishing.",
+   "variations": [
+    "Its two types → nano-ceramic and PICN."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 30",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Zirconia",
+    "Resin matrix ceramic",
+    "Lithium disilicate glass",
+    "Oxide ceramic"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is sintered.",
+    "2": "It is crystallized.",
+    "3": "It is sintered."
+   }
+  },
+  {
+   "id": "G-021",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What is the structure of a PICN material?",
+   "why": "It is also called hybrid ceramic, about 160 MPa.",
+   "variations": [
+    "Nano-ceramic reinforced polymer → up to 230 MPa."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 31",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Polymer matrix with 80% nano-ceramic",
+    "Ceramic network with polymer inside",
+    "Glass with metal fibers",
+    "Pure tetragonal crystals"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "That is the nano-ceramic type.",
+    "2": "Not a listed material.",
+    "3": "That is zirconia."
+   }
+  },
+  {
+   "id": "G-022",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Why is conventional zirconia opaque?",
+   "why": "It is fully polycrystalline.",
+   "variations": [
+    "Its strength → 900 to 1,200 MPa."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 32",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "It is not sintered",
+    "It has a resin matrix",
+    "It contains metal fibers",
+    "It has no glass phase"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is sintered fully.",
+    "1": "That is resin ceramics.",
+    "2": "It contains no metal."
+   }
+  },
+  {
+   "id": "G-023",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which zirconia phase exists at room temperature and is weak?",
+   "why": "It also has the largest volume.",
+   "variations": [
+    "Most translucent phase → cubic."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Monoclinic",
+    "Hexagonal",
+    "Tetragonal",
+    "Cubic"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "Not a listed phase.",
+    "2": "It is strong and tough.",
+    "3": "It exists at very high temperature."
+   }
+  },
+  {
+   "id": "G-024",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "What keeps the tetragonal phase stable at room temperature?",
+   "why": "It is added at 3, 4 or 5 mol%.",
+   "variations": [
+    "Without it → zirconia cracks on cooling."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 34",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Feldspar",
+    "Leucite",
+    "Yttria",
+    "Silica"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It belongs to porcelain.",
+    "1": "It belongs to glass ceramics.",
+    "3": "It is a filler in resins."
+   }
+  },
+  {
+   "id": "G-025",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which zirconia is the most translucent?",
+   "why": "It is mostly cubic, so it is weaker.",
+   "variations": [
+    "Strongest → 3Y-TZP."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "3Y-TZP",
+    "4Y-TZP",
+    "5Y-TZP",
+    "2Y-TZP"
+   ],
+   "answer": 2,
+   "wrongWhy": {
+    "0": "It is the strongest and opaque.",
+    "1": "It is balanced.",
+    "3": "Not mentioned in the lecture."
+   }
+  },
+  {
+   "id": "G-026",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "How much does the volume increase in transformation toughening?",
+   "why": "The larger crystals press on the crack.",
+   "variations": [
+    "Change of phase → tetragonal to monoclinic."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 36",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "About 4%",
+    "About 20%",
+    "About 0.1%",
+    "About 50%"
+   ],
+   "answer": 0,
+   "wrongWhy": {
+    "1": "This is close to sintering shrinkage.",
+    "2": "Too low to close a crack.",
+    "3": "Far too high."
+   }
+  },
+  {
+   "id": "G-027",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "A single anterior crown has good enamel and high esthetic demand. Which material?",
+   "why": "It bonds to enamel and looks like it.",
+   "variations": [
+    "Posterior FPD with heavy load → zirconia."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 39",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Conventional PMMA",
+    "Milled PMMA",
+    "Opaque 3Y zirconia",
+    "Lithium disilicate"
+   ],
+   "answer": 3,
+   "wrongWhy": {
+    "0": "It is provisional.",
+    "1": "It is provisional.",
+    "2": "It is for load and limited enamel."
+   }
+  },
+  {
+   "id": "G-028",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Little enamel is left on a posterior tooth with heavy load. Which material?",
+   "why": "It is strong and can be cemented.",
+   "variations": [
+    "Also for → FPDs and implants."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 39",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Feldspar",
+    "Zirconia",
+    "PMMA",
+    "Lithium disilicate"
+   ],
+   "answer": 1,
+   "wrongWhy": {
+    "0": "It is for single anterior units.",
+    "2": "It is provisional.",
+    "3": "It needs good enamel for bonding."
+   }
+  },
+  {
+   "id": "G-029",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Enumerate the essential requirements of provisional restorations.",
+   "why": "Three headings, then one or two details for each.",
+   "variations": [
+    "Only the biologic ones → pulp, gingiva, occlusion."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 10",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "Biologic: protect the pulp, preserve gingival health, maintain occlusal stability",
+    "Mechanical: resist fracture and deformation, protect the prepared tooth",
+    "Esthetic: restore contour, emergence profile and color"
+   ]
+  },
+  {
+   "id": "G-030",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Enumerate the advantages of digital provisionals.",
+   "why": "No resin sets in the mouth.",
+   "variations": [
+    "Residual monomer in blanks → about 1%."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 16",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "Reduced residual monomer",
+    "High precision and reproducibility",
+    "Faster turnaround with fewer adjustments"
+   ]
+  },
+  {
+   "id": "G-031",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Enumerate the steps following 3D printing of a provisional.",
+   "why": "Post-curing and finishing are critical for printed provisionals.",
+   "variations": [
+    "Before cementation → polish."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 20",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "Cleaning or washing",
+    "Support removal",
+    "Post-curing",
+    "Finishing and polishing"
+   ]
+  },
+  {
+   "id": "G-032",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Compare the strength of provisional materials.",
+   "why": "Milled, then printed, then conventional.",
+   "variations": [
+    "Cause of low strength in conventional PMMA → porosity and incomplete polymerization."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 22",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "Milled PMMA: 120–130 MPa, best for long term",
+    "3D-printed resin: 80–110 MPa, depends on printer and orientation",
+    "Conventional PMMA: 80–90 MPa, weaker and porous"
+   ]
+  },
+  {
+   "id": "G-033",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Describe the effect of printing orientation.",
+   "why": "Flat fits, vertical is strong, angled is the balance.",
+   "variations": [
+    "Chosen in the clinic → 45°."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 19",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "0° (flat): best marginal fit, lower strength",
+    "45° (angled): balanced accuracy and strength, most common",
+    "90° (vertical): highest strength, rougher surface"
+   ]
+  },
+  {
+   "id": "G-034",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Classify dental ceramics with an example of each.",
+   "why": "The glass phase decreases from the first to the last.",
+   "variations": [
+    "No sintering needed → resin matrix."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 27",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "Glass matrix ceramics: lithium disilicate",
+    "Resin matrix ceramics: nano-ceramic reinforced polymer, PICN",
+    "Oxide ceramics: zirconia"
+   ]
+  },
+  {
+   "id": "G-035",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Compare 3Y, 4Y and 5Y zirconia.",
+   "why": "More yttria gives more cubic phase and more translucency.",
+   "variations": [
+    "Stabilizer → yttria."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 35",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "3Y: mostly tetragonal, strongest, opaque",
+    "4Y: tetragonal and cubic, balanced",
+    "5Y: mostly cubic, most translucent, weaker"
+   ]
+  },
+  {
+   "id": "G-036",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "When is lithium disilicate chosen, and when is zirconia chosen?",
+   "why": "Ask about enamel first, then load.",
+   "variations": [
+    "Selection also depends on → remaining tooth structure."
+   ],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 39",
+   "source": "New",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "model": [
+    "Lithium disilicate: good enamel for bonding and high esthetic demand, single units",
+    "Zirconia: limited enamel, heavy occlusal load, posterior, FPDs and implants"
+   ]
+  },
+  {
    "id": "D-001",
    "lec": "D",
    "fmt": "MCQ",
@@ -4223,7 +5188,7 @@
    ],
    "wrongWhy": {},
    "unresolved": true,
-   "unresolvedNote": "The exam copy has no marked answer. The lecture lists provisional restorations, and also crowns that are temporary or permanent, without separating short term from long term. The answer is one of the two provisional options; ask the lecturer."
+   "unresolvedNote": "The exam copy has no marked answer. The lecture lists provisional restorations, and also crowns that are temporary or permanent, without separating short term from long term. The provisional lecture says milled PMMA is the one for longer-term use (slide 38), so short term provisional is the most likely answer. Confirm with the lecturer."
   },
   {
    "id": "A-T03",
@@ -4260,7 +5225,7 @@
    "ref": "Dental Applications of 3D Printing, slide 7",
    "source": "Past paper",
    "pastSource": "",
-   "yr": "Old exam, year not written",
+   "yr": "Came in: Batch 221",
    "dupOf": null,
    "block": "Digital Dentistry",
    "rotation": null,
@@ -4269,7 +5234,8 @@
    "wrongWhy": {},
    "model": [
     "3D printing"
-   ]
+   ],
+   "note": "Asked in batch 221 as: “Which of the following processing techniques of dental ceramic restorations is recently included in dental field”."
   },
   {
    "id": "B-T01",
@@ -4545,6 +5511,449 @@
    ],
    "wrongWhy": {},
    "answer": 2
+  },
+  {
+   "id": "C-T04",
+   "lec": "C",
+   "fmt": "SAQ",
+   "stem": "Impression of CAD/CAM restoration is done with:",
+   "why": "An intraoral scan replaces the impression material.",
+   "variations": [],
+   "ref": "Digital Restoration Design, slide 8",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Restoration Design",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Digital impression"
+   ]
+  },
+  {
+   "id": "G-T01",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "A patient with a provisional restoration that is not in contact with the opposing teeth, after 6 months, this patient comes for the final restoration. What will he feel?",
+   "why": "The provisional must preserve tooth position and occlusion. Without contact, the teeth over-erupt.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 9",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 219, 222, 223 (3 times)",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "The patient will feel the restoration too high due to over eruption"
+   ]
+  },
+  {
+   "id": "G-T02",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Mention 4 advantages of indirect technique of provisional restoration",
+   "why": "The first two are on the slide. The last two are from the recorded exam answer.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 222, 223 (2 times)",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Marginal accuracy",
+    "Prevention of pulpal and soft tissue irritation",
+    "Reduced chair time",
+    "Comfortable for the patient"
+   ],
+   "note": "The slide calls the technique time-consuming because of the laboratory work. The saved time is chair time."
+  },
+  {
+   "id": "G-T03",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "What are biological requirements of provisional restoration?",
+   "why": "Write the biologic group only. Strength and color are other groups.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 10",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Protect the pulp from thermal and bacterial irritation",
+    "Preserve gingival health and permit plaque control",
+    "Maintain occlusal stability"
+   ]
+  },
+  {
+   "id": "G-T04",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Types of preformed provisional crowns?",
+   "why": "The slide gives these two groups.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 12",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Prefabricated resin crowns",
+    "Prefabricated metal crowns"
+   ]
+  },
+  {
+   "id": "G-T05",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "During the fabrication of a provisional restoration with the Indirect-direct technique, which of the following is correct?",
+   "why": "The shell is made outside the mouth, then its inner surface is relined in the mouth.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 217, 218 (2 times)",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Outer surface made on a mock preparation extraorally",
+    "Inner surface on a mock preparation intraorally",
+    "Outer and inner on a mock preparation intraorally",
+    "Outer and inner surfaces intraorally"
+   ],
+   "wrongWhy": {},
+   "answer": 0
+  },
+  {
+   "id": "G-T06",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which of the is correct about direct-indirect technique?",
+   "why": "The shell is prepared extraorally, then relined intraorally.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Using mock technique extraorally",
+    "Reline the provisional crown intraorally",
+    "Both"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "G-T07",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Mock preparation on cast, relining intra-orally:",
+   "why": "A cast is used first, then the mouth.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218, 220 (2 times)",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Direct-indirect technique"
+   ]
+  },
+  {
+   "id": "G-T08",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Indirect technique of fabricating provisional acrylic resin restorations is preferred over the direct technique to:",
+   "why": "It avoids polymerization heat and monomer on the prepared tooth.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Old exam, year not written",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Enhance esthetics",
+    "Achieve higher restoration strength",
+    "Prevent pulpal damage",
+    "Obtain greater occlusal accuracy"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "G-T09",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "To minimize the allergic reaction when fabricating a provisional restoration, which of the following should be used?",
+   "why": "The resin does not set in the mouth, so the tissue is not exposed to monomer.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 217",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Indirect technique",
+    "Reduce monomer",
+    "Reduce powder",
+    "Preform direct technique"
+   ],
+   "wrongWhy": {},
+   "answer": 0,
+   "note": "The exam copy has no marked answer. This answer is taken from the lecture."
+  },
+  {
+   "id": "G-T10",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "The material you going to use for provisional crown?",
+   "why": "PMMA is the usual provisional material, milled or conventional.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slides 21–22",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 218",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Zinc oxide eugenol",
+    "Calcium hydroxide",
+    "Poly methacrylate acrylic resin"
+   ],
+   "wrongWhy": {},
+   "answer": 2
+  },
+  {
+   "id": "G-T11",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "All of the following are considered disadvantages of provisional restoration direct fabrication technique EXCEPT:",
+   "why": "Quick fabrication is an advantage of the direct technique.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 13",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Old exam, year not written",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Adverse pulpal or soft tissue reaction to monomer and increased temperature",
+    "Allergic reaction",
+    "Locking of restoration into undercuts",
+    "Conserve chair time"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "G-T12",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "The following are functions of a provisional restoration EXCEPT",
+   "why": "A provisional preserves tooth position. It does not move teeth.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slides 9–10",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Old exam, year not written",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Protect the prepared teeth",
+    "Serve as a healing matrix for the surrounding gingival tissue",
+    "Helps in planning for the final restorations especially if there is a need to change the axial contours of the teeth",
+    "Do minor tooth movements to improve the axial inclination of a tilted abutment tooth"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "G-T13",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "The high flexural strength of 3yttria–tetragonal zirconia poly crystals is attributed to:",
+   "why": "The tetragonal crystals change to monoclinic at the crack and close it.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 36",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 220",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Dispersion strengthening",
+    "Transformation toughening",
+    "Chemical tempering",
+    "Thermal compatibility"
+   ],
+   "wrongWhy": {},
+   "answer": 1
+  },
+  {
+   "id": "G-T14",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Transformation toughening of partially stabilized zirconia at the crack tip occurs by the change of:",
+   "why": "The change increases the volume by about 4% and opposes the crack.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 36",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: 2015 exam",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Tetragonal phase to monoclinic phase",
+    "Cubic phase to tetragonal phase",
+    "Monoclinic phase to cubic phase",
+    "Cubic phase to monoclinic phase"
+   ],
+   "wrongWhy": {},
+   "answer": 0,
+   "note": "It came again in a later final exam: “In transformation toughening of zirconia, its microstructure changes from: tetragonal to monoclinic”."
+  },
+  {
+   "id": "G-T15",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Increasing the yttria stabilizer in the dental zirconia is responsible for:",
+   "why": "More yttria gives more cubic phase, so 5Y zirconia is the most translucent.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 35",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: 2019 exam",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Full stabilization of tetragonal phase",
+    "Stress induced transformation",
+    "Aesthetic improvement",
+    "Crack tip shielding"
+   ],
+   "wrongWhy": {},
+   "answer": 2,
+   "note": "The exam copy has no marked answer. This answer is taken from the lecture."
+  },
+  {
+   "id": "G-T16",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Give reason for the following statement: Pure zirconia can’t be used for the construction of dental restoration",
+   "why": "Without a stabilizer, the phase change happens in the whole piece.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slides 33–34",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: 2019 exam",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "On cooling, the tetragonal phase changes to monoclinic",
+    "The volume expands and causes severe stresses",
+    "Pure zirconia cracks",
+    "Yttria is added to keep the tetragonal phase stable"
+   ]
+  },
+  {
+   "id": "G-T17",
+   "lec": "G",
+   "fmt": "MCQ",
+   "stem": "Which of the following has the least flexural strength:",
+   "why": "In the table: feldspar 150, leucite 160, glass-infiltrated alumina 600, zirconia 800–1200 MPa.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 23",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Old exam, year not written",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [
+    "Alumina",
+    "Leucite based",
+    "Zirconia",
+    "Feldspathic"
+   ],
+   "wrongWhy": {},
+   "answer": 3
+  },
+  {
+   "id": "G-T18",
+   "lec": "G",
+   "fmt": "SAQ",
+   "stem": "Hard machining of zirconia block requires:",
+   "why": "A hard block is already fully sintered, so it does not shrink later. The lecture mills zirconia soft, so that one is enlarged.",
+   "variations": [],
+   "ref": "Fabrication of Provisional and Definitive Restorations, slide 32",
+   "source": "Past paper",
+   "pastSource": "",
+   "yr": "Came in: Batch 221",
+   "dupOf": null,
+   "block": "Digital Dentistry",
+   "rotation": null,
+   "topic": "Provisional, Definitive",
+   "options": [],
+   "wrongWhy": {},
+   "model": [
+    "Milling into exact sized restoration"
+   ]
   }
  ],
  "unresolved": 2,
@@ -4555,13 +5964,13 @@
    2
   ],
   [
-   "B",
-   7,
+   "C",
+   8,
    1
   ],
   [
-   "C",
-   8,
+   "G",
+   7,
    1
   ],
   [
@@ -4578,6 +5987,11 @@
    "F",
    4,
    1
+  ],
+  [
+   "B",
+   4,
+   0
   ]
  ],
  "soon": []
